@@ -1,4 +1,4 @@
-import { inject } from "@vercel/analytics";
+import { inject, type BeforeSendEvent } from "@vercel/analytics";
 import { injectSpeedInsights } from "@vercel/speed-insights";
 import { forgetAnalyticsHistory, readConsent, rememberEntry } from "./gameAnalytics";
 
@@ -12,9 +12,11 @@ declare global {
   }
 }
 
-function safeUrl(raw: string): string {
+function safeUrl(raw: string, includeCampaign = true): string {
   const url = new URL(raw, location.origin);
   const clean = new URL(url.pathname, url.origin);
+  if (!includeCampaign) return clean.href;
+
   const known: Record<string, string[]> = {
     utm_source: ["facebook", "fb", "instagram", "ig", "x", "twitter", "bluesky", "bsky"],
     utm_medium: ["paid_social", "social", "cpc", "paid"],
@@ -32,20 +34,27 @@ function isInternalTest(url: URL): boolean {
   return url.searchParams.get("utm_source") === "logaliza_qa" && url.searchParams.get("utm_medium") === "test";
 }
 
-function beforeSend<T extends { url: string; type: string }>(event: T): T | null {
-  if (readConsent() !== "granted") return null;
-  if (event.type !== "event" && isInternalTest(new URL(location.href))) return null;
-  return { ...event, url: safeUrl(event.url) };
+function beforeSendWebAnalytics(event: BeforeSendEvent): BeforeSendEvent | null {
+  const choice = readConsent();
+  if (choice === "denied" || (event.type === "event" && choice !== "granted")) return null;
+  if (event.type === "pageview" && isInternalTest(new URL(location.href))) return null;
+  return { ...event, url: safeUrl(event.url, choice === "granted") };
 }
 
 const advertisingDenied = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
-let active = false;
+let webAnalyticsInitialized = false;
+let additionalAnalyticsActive = false;
 let googleInitialized = false;
 
 export function configureAnalytics(): void {
   const choice = readConsent();
   const granted = choice === "granted";
   window["ga-disable-G-QV9JMD11ZD"] = !granted;
+  if (choice !== "denied" && !webAnalyticsInitialized) {
+    inject({ beforeSend: beforeSendWebAnalytics, framework: "react" });
+    webAnalyticsInitialized = true;
+  }
+
   if (!granted) {
     if (choice === "denied") {
       forgetAnalyticsHistory();
@@ -55,15 +64,21 @@ export function configureAnalytics(): void {
         document.cookie = expired + "; Domain=" + location.hostname;
       }
     }
-    if (active && googleInitialized) window.gtag?.("consent", "update", { ...advertisingDenied, analytics_storage: "denied" });
-    active = false;
+    if (additionalAnalyticsActive && googleInitialized) {
+      window.gtag?.("consent", "update", { ...advertisingDenied, analytics_storage: "denied" });
+    }
+    additionalAnalyticsActive = false;
     return;
   }
-  if (active) return;
-  active = true;
+  if (additionalAnalyticsActive) return;
+  additionalAnalyticsActive = true;
   rememberEntry();
-  inject({ beforeSend, framework: "react" });
-  injectSpeedInsights({ beforeSend });
+  injectSpeedInsights({
+    beforeSend: event => {
+      if (readConsent() !== "granted" || isInternalTest(new URL(location.href))) return null;
+      return { ...event, url: safeUrl(event.url) };
+    },
+  });
 
   const url = new URL(location.href);
   if (!["logaliza.vercel.app", "logaliza-v21.vercel.app"].includes(url.hostname) || isInternalTest(url)) return;
