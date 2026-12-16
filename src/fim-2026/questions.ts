@@ -67,7 +67,7 @@ export const questions: Question[] = [
     context:
       "Com mais de sete quilómetros de comprimento, a praia de Carnota é considerada a mais longa da Galiza.",
     prompt:
-      "Que largura aproximada cita a Guía Repsol para este areal na maré baixa?",
+      "Que largura aproximada atinge este areal nalguns treitos na maré baixa?",
     options: ["50 metros", "200 metros", "500 metros", "800 metros"],
     correct: 2,
     explanation:
