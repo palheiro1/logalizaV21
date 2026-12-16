@@ -6,6 +6,7 @@ import { calculateStatsData, loadStatsBaseline, saveStatsBaseline } from '../dom
 import { loadAllGuesses } from '../domain/guess'
 import { claimGuestGame, DAILY_GAME_KEYS, gameStorageKey } from '../domain/gameStorage'
 import { calculateDailyScore } from '../domain/scoring'
+import { registrationConfirmed } from '../lib/gameAnalytics'
 import { DateTime } from 'luxon'
 
 interface AuthContextType {
@@ -49,6 +50,7 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children, syncOrigin
     const updateSession = (nextSession: Session | null) => {
       if (cancelled) return
       const nextUserId = nextSession?.user.id
+      if (nextSession?.user.created_at) registrationConfirmed(nextSession.user.created_at)
       if (activeUserId.current !== nextUserId) {
         activeUserId.current = nextUserId
         setProfile(null)

@@ -6,9 +6,24 @@ export type Json =
   | { [key: string]: Json | undefined }
   | Json[]
 
+interface AnnualGame {
+  user_id: string
+  edition: 'review' | '2026'
+  answers: number[]
+  revealed: boolean
+  challenge_name: string | null
+  rival: string | null
+}
+
 export interface Database {
   public: {
     Tables: {
+      fim_2026_progress: {
+        Row: AnnualGame & { revision: number; updated_at: string }
+        Insert: AnnualGame
+        Update: Omit<AnnualGame, 'user_id' | 'edition'>
+        Relationships: []
+      }
       user_profiles: {
         Row: {
           id: string

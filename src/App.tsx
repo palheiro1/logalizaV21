@@ -27,6 +27,7 @@ import { forcedCountries, randomNumber } from "./hooks/forcedLead";
 import seedrandom from 'seedrandom';
 import { AudioPilotGame, isAudioPilotMode } from "./components/AudioPilotGame";
 import { BrandWordmark } from "./components/BrandWordmark";
+import { dailyEntry } from "./fim-2026/rematch";
 import { AppInstallBanner } from "./components/AppInstallBanner";
 
 // Link de suporte para diferentes países
@@ -95,7 +96,7 @@ export default function App() {
     }
 
     return (
-        <AuthProvider>
+        <AuthProvider syncOriginalHistory={import.meta.env.VITE_FIM_2026_STAGING !== "1"}>
             {showSplash && <SplashScreen onFinish={() => setShowSplash(false)} />}
             {!showSplash && (
                 <>
@@ -177,7 +178,7 @@ export default function App() {
                                     </div>
                                 </div>
                             </header>
-                            <AppInstallBanner />
+                            {import.meta.env.VITE_FIM_2026_STAGING === "1" && <p className="text-center text-xs py-1 text-teal-800 dark:text-teal-200">Versom de provas · Sem pontos para o campeonato</p>}
                             {/* Componente do jogo */}
                             {audioPilotMode ? (
                                 <AudioPilotGame settingsData={settingsData} />
@@ -188,6 +189,7 @@ export default function App() {
                                     onLoginClick={() => setLoginOpen(true)}
                                 />
                             )}
+                            {!dailyEntry() && <AppInstallBanner />}
                             <footer className="flex justify-center items-center mt-8 mb-4">
                                 <Twemoji text="❤️" className="flex items-center justify-center mr-1" /> Logaliza? -
                                 {country && supportLink[country.code] != null ? (

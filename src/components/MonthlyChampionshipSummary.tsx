@@ -10,61 +10,31 @@ interface MonthlyChampionshipSummaryProps {
   leaderboard: MonthlyLeaderboardEntry[];
   currentUserId?: string;
   loading: boolean;
+  onLoginClick?: () => void;
+}
+
+interface BonusActionsProps {
+  score: DailyScore;
   canPlayShieldBonus: boolean;
   canPlayMapBonus: boolean;
   canPlayMunicipalitiesBonus: boolean;
   onPlayShieldBonus: () => void;
   onPlayMapBonus: () => void;
   onPlayMunicipalitiesBonus: () => void;
-  onLoginClick?: () => void;
 }
 
-export function MonthlyChampionshipSummary({
+export function BonusActions({
   score,
-  leaderboard,
-  currentUserId,
-  loading,
   canPlayShieldBonus,
   canPlayMapBonus,
   canPlayMunicipalitiesBonus,
   onPlayShieldBonus,
   onPlayMapBonus,
   onPlayMunicipalitiesBonus,
-  onLoginClick,
-}: MonthlyChampionshipSummaryProps) {
+}: BonusActionsProps) {
   const { t } = useTranslation();
-  const currentUserEntry = leaderboard.find(
-    (entry) => entry.user_id === currentUserId
-  );
-  const visibleEntries = getVisibleEntries(leaderboard, currentUserEntry);
-  const rankDelta = currentUserEntry?.rank_delta ?? 0;
-  const hasLeaderboardEntries = visibleEntries.length > 0;
-
   return (
-    <section className="my-3 rounded border-2 border-blue-200 bg-blue-50 p-3 text-blue-950 dark:border-blue-800 dark:bg-slate-800 dark:text-blue-50">
-      <div className="mb-3 flex items-start justify-between gap-2">
-        <div>
-          <h2 className="text-lg font-bold">{t("championship.title")}</h2>
-          <p className="text-sm opacity-80">{t("championship.subtitle")}</p>
-        </div>
-        <div className="animate-pop rounded bg-blue-700 px-3 py-1 text-xl font-bold text-white">
-          +{score.totalScore}
-        </div>
-      </div>
-
-      <div className="grid grid-cols-2 gap-2 text-center">
-        <ScoreTile label={t("championship.comarca")} value={score.mainScore} />
-        <ScoreTile
-          label={t("championship.shield")}
-          value={score.shieldBonusScore}
-        />
-        <ScoreTile label={t("championship.map")} value={score.mapBonusScore} />
-        <ScoreTile
-          label={t("championship.municipalities")}
-          value={score.municipalitiesBonusScore}
-        />
-      </div>
-
+    <>
       {canPlayShieldBonus && (
         <button
           className="mt-3 w-full rounded bg-green-600 px-4 py-2 font-bold uppercase text-white hover:bg-green-500 active:bg-green-700"
@@ -100,6 +70,50 @@ export function MonthlyChampionshipSummary({
           {t("championship.noBonusWithoutWin")}
         </p>
       )}
+
+    </>
+  );
+}
+
+export function MonthlyChampionshipSummary({
+  score,
+  leaderboard,
+  currentUserId,
+  loading,
+  onLoginClick,
+}: MonthlyChampionshipSummaryProps) {
+  const { t } = useTranslation();
+  const currentUserEntry = leaderboard.find(
+    (entry) => entry.user_id === currentUserId
+  );
+  const visibleEntries = getVisibleEntries(leaderboard, currentUserEntry);
+  const rankDelta = currentUserEntry?.rank_delta ?? 0;
+  const hasLeaderboardEntries = visibleEntries.length > 0;
+
+  return (
+    <section className="my-3 rounded border-2 border-blue-200 bg-blue-50 p-3 text-blue-950 dark:border-blue-800 dark:bg-slate-800 dark:text-blue-50">
+      <div className="mb-3 flex items-start justify-between gap-2">
+        <div>
+          <h2 className="text-lg font-bold">{t("championship.title")}</h2>
+          <p className="text-sm opacity-80">{t("championship.subtitle")}</p>
+        </div>
+        <div className="animate-pop rounded bg-blue-700 px-3 py-1 text-xl font-bold text-white">
+          +{score.totalScore}
+        </div>
+      </div>
+
+      <div className="grid grid-cols-2 gap-2 text-center">
+        <ScoreTile label={t("championship.comarca")} value={score.mainScore} />
+        <ScoreTile
+          label={t("championship.shield")}
+          value={score.shieldBonusScore}
+        />
+        <ScoreTile label={t("championship.map")} value={score.mapBonusScore} />
+        <ScoreTile
+          label={t("championship.municipalities")}
+          value={score.municipalitiesBonusScore}
+        />
+      </div>
 
       {!currentUserId && (
         <div className="mt-3 rounded bg-white p-3 text-center dark:bg-slate-900">

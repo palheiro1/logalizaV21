@@ -3,6 +3,7 @@ import { supabase } from '../../lib/supabase'
 import { AnalyticsPreferences } from '../AnalyticsPreferences'
 import { Panel } from '../panels/Panel'
 import { useTranslation } from 'react-i18next'
+import { registrationIntent } from '../../lib/gameAnalytics'
 import { getAuthRedirectUrl } from '../../config/app'
 
 interface LoginModalProps {
@@ -33,6 +34,7 @@ export const LoginModal: React.FC<LoginModalProps> = ({ isOpen, close }) => {
         setMessage(t('auth.loginSuccess'))
         close()
       } else {
+        registrationIntent("email")
         const { error } = await supabase.auth.signUp({
           email,
           password,
@@ -53,6 +55,7 @@ export const LoginModal: React.FC<LoginModalProps> = ({ isOpen, close }) => {
   const handleGoogleLogin = async () => {
     setLoading(true)
     try {
+      registrationIntent("google")
       const { error } = await supabase.auth.signInWithOAuth({
         provider: 'google',
         options: {

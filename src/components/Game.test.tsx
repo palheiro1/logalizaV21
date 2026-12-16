@@ -5,7 +5,6 @@ import { expect, vi } from "vitest";
 import { Game } from "./Game";
 import { useAuth } from "../contexts/AuthContext";
 import { getDayString, getGlobalContentForDay } from "../hooks/useTodays";
-import { RESULT_READING_TIME_MS } from "../hooks/usePostGameGuide";
 import { getCountryName, sanitizeCountryName } from "../domain/countries";
 import listagemLigazons from "../domain/listagemLigazons";
 import { GAME_LANGUAGE } from "../i18n";
@@ -13,6 +12,7 @@ import { gameStorageKey } from "../domain/gameStorage";
 import { loadAllGuesses, saveGuesses } from "../domain/guess";
 import { statsService } from "../services/statsService";
 import { SettingsData } from "../hooks/useSettings";
+import { saveProgress, total } from "../fim-2026/storage";
 
 vi.mock("../contexts/AuthContext", () => ({ useAuth: vi.fn() }));
 vi.mock("canvas-confetti", () => ({ default: vi.fn() }));
@@ -33,6 +33,8 @@ function setAccount(id: string | null) {
 }
 
 beforeEach(() => {
+  // Each invitation test opts in explicitly, even on a production CI runner.
+  vi.stubEnv("VITE_FIM_2026_INVITE", "0");
   vi.clearAllMocks();
   vi.spyOn(HTMLMediaElement.prototype, "load").mockImplementation(() => {});
   vi.spyOn(HTMLMediaElement.prototype, "pause").mockImplementation(() => {});
@@ -45,6 +47,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  vi.unstubAllEnvs();
   vi.useRealTimers();
   vi.restoreAllMocks();
 });
@@ -72,8 +75,8 @@ function submitGuess(name: string) {
   fireEvent.click(screen.getByRole("button", { name: /Adivinhar/ }));
 }
 
-test("shows the winning result and links immediately, then opens the guide after the reading time and the confetti", async () => {
-  const clock = useGameClock("2026-10-25T12:00:00Z");
+test("keeps the result and resource links on the page even when confetti finishes", async () => {
+  useGameClock("2026-10-25T12:00:00Z");
   let finishConfetti!: () => void;
   vi.mocked(confetti).mockReturnValueOnce(new Promise<undefined>(resolve => {
     finishConfetti = () => resolve(undefined);
@@ -94,83 +97,38 @@ test("shows the winning result and links immediately, then opens the guide after
   expect(screen.getByRole("link", { name: "Ver o mapa das comarcas" })).toBeVisible();
   expect(confetti).toHaveBeenCalledWith(expect.objectContaining({ disableForReducedMotion: true }));
   expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-  await advanceTime(RESULT_READING_TIME_MS);
+  await advanceTime(10000);
   expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   await act(async () => { finishConfetti(); });
-  const dialog = within(screen.getByRole("dialog", { name: result }));
-  expect(dialog.getByRole("link", { name: /Saber mais sobre a imagem/ }))
-    .toHaveAttribute("href", photoUrl);
-  expect(dialog.getAllByAltText("").map(image => image.getAttribute("src"))).toContain(dailyPhoto);
-  const mapLink = dialog.getByRole("link", { name: /Ver o mapa das comarcas/ });
+  const links = screen.getByRole("navigation", { name: "Explorar a comarca de hoje" });
+  expect(within(links).getByRole("link", { name: "Saber mais sobre a imagem" })).toHaveAttribute("href", photoUrl);
+  expect(within(links).getAllByAltText("").map(image => image.getAttribute("src"))).toContain(dailyPhoto);
+  const mapLink = within(links).getByRole("link", { name: "Ver o mapa das comarcas" });
   expect(mapLink).toHaveAttribute("href", "/maps/mapa-das-comarcas.html");
   expect(within(mapLink).getByAltText("")).toHaveAttribute("src", expect.stringContaining(".webp"));
-  fireEvent.click(dialog.getByRole("button", { name: "Fechar" }));
-
-  const links = screen.getByRole("navigation", { name: "Explorar a comarca de hoje" });
-  expect(within(links).getByRole("link", { name: "Saber mais sobre a imagem" }))
-    .toHaveFocus();
-  expect(within(links).getByRole("link", { name: "Ver o mapa das comarcas" }))
-    .toHaveAttribute("href", "/maps/mapa-das-comarcas.html");
   const championship = screen.getByRole("heading", { name: "Campeonato mensal" });
-  expect(links.compareDocumentPosition(championship) & Node.DOCUMENT_POSITION_FOLLOWING)
-    .toBeTruthy();
-
+  expect(championship.compareDocumentPosition(links) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(screen.queryByRole("dialog")).toBeNull();
   view.unmount();
-  const revisit = renderDailyGame();
-  await advanceTime(RESULT_READING_TIME_MS);
-  expect(screen.getByRole("navigation")).toBeVisible();
-  expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-  expect(confetti).toHaveBeenCalledTimes(1);
-  revisit.unmount();
-
-  clock.mockReturnValue(Date.parse("2026-10-26T12:00:00Z"));
-  renderDailyGame();
-  submitGuess(getCountryName(GAME_LANGUAGE, getGlobalContentForDay(getDayString()).country));
-  await advanceTime(RESULT_READING_TIME_MS - 1);
-  expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-  await advanceTime(1);
-  expect(screen.getByRole("dialog")).toBeVisible();
-  expect(confetti).toHaveBeenCalledTimes(2);
 });
 
-test("reveals the answer on the fourth miss, waits before showing the recording and remembers the browser opt-out", async () => {
-  const clock = useGameClock("2026-10-24T12:00:00Z");
+test("shows recording and map after four misses without opening a dialog", async () => {
+  useGameClock("2026-10-24T12:00:00Z");
   setAccount(null);
-  const view = renderDailyGame();
+  renderDailyGame();
   for (const name of ["Chantada", "Vigo", "Lugo"]) {
     submitGuess(name);
-    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-    expect(screen.queryByRole("navigation")).not.toBeInTheDocument();
+    expect(screen.queryByRole("navigation")).toBeNull();
   }
   submitGuess("Ourense");
-
-  const result = "Esgotaste as tentativas. A comarca era Ponte Vedra";
-  expect(screen.getByRole("heading", { name: result })).toHaveFocus();
+  expect(screen.getByRole("heading", { name: "Esgotaste as tentativas. A comarca era Ponte Vedra" })).toHaveFocus();
   expect(confetti).not.toHaveBeenCalled();
-  expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-  await advanceTime(RESULT_READING_TIME_MS - 1);
-  expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
-  await advanceTime(1);
-  const dialog = within(screen.getByRole("dialog", { name: result }));
-  const recordingUrl = "https://apoi.museodopobo.gal/2953/";
-  expect(dialog.getByRole("link", { name: /Saber mais sobre a gravação/ }))
-    .toHaveAttribute("href", recordingUrl);
-  fireEvent.click(dialog.getByRole("button", { name: "Não voltar a mostrar" }));
-  expect(screen.getByRole("link", { name: "Saber mais sobre a gravação" }))
-    .toHaveAttribute("href", recordingUrl);
-  view.unmount();
-
-  clock.mockReturnValue(Date.parse("2026-10-25T12:00:00Z"));
-  setAccount("original");
-  renderDailyGame();
-  submitGuess(getCountryName(GAME_LANGUAGE, getGlobalContentForDay(getDayString()).country));
-  await advanceTime(RESULT_READING_TIME_MS);
-  expect(screen.getByRole("link", { name: "Saber mais sobre a imagem" })).toBeVisible();
-  expect(screen.getByRole("link", { name: "Ver o mapa das comarcas" })).toBeVisible();
-  expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /Saber mais sobre a gravação/ })).toHaveAttribute("href", "https://apoi.museodopobo.gal/2953/");
+  await advanceTime(10000);
+  expect(screen.queryByRole("dialog")).toBeNull();
 });
 
-test("lets the player enter a bonus during the pause and return to the result without an interruption", async () => {
+test("lets the player enter a bonus immediately and return to the result without an interruption", async () => {
   useGameClock("2026-10-25T12:00:00Z");
   setAccount(null);
   renderDailyGame();
@@ -179,7 +137,7 @@ test("lets the player enter a bonus during the pause and return to the result wi
   const result = "Acertaste à 2.ª tentativa! Terra de Montes";
   expect(screen.getByRole("heading", { name: result })).toHaveFocus();
   fireEvent.click(screen.getByRole("button", { name: "Jogar bónus dos concelhos" }));
-  await advanceTime(RESULT_READING_TIME_MS);
+  await advanceTime(10000);
   expect(screen.getByRole("heading", { name: "Adivinha os concelhos" })).toBeVisible();
   fireEvent.click(screen.getByRole("button", { name: "Voltar" }));
   expect(screen.getByRole("heading", { name: result })).toBeVisible();
@@ -187,14 +145,14 @@ test("lets the player enter a bonus during the pause and return to the result wi
   expect(confetti).toHaveBeenCalledTimes(1);
 });
 
-test("cancels a pending guide when leaving the game and keeps it from replaying on return", async () => {
+test("never replays the celebration on return", async () => {
   useGameClock("2026-10-25T12:00:00Z");
   setAccount(null);
   const game = renderDailyGame();
   submitGuess("Terra de Montes");
   game.unmount();
   renderDailyGame();
-  await advanceTime(RESULT_READING_TIME_MS);
+  await advanceTime(10000);
   expect(screen.getByRole("heading", { name: /Acertaste/ })).toBeVisible();
   expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   expect(localStorage.getItem(gameStorageKey("lastPostGameGuideDay"))).toBeNull();
@@ -261,4 +219,124 @@ test("does not overwrite aggregate statistics when account history could not be 
   await waitFor(() => expect(statsService.getMonthlyLeaderboard).toHaveBeenCalled());
   expect(statsService.syncDailyResultToSupabase).toHaveBeenCalledWith("original", day, [hit], false, false, false);
   expect(statsService.syncStatsToSupabase).not.toHaveBeenCalled();
+});
+
+function todaysComarca() {
+  return getCountryName(GAME_LANGUAGE, getGlobalContentForDay(getDayString()).country);
+}
+
+test("does not advertise the year-end quiz in December without explicit activation", async () => {
+  useGameClock("2026-12-15T12:00:00Z");
+  setAccount(null);
+  renderDailyGame();
+  submitGuess(todaysComarca());
+  await advanceTime(12000);
+  expect(screen.queryByText("As 40 do ano")).not.toBeInTheDocument();
+  expect(screen.queryByRole("dialog")).toBeNull();
+});
+
+test("a player who skips bonuses sees the invitation before guessing and after the win, under the bonus actions", async () => {
+  vi.stubEnv("VITE_FIM_2026_INVITE", "1");
+  useGameClock("2026-12-15T12:00:00Z");
+  setAccount(null);
+  renderDailyGame();
+  const top = screen.getByRole("link", { name: /As 40 do ano.*Jogar/ });
+  expect(top).toHaveAttribute("href", "/fim-2026/?jogar=1");
+  saveProgress({ answers: [1,2,3] });
+  fireEvent(window, new StorageEvent("storage"));
+  expect(top).toHaveTextContent("3/40");
+  expect(top).toHaveTextContent("Continuar");
+  submitGuess(todaysComarca());
+  expect(screen.getByRole("heading", { name: /Acertaste/ })).toHaveFocus();
+  const end = screen.getByRole("link", { name: /As 40 do ano.*Continuar/ });
+  const button = screen.getByRole("button", { name: "Jogar bónus dos concelhos" });
+  expect(button.compareDocumentPosition(end) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(end.compareDocumentPosition(screen.getByRole("heading", { name: "Campeonato mensal" })) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  await advanceTime(12000);
+  expect(screen.queryByRole("dialog")).toBeNull();
+});
+
+test("after a loss and after completion in another tab the result stays accessible without another invitation", () => {
+  vi.stubEnv("VITE_FIM_2026_INVITE", "1");
+  useGameClock("2026-12-17T12:00:00Z");
+  setAccount(null);
+  renderDailyGame();
+  const misses = ["Vigo", "Lugo", "Chantada", "Ourense", "Ortegal"].filter(name => name !== todaysComarca());
+  for (const name of misses.slice(0,4)) submitGuess(name);
+  expect(screen.getByRole("heading", { name: /Esgotaste as tentativas/ })).toBeVisible();
+  expect(screen.getByRole("link", { name: /As 40 do ano.*Jogar/ })).toBeVisible();
+  saveProgress({ answers: Array(total).fill(0) });
+  fireEvent(window, new StorageEvent("storage"));
+  expect(screen.queryByRole("dialog")).toBeNull();
+  expect(screen.getByRole("link", { name: /As 40 do ano.*Ver resultado e desafiar/ })).toHaveAttribute("href", "/fim-2026/");
+});
+
+test("hides the opening invitation on completion and expires at midnight in Galicia", async () => {
+  vi.stubEnv("VITE_FIM_2026_INVITE", "1");
+  const clock = useGameClock("2026-12-31T22:59:59Z");
+  setAccount(null);
+  saveProgress({ answers: Array(total).fill(1) });
+  renderDailyGame();
+  expect(screen.queryByText("As 40 do ano")).toBeNull();
+  submitGuess(todaysComarca());
+  expect(screen.getByText("As 40 do ano")).toBeVisible();
+  clock.mockReturnValue(Date.parse("2026-12-31T23:00:01Z"));
+  await advanceTime(2000);
+  expect(screen.queryByText("As 40 do ano")).toBeNull();
+});
+
+test("a visitor from the 40 can finish the daily, share the rematch and return without an automatic invitation", async () => {
+  useGameClock("2026-12-15T12:00:00Z");
+  setAccount(null);
+  vi.stubEnv("VITE_FIM_2026_INVITE", "1");
+  history.replaceState({}, "", "/?de=fim-2026&duelo=lost");
+  try {
+    renderDailyGame();
+    expect(screen.queryByText("As 40 do ano")).toBeNull();
+    expect(screen.getByText(/A seta e a distáncia/)).toBeVisible();
+    submitGuess(todaysComarca());
+    expect(screen.getByRole("button", { name: /Partilhar a desforra/ })).toBeVisible();
+    expect(screen.getByText(/1 de janeiro/)).toBeVisible();
+    expect(screen.getByRole("link", { name: /Voltar às 40/ })).toHaveAttribute("href", "/fim-2026/");
+    await advanceTime(12000);
+    expect(screen.queryByRole("dialog")).toBeNull();
+  } finally {
+    history.replaceState({}, "", "/");
+  }
+});
+
+test("a rematch hides the mark until the daily is over and compares only today's results", () => {
+  useGameClock("2026-12-15T12:00:00Z");
+  setAccount(null);
+  history.replaceState({}, "", "/?de=desforra&dia=2026-12-15&marca=3");
+  try {
+    const view = renderDailyGame();
+    expect(screen.getByText(/Aceitache a desforra/)).toBeVisible();
+    expect(screen.queryByText(/Rival 3/)).toBeNull();
+    submitGuess(todaysComarca());
+    expect(screen.getByText(/Ganhache a desforra! Ti 1\/4 · Rival 3\/4/)).toBeVisible();
+    view.unmount();
+    history.replaceState({}, "", "/?de=desforra&dia=2026-12-14&marca=3");
+    renderDailyGame();
+    expect(screen.queryByText(/Rival 3/)).toBeNull();
+  } finally {
+    history.replaceState({}, "", "/");
+  }
+});
+
+test("returning from the special flushes an interrupted save without showing another invitation", async () => {
+  vi.stubEnv("VITE_FIM_2026_INVITE", "1");
+  const { accountGames } = await import("../fim-2026/progressSync");
+  const read = vi.spyOn(accountGames, "read").mockResolvedValue(null);
+  const write = vi.spyOn(accountGames, "write").mockImplementation(async (_id,game) => ({...game, revision:1}));
+  history.replaceState({}, "", "/?de=fim-2026");
+  try {
+    saveProgress({ answers: [1,3], revealed:true }, "original");
+    renderDailyGame();
+    await waitFor(() => expect(write).toHaveBeenCalledWith("original", expect.objectContaining({ answers: [1,3] }), undefined));
+    expect(read).toHaveBeenCalledWith("original");
+    expect(screen.queryByText("As 40 do ano")).toBeNull();
+  } finally {
+    history.replaceState({}, "", "/");
+  }
 });

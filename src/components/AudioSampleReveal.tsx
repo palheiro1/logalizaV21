@@ -2,7 +2,10 @@ import React from "react";
 import { AudioSample } from "../domain/audioSamples";
 
 interface AudioSampleRevealProps {
-  sample: AudioSample;
+  sample: Pick<
+    AudioSample,
+    "recordUrl" | "sourceLabel" | "license" | "editingNote" | "recorder"
+  >;
   countryName: string;
   won: boolean;
   review?: boolean;
@@ -37,20 +40,8 @@ export function AudioSampleReveal({
 
       <div className="space-y-3 bg-white p-4 text-sm dark:bg-slate-800">
         <p>
-          Esta é a fala de{" "}
-          <strong>
-            {sample.speaker.replace(/^(Homem|Mulher)/, (word) =>
-              word.toLowerCase()
-            )}
-          </strong>
-          {sample.locationKind === "speaker-origin" ? ", de " : ", gravada em "}
-          <strong>{sample.locality}</strong> ({sample.municipality})
-          {sample.dateKind === "published"
-            ? ", publicada em "
-            : sample.locationKind === "speaker-origin"
-            ? ", numa gravaçom de "
-            : " em "}
-          {sample.recordedAt}.
+          Esta é umha amostra da fala de <strong>{countryName}</strong>. Umha
+          voz individual nom representa toda a fala da comarca.
         </p>
         {sample.license && (
           <p className="text-xs text-gray-500 dark:text-gray-400">
@@ -67,9 +58,10 @@ export function AudioSampleReveal({
           </p>
         )}
         <p className="text-xs text-gray-500 dark:text-gray-400">
-          Fonte: {sample.sourceLabel}, {sample.sourceRecord}. Créditos:{" "}
-          {sample.recorder}. Uma voz individual nom representa toda a fala da
-          comarca.
+          Fonte: {sample.sourceLabel}.
+          {sample.license && sample.recorder && (
+            <> Créditos: {sample.recorder}.</>
+          )}
         </p>
         {children ?? (
           <a
@@ -78,7 +70,7 @@ export function AudioSampleReveal({
             target="_blank"
             rel="noopener noreferrer"
           >
-            Ver a ficha da fonte ↗
+            Ver a ficha e os créditos da fonte ↗
           </a>
         )}
       </div>

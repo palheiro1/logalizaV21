@@ -39,3 +39,26 @@ test("Por onde imos keeps only the challenge and date for the OAuth return", () 
   expect(consumeGameReturn()).toBe("/por-onde-imos/");
   history.replaceState(null, "", "/");
 });
+
+test("keeps a challenge over OAuth without copying credentials, redirects or arbitrary query strings", () => {
+  const challenge = "#reto=1234567890abcdefghijk";
+  history.replaceState(
+    {},
+    "",
+    "/fim-2026/?jogar=1&next=https://example.com" + challenge
+  );
+  getAuthRedirectUrl();
+  history.replaceState({}, "", "/?code=private#access_token=secret");
+  expect(consumeGameReturn()).toBe("/fim-2026/?jogar=1" + challenge);
+  expect(consumeGameReturn()).toBeNull();
+  history.replaceState(
+    {},
+    "",
+    "/fim-2026/?prova=1#reto=123456789012345678&access_token=secret"
+  );
+  getAuthRedirectUrl();
+  expect(JSON.stringify(sessionStorage)).not.toContain("secret");
+  history.replaceState({}, "", "/?code=private");
+  expect(consumeGameReturn()).toBe("/fim-2026/");
+  history.replaceState({}, "", "/");
+});

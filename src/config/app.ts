@@ -14,6 +14,7 @@ const gameReturnKey = "logaliza.oauth.return";
 
 function routeSearch(search: string, game: string) {
   const request = new URLSearchParams(search);
+  if (game === "fim-2026") return request.get("jogar") === "1" ? "jogar=1" : "";
   const known = new URLSearchParams();
   const route = request.get("rota") || "";
   const day = request.get("dia") || "";
@@ -36,9 +37,15 @@ export function consumeGameReturn(): string | null {
     const saved = JSON.parse(raw);
     if (!Number.isFinite(saved.expires) || saved.expires < Date.now())
       return null;
-    const game = saved.game === "por-onde-imos" ? saved.game : "como-chegar";
+    const game = saved.game;
+    if (!["como-chegar", "por-onde-imos", "fim-2026"].includes(game))
+      return null;
+    const hash =
+      game === "fim-2026" && /^#reto=[a-zA-Z0-9_-]{18,104}$/.test(saved.hash)
+        ? saved.hash
+        : "";
     const search = routeSearch(saved.search, game);
-    return "/" + game + "/" + (search ? "?" + search : "");
+    return "/" + game + "/" + (search ? "?" + search : "") + hash;
   } catch {
     return null;
   }
@@ -47,7 +54,7 @@ export function consumeGameReturn(): string | null {
 export function getAuthRedirectUrl(): string {
   if (typeof window !== "undefined" && window.location.origin) {
     try {
-      const game = /^\/(como-chegar|por-onde-imos)\/?$/.exec(
+      const game = /^\/(como-chegar|por-onde-imos|fim-2026)\/?$/.exec(
         location.pathname
       )?.[1];
       if (game) {
@@ -56,6 +63,11 @@ export function getAuthRedirectUrl(): string {
           JSON.stringify({
             game,
             search: routeSearch(location.search, game),
+            hash:
+              game === "fim-2026" &&
+              /^#reto=[a-zA-Z0-9_-]{18,104}$/.test(location.hash)
+                ? location.hash
+                : undefined,
             expires: Date.now() + 30 * 60 * 1000,
           })
         );

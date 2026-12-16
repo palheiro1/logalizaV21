@@ -111,16 +111,7 @@ export function useTodays(dayString: string): [
     };
   }, [dayString, userId]);
 
-  const randomAngle = useMemo(
-    () => seedrandom.alea(dayString)() * 360,
-    [dayString]
-  );
-
-  const imageScale = useMemo(() => {
-    const normalizedAngle = 45 - (randomAngle % 90);
-    const radianAngle = (normalizedAngle * Math.PI) / 180;
-    return 1 / (Math.cos(radianAngle) * Math.sqrt(2));
-  }, [randomAngle]);
+  const { randomAngle, imageScale } = useMemo(() => getImageRotation(dayString), [dayString]);
 
   // Determine image number from global non-repeating pool
   const randomImageNumber = useMemo(() => {
@@ -142,6 +133,14 @@ export function useTodays(dayString: string): [
     remoteDailyResult,
     audioSample,
   ];
+}
+
+export function getImageRotation(dayString: string) {
+  const randomAngle = seedrandom.alea(dayString)() * 360;
+  const normalizedAngle = 45 - (randomAngle % 90);
+  const radianAngle = (normalizedAngle * Math.PI) / 180;
+  const imageScale = 1 / (Math.cos(radianAngle) * Math.sqrt(2));
+  return { randomAngle, imageScale };
 }
 
 // Removed old seeded random image selector (now using global pool)
