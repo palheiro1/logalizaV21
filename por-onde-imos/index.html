@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#faf9f4">
+  <title>Por onde imos? · Logaliza</title>
+  <meta name="description" content="Joga polas 51 comarcas da Galiza. Um desafio para cada dia da semana, descobertas no fim da viagem e rotas para partilhar.">
+  <meta property="og:title" content="Por onde imos? · Logaliza">
+  <meta property="og:description" content="De comarca em comarca, quantos passos precisas para chegar à meta?">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://logaliza.vercel.app/por-onde-imos-capa.jpg">
+  <meta property="og:image:alt" content="Por onde imos? O mapa da Galiza com acertos a verde e um erro a vermelho numha rota livre.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <!-- offline-css -->
+</head>
+<body>
+  <div id="root">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-loop" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M21 12a9 9 0 1 1-3-6.7L21 8m-6-.1h6V2"/></symbol>
+      <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4"/><path d="M5 11h14M12 4v7M8 14.5h.2m7.6 0h.2m-7 4L6.5 22m8.5-3.5 2.5 3.5M8 20h8"/></symbol>
+      <symbol id="i-arch" viewBox="0 0 24 24"><path d="M4 21V4h3v3h3V4h4v3h3V4h3v17H4Zm5 0v-5a3 3 0 1 1 6 0v5M3 10h18"/></symbol>
+      <symbol id="i-taste" viewBox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18m12 0V3c-3 1-5 5-5 11h5"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 16.5 2.6-6.4 6.4-2.6-2.6 6.4z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+      <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9.3 9a2.8 2.8 0 1 1 4.3 2.4c-1 .6-1.6 1.2-1.6 2.4m0 3.1v.15"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5.2 9 3l6 2.2L21 3v15.8L15 21l-6-2.2L3 21ZM9 3v15.8m6-13.6V21"/></symbol>
+      <symbol id="i-day" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4c6-4 9 4 15 0v10c-6 4-9-4-15 0"/><path d="M5 9c6-4 9 4 15 0M12.5 4v10"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-6 10-8 12-2-2-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="18.5" r="2.5"/><path d="M8 18.5h9a3.5 3.5 0 0 0 0-7H7a3.5 3.5 0 0 1 0-7h13m-4-3 4 3-4 3.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4.5 12h15"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3.5 12h17M14 5.5l6.5 6.5-6.5 6.5"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="12" r="3"/><path d="M8.6 10.5l6.8-4m-6.8 7 6.8 4"/></symbol>
+      <symbol id="i-ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="i-road" viewBox="0 0 24 24"><path d="M7 3 4 21M17 3l3 18M12 3v5m0 6v7"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 7q2 2 5 0t5 0t5 0t5 0M2 12q2 2 5 0t5 0t5 0t5 0M2 17q2 2 5 0t5 0t5 0t5 0"/></symbol>
+      <symbol id="i-walk" viewBox="0 0 24 24"><path d="m2 20 7-14 3.5 7L16 4l6 16Zm4.5-9 2.5 1 2-1 1.5 2M14 9l2 1 2-.8"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M14 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <div class="identity">
+        <a class="wordmark" href="/" aria-label="Logaliza">LO<span>G</span>ALI<span>Z</span>A</a>
+        <div class="name">Por onde imos<span>?</span></div>
+      </div>
+      <div class="tools">
+        <button id="choose" aria-label="Desafios" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Desafios</span><svg class="icon small" aria-hidden="true"><use href="#i-down"/></svg></button>
+        <button id="standings" hidden aria-label="Campeonato mensal" title="Campeonato mensal" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0ZM7 5H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4m-5 3v6m-4 1h8"/></svg><span>Campeonato</span></button>
+        <button id="help" aria-haspopup="dialog" aria-label="Como jogar"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg><span>Como jogar</span></button>
+        <div id="account" hidden></div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="board" hidden>
+    <section class="intro" aria-label="Desafio">
+      <div class="eyebrow">
+        <div id="when"></div>
+        <button id="myPoints" hidden aria-haspopup="dialog"></button>
+        <div class="cycle">
+          <button id="prev" aria-label="Desafio anterior" title="Desafio anterior"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button id="next" aria-label="Desafio seguinte" title="Desafio seguinte"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="heading">
+        <h1 id="title" tabindex="-1"></h1>
+        <button id="dismiss" aria-label="Fechar o teclado"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
+      </div>
+      <p id="note" hidden></p>
+      <ul id="finds" aria-label="Paragens da viagem" hidden></ul>
+      <section id="listening" aria-label="Gravaçom" hidden>
+        <audio id="clip" controls preload="none" aria-label="Escuita a gravaçom"></audio>
+        <button id="audioCredits" aria-label="Descriçom e créditos da gravaçom" title="Descriçom e créditos" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></button>
+      </section>
+    </section>
+    <div id="view">
+      <button id="easy" role="switch" aria-checked="false" aria-controls="map"><span class="switch"></span>Modo fácil</button>
+    <section id="map" aria-label="Mapa da Galiza">
+      <svg id="atlas" viewBox="-80 -80 1430 1240" role="img" aria-label="Mapa da Galiza">
+        <defs>
+          <pattern id="barred" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="22" height="22" fill="#ffe4d7"/><rect width="8" height="22" fill="#d8795b"/></pattern>
+          <path id="ripples" d="M0 0q10 10 20 0t20 0t20 0M11 17q10 10 20 0t20 0" fill="none" stroke="#61abb2" stroke-width="4" stroke-linecap="round"/>
+          <path id="gull" d="M0 0q12-6 23 5 7-14 22-12" fill="none" stroke="#325465" stroke-width="4" stroke-linecap="round"/>
+          <path id="shapes"/>
+        </defs>
+        <g id="chart">
+          <g class="ornaments" pointer-events="none">
+            <g opacity=".63">
+              <use href="#ripples" x="262" y="105"/>
+              <use href="#ripples" x="1160" y="288"/>
+              <use href="#ripples" x="18" y="753"/>
+              <use href="#ripples" x="382" y="975"/>
+              <use href="#ripples" x="1188" y="883"/>
+              <use href="#ripples" x="914" y="36"/>
+            </g>
+            <!-- Farol no Atlántico -->
+            <g transform="translate(-4 62) scale(.91)">
+              <use href="#gull" transform="translate(145 23) scale(.92)"/>
+              <use href="#gull" transform="translate(194 51) scale(.66)"/>
+              <use href="#gull" transform="translate(14 74) scale(.56)"/>
+              <path d="M-5 175h206m-190 13h68m24 3h51m-89 13h35" stroke="#71b1b8" stroke-linecap="round" stroke-width="4"/>
+              <path d="M36 162 71 123l61 4 36 38Z" fill="#7fb2a2"/>
+              <g stroke="#254b58" stroke-width="4" stroke-linejoin="round">
+                <path d="m57 158 13-96h37l13 96Z" fill="#fff9db"/>
+                <path d="m64 101 4-24h42l3 24Z" fill="#ed5448" stroke="none"/>
+                <path d="M59 141l3-23h53l3 23Z" fill="#ed5448" stroke="none"/>
+                <path d="m92 64 6 92h21l-13-92Z" fill="#254b58" opacity=".16" stroke="none"/>
+                <path d="M74 56V31h30v25Z" fill="#ffcf4f"/>
+                <path d="M89 31v23m0-50v11" fill="none"/>
+                <path d="m67 32 22-19 22 19Z" fill="#eb5448"/>
+                <path d="M62 50h54v12H62Z" fill="#fffae5"/>
+                <path d="M58 62h62M72 51v9m34-9v9m-17 0v-9" fill="none"/>
+                <path d="M82 84v9m-2 14v6" stroke-width="6"/>
+                <path d="m106 157 2-25 23-16 20 16v26Z" fill="#fffbec"/>
+                <path d="m100 132 27-21h17l19 21Z" fill="#e95648"/>
+              </g>
+              <path d="M122 157v-16h10v16Z" fill="#254b58"/>
+              <path d="M10 172 29 152l19-1 12-13 25 6 16 13 32-9 23 4 12 10 23 10Z" fill="#345c65"/>
+              <path d="m19 167 20-12 11 1 12-13 21 5 12 11-27-6-17 13Zm84-5 29-10 20 2-13 4-10-1Z" fill="#75a8a2"/>
+            </g>
+            <g transform="translate(1222 82)" fill="#284c5b">
+              <text y="-68" font-size="32" font-weight="850" text-anchor="middle">N</text>
+              <circle r="39" fill="none" stroke="#75aeb1" stroke-width="2.5"/>
+              <path d="m0-55 23 94L0 22l-23 17Z" stroke="#284c5b" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M0-45v64l19 13Z" fill="#fffcf0"/>
+              <path d="M-52 0h18m68 0h18M0 33v18" stroke="#284c5b" stroke-width="3.3"/>
+            </g>
+          </g>
+          <g class="coast" fill="none" stroke-linejoin="round" pointer-events="none">
+            <use href="#shapes" stroke="#9cd2d3" stroke-width="83"/>
+            <use href="#shapes" stroke="#cdeced" stroke-width="79"/>
+            <use href="#shapes" stroke="#9cd2d3" stroke-width="52"/>
+            <use href="#shapes" stroke="#cdeced" stroke-width="48"/>
+            <use href="#shapes" stroke="#b2dfe0" stroke-width="25"/>
+            <use href="#shapes" stroke="#699da5" stroke-width="7" transform="translate(0 5)"/>
+          </g>
+          <use href="#shapes" fill="#fffcef" stroke="#79a59e" stroke-width="3.5" stroke-linejoin="round" pointer-events="none"/>
+          <g id="regions"></g>
+          <g id="terrain" pointer-events="none"></g>
+          <g id="past" pointer-events="none"></g>
+          <g id="trail" pointer-events="none"></g>
+          <g id="errors" pointer-events="none"></g>
+          <g id="avoided" pointer-events="none"></g>
+          <g id="names" pointer-events="none" hidden></g>
+          <g id="markers" pointer-events="none"></g>
+        </g>
+      </svg>
+      <div id="tip" hidden></div>
+      <button id="labels" aria-pressed="false" hidden><span class="switch"></span>Nomes</button>
+      <div class="zoom">
+        <button id="out" aria-label="Reduzir mapa"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <button id="in" aria-label="Ampliar mapa"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      </div>
+    </section>
+      <div class="map-foot">
+        <div id="legend">
+          <span><svg class="icon" aria-hidden="true"><use href="#i-ok"/></svg>Acerto</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>Erro</span>
+        </div>
+        <button id="credits" aria-haspopup="dialog" aria-label="Fontes da cartografia">© OpenStreetMap · Fontes</button>
+      </div>
+    </div>
+    <section class="play" aria-label="A tua viagem">
+      <div id="active">
+        <h2 class="question"><label for="guess">Qual é a próxima comarca?</label></h2>
+        <div id="retryBox" hidden role="alert">
+          <button id="retry" class="outline">Retomar a partida</button>
+          <button id="practice">Só treinar</button>
+        </div>
+        <form id="answer">
+          <div class="typeBox">
+            <input id="guess" type="text" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60" placeholder="Escreve a comarca…" enterkeyhint="go" aria-describedby="message" required>
+            <ul id="guess-list" class="suggestions" role="listbox" aria-label="Comarcas" hidden></ul>
+            <span id="guess-status" class="sr" role="status"></span>
+          </div>
+          <button class="primary" id="go" type="submit" disabled>Avançar<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </form>
+        <div id="message" aria-live="polite" role="status"></div>
+        <div id="journey" aria-label="Comarcas visitadas"></div>
+      </div>
+      <div id="result" aria-live="polite" hidden>
+        <div class="outcome">
+          <h2 tabindex="-1" id="victory"></h2>
+          <p id="score"></p>
+        </div>
+        <section id="learning" aria-labelledby="discovery" hidden>
+          <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Descoberta</div>
+          <h3 id="discovery"></h3>
+          <p id="fact"></p>
+          <div id="references"></div>
+          <button id="read" aria-haspopup="dialog" aria-labelledby="readAction discovery"><span class="sr" id="readAction">Ler a descoberta</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </section>
+        <div id="summary">
+          <p id="advice"></p>
+          <div class="secondary">
+            <button id="trip" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span></span></button>
+            <button id="copy" aria-label="Copiar resultado"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar<span>resultado</span></button>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="share" class="primary"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>Partilhar</button>
+          <button id="advance" class="outline">Outro desafio<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <div id="copyStatus" role="status"></div>
+      </div>
+    </section>
+  </main>
+  <section id="loading" class="wrap"><p>A preparar o mapa…</p>
+    <noscript><p>Ativa o JavaScript para jogar no mapa e escolher as comarcas.</p></noscript>
+  </section>
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <div class="dialoghead"><h2 id="detailTitle"></h2><button class="close" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <div id="audioInfo" hidden></div>
+    <div id="tripDetails" hidden></div>
+    <div id="reading" hidden></div>
+    <textarea id="manualCopy" readonly aria-label="Texto para copiar" hidden></textarea>
+  </dialog>
+  <dialog id="forfeit" aria-labelledby="forfeitTitle">
+    <div class="dialoghead"><h2 id="forfeitTitle">Ativar o modo fácil?</h2></div>
+    <p>Podes continuar a viagem, mas o desafio de hoje ficará fora do campeonato, mesmo que voltes a ocultar as fronteiras.</p>
+    <div class="decide"><button id="keep" class="outline close" autofocus>Continuar a competir</button><button id="train" class="primary">Só treinar</button></div>
+  </dialog>
+  <dialog id="instructions" aria-labelledby="how">
+    <div class="dialoghead"><h2 id="how">Como jogar</h2><button class="close" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <p>Parte da comarca azul e chega à lilás. Escreve sempre o <b>nome de umha comarca</b>, mesmo que o enunciado fale de umha vila, um rio ou umha ponte.</p>
+    <ol>
+      <li>Começa a escrever e escolhe umha sugestom. Usa as setas e <b>Enter</b> ou preme <b>Avançar</b>. No <b>Modo fácil</b> vês as fronteiras e podes consultar os nomes no mapa.</li>
+      <li>Cada acerto fica a verde e revela o caminho percorrido. Um erro deixa umha cruz vermelha e continuas onde estavas. Repetir o mesmo erro nesse passo só conta umha vez.</li>
+      <li>Nos percursos marcados segue o traçado, mesmo que volte a entrar numha comarca. Nos de livre escolha podes procurar qualquer caminho sem repetir comarcas. Todas as paragens som obrigatórias.</li>
+    </ol>
+    <p>Quando a última ligaçom for válida, <b>chegas automaticamente</b>. A partida e a meta ficam fora da contagem. Umha viagem perfeita fai-se polo caminho mais curto e sem erros.</p>
+    <p>Há um novo desafio à meia-noite na Galiza. A categoria repete-se todas as semanas. Durante os testes podes jogar e repetir todas as viagens em <b>Desafios</b>. A partilha fica disponível na meta.</p>
+    <p id="champInfo" hidden>Entra com a conta da Logaliza e abre o <b>Desafio de hoje</b> para competir. A viagem vale 100 pontos. Perdes 25 por erro distinto em cada passo, até zero. Umha viagem perfeita soma mais 20. O modo fácil, as repetiçons e as outras rotas som de treino.</p>
+    <details id="mapsInfo"><summary>O mapa e as fontes</summary>
+      <p>Valem as 51 comarcas da Logaliza. Segue as ligaçons terrestres, exceto nas viagens que usam a ponte de Rande. Os pontos unem comarcas nos percursos de livre escolha. As linhas contínuas seguem o traçado geográfico simplificado.</p>
+      <p>Nas voltas, a partida e a meta contam entre as vizinhas. Nos rios, os troços representam as comarcas das margens indicadas. As pontes e os passos fechados reduzem-se a ligaçons entre comarcas. As áreas de fala descrevem usos locais, com variaçom dentro da mesma comarca.</p>
+      <p>As descobertas incluem as suas fontes. Traçados © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">colaboradores do OpenStreetMap</a> (ODbL), via OSRM, WaterwayMap e Waymarked Trails. Raia via <a href="https://www.geoboundaries.org/countryDownloads.html" target="_blank" rel="noopener noreferrer">geoBoundaries</a> (ODbL). Rede Natura 2000 e bacias hidrográficas © MITECO. Infraestruturas do Ministerio de Transportes y Movilidad Sostenible. Limites municipais do Instituto de Estudos do Território da Galiza.</p>
+      <ul id="sources"></ul>
+    </details>
+    <button class="primary close">Vamos lá!</button>
+  </dialog>
+  <dialog id="picker" aria-labelledby="pickTitle">
+    <div class="dialoghead"><h2 id="pickTitle">Desafios</h2><button class="close" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <p id="catalogIntro"></p>
+    <button id="daily"><svg class="icon" aria-hidden="true"><use href="#i-day"/></svg><span><b>Desafio de hoje</b><span id="todayName"></span></span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+    <div id="catalog">
+      <nav id="categories" aria-label="Categorias por dia da semana"></nav>
+      <section id="collection" aria-labelledby="groupName">
+        <h3 id="groupName"></h3>
+        <div id="games"></div>
+      </section>
+    </div>
+    <div class="pickerfoot">
+      <div id="gamePages">
+        <button id="earlier" aria-label="Desafios anteriores" aria-controls="games"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <span id="range" aria-live="polite"></span>
+        <button id="later" aria-label="Mais desafios" aria-controls="games"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+      <button id="create" class="outline"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Criar umha rota</button>
+    </div>
+  </dialog>
+  <dialog id="editor" aria-labelledby="editorTitle">
+    <div class="dialoghead"><h2 id="editorTitle">Cria umha rota</h2><button class="close" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <form id="custom">
+      <label for="from">Partida</label>
+      <div class="typeBox">
+            <input id="from" type="text" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60" placeholder="Escreve a comarca…" required>
+            <ul id="from-list" class="suggestions" role="listbox" aria-label="Comarca de partida" hidden></ul>
+            <span id="from-status" class="sr" role="status"></span>
+          </div>
+      <label for="to">Chegada</label>
+      <div class="typeBox">
+            <input id="to" type="text" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60" placeholder="Escreve a comarca…" required>
+            <ul id="to-list" class="suggestions" role="listbox" aria-label="Comarca de chegada" hidden></ul>
+            <span id="to-status" class="sr" role="status"></span>
+          </div>
+      <label for="avoid">Comarca a evitar <span>(opcional)</span></label>
+      <div class="typeBox">
+            <input id="avoid" type="text" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60" placeholder="Nenhumha" >
+            <ul id="avoid-list" class="suggestions" role="listbox" aria-label="Comarca a evitar" hidden></ul>
+            <span id="avoid-status" class="sr" role="status"></span>
+          </div>
+      <p id="customInfo" aria-live="polite"></p>
+      <button id="begin" class="primary">Jogar esta rota<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </form>
+  </dialog>
+  </div>
+  <script type="module" src="/src/por-onde-imos/main.tsx"></script>
+</body>
+</html>

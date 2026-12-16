@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { useTranslation } from "react-i18next";
-import { getCountryName, sanitizeCountryName, getCountryFilename } from "../domain/countries";
+import { getCountryName, sanitizeCountryName, dailyImagePath } from "../domain/countries";
 import { countries, srcImageFolder } from "../environment";
 import { useMode } from "../hooks/useMode";
 import { useNewsNotifications } from "../hooks/useNewsNotifications";
@@ -18,9 +18,9 @@ import { SettingsData } from "../hooks/useSettings";
 import MapPhase from "./MapPhase";
 import { useAuth } from "../contexts/AuthContext";
 import { calculateDailyScore, MAX_TRY_COUNT } from "../domain/scoring";
-import { recordGameGuess } from "../lib/gameAnalytics";
+import { recordGameGuess, recordBonus } from "../lib/gameAnalytics";
 import { MonthlyLeaderboardEntry, statsService } from "../services/statsService";
-import { MonthlyChampionshipSummary } from "./MonthlyChampionshipSummary";
+import { BonusActions, MonthlyChampionshipSummary } from "./MonthlyChampionshipSummary";
 import { PreviousMonthChampionshipScreen } from "./PreviousMonthChampionshipScreen";
 import { DateTime } from "luxon";
 import { AudioPilotPlayer } from "./AudioPilotPlayer";
@@ -30,6 +30,12 @@ import { MunicipalitiesPhase } from "./MunicipalitiesPhase";
 import { gameStorageKey, readGameStorage } from "../domain/gameStorage";
 import { getStatsData } from "../domain/stats";
 import { recoverMissedChampionshipResults } from "../services/championshipRecovery";
+import { DailyReturn, DailyWelcome } from "../fim-2026/Rematch";
+import { dailyEntry, DailyEntry } from "../fim-2026/rematch";
+import { useGalicianDay } from "../fim-2026/useGalicianDay";
+import { YearEndInvite } from "../fim-2026/YearEndInvite";
+import { useAnnualProgress } from "../fim-2026/useAnnualProgress";
+import { edition } from "../fim-2026/storage";
 
 interface GameProps {
   settingsData: SettingsData;
@@ -60,21 +66,20 @@ function getDevelopmentPreviewDayShift(): number {
 
 export function Game(props: GameProps) {
   const { user, loading } = useAuth();
-  const day = getDayString(props.settingsData.shiftDayCount + getDevelopmentPreviewDayShift());
+  const entry = dailyEntry();
+  const today = useGalicianDay(!!entry || import.meta.env.VITE_FIM_2026_INVITE === "1");
+  const day = entry ? today : getDayString(props.settingsData.shiftDayCount + getDevelopmentPreviewDayShift());
   if (loading) return null;
-  return <AccountGame key={`${user?.id ?? "guest"}:${day}`} {...props} />;
+  return <AccountGame key={`${user?.id ?? "guest"}:${day}`} {...props} dayString={day} entry={entry} />;
 }
 
-function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) {
+function AccountGame({
+  settingsData, updateSettings, onLoginClick, dayString, entry,
+}: GameProps & { dayString: string; entry: DailyEntry | null }) {
   const { t, i18n } = useTranslation();
   const { user, historyReady } = useAuth();
   const userId = user?.id;
   const storageKey = useCallback((key: string) => gameStorageKey(key, userId), [userId]);
-  const previewDayShift = getDevelopmentPreviewDayShift();
-  const dayString = useMemo(
-    () => getDayString(settingsData.shiftDayCount + previewDayShift),
-    [previewDayShift, settingsData.shiftDayCount]
-  );
   const gameDate = useMemo(
     () => DateTime.fromFormat(dayString, "yyyy-MM-dd"),
     [dayString]
@@ -110,26 +115,20 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
   );
   const normalizedCountryName = sanitizeCountryName(countryName);
 
-  let imageFilename = null;
-  const start = new Date("2023-01-13");
-  if (country != null && new Date() > start) {
-    imageFilename =
-      getCountryFilename(i18n.resolvedLanguage, country) +
-      randomImageNumber +
-      ".jpg";
-  }
-
-  const countryImageFolder = country
-    ? `images/${srcImageFolder}/${country.code.toLowerCase()}`
-    : null;
-  const srcImage = countryImageFolder
-    ? `${countryImageFolder}/${imageFilename ?? "mapa.png"}`
-    : null;
-  const mapImage = countryImageFolder ? `${countryImageFolder}/mapa.png` : null;
+  const srcImage = country ? dailyImagePath(country, randomImageNumber) : null;
+  const mapImage = country ? `/images/${srcImageFolder}/${country.code.toLowerCase()}/mapa.png` : null;
 
   const [currentGuess, setCurrentGuess] = useState("");
-  const { headingRef, finishRound, isOpen: guideOpen, dismiss: dismissGuide } =
-    usePostGameGuide(dayString, userId);
+  const yearEnd = import.meta.env.VITE_FIM_2026_INVITE === "1" && !entry &&
+    dayString.startsWith("2026-12-") && dayString === getDayString();
+  // Leaving the special immediately after an answer can interrupt its request.
+  // Flush any pending local game on arrival, even when the invitation is hidden.
+  const resumeSync = entry?.kind === "special" && !!userId && (
+    import.meta.env.VITE_FIM_2026_INVITE === "1" || import.meta.env.VITE_FIM_2026_RELEASE === "1"
+  );
+  const annual = useAnnualProgress(userId, yearEnd || resumeSync);
+  const showAnnual = yearEnd && annual.status !== "loading";
+  const { headingRef, finishRound } = usePostGameGuide();
   const [hideImageMode, setHideImageMode] = useMode("hideImageMode", dayString, settingsData.noImageMode, userId);
   const [rotationMode, setRotationMode] = useMode("rotationMode", dayString, settingsData.rotationMode, userId);
 
@@ -170,7 +169,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
     let cancelled = false;
 
     async function recoverMissedResults() {
-      if (!userId) {
+      if (!userId || edition === "review") {
         return;
       }
 
@@ -345,7 +344,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
     let cancelled = false;
 
     async function syncChampionshipResult() {
-      if (!gameEnded || guesses.length === 0) {
+      if (edition === "review" || !gameEnded || guesses.length === 0) {
         return;
       }
 
@@ -541,6 +540,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
   };
 
   const handleShieldGuess = (correct: boolean) => {
+    recordBonus(dayString, "shield", correct);
     setHasParticipatedInNewPhase(true);
     setShieldAttemptResult(correct ? "correct" : "wrong");
     if (correct) {
@@ -550,6 +550,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
   };
 
   const handleMapGuess = (correct: boolean) => {
+    recordBonus(dayString, "map", correct);
     setHasParticipatedInMapPhase(true);
     if (correct) {
       setGuessedMap(true);
@@ -558,6 +559,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
   };
 
   const handleMunicipalitiesGuess = (correct: boolean) => {
+    recordBonus(dayString, "municipalities", correct);
     setMunicipalitiesAttemptResult(correct ? "correct" : "wrong");
     if (correct) {
       setGuessedMunicipalities(true);
@@ -588,7 +590,6 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
   const resultGuide = (
     <PostGameGuide
       countryName={countryName}
-      resultLabel={resultLabel}
       photoUrl={srcImage}
       clueUrl={
         audioSample
@@ -596,8 +597,6 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
           : listagemLigazons[normalizedCountryName]?.[randomImageNumber]
       }
       isAudioDay={isAudioDay}
-      isOpen={guideOpen}
-      onDismiss={dismissGuide}
     />
   );
 
@@ -614,6 +613,8 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
               onLoginClick={onLoginClick}
             />
           )}
+          {showAnnual && !gameEnded && <YearEndInvite placement="start" count={annual.game.answers.length} />}
+          {entry && !gameEnded && <DailyWelcome entry={entry} day={dayString} />}
           {!isAudioDay && hideImageMode && !gameEnded && (
             <button
               className="font-bold border-2 p-1 rounded uppercase my-2 hover:bg-gray-50 active:bg-gray-100 dark:hover:bg-slate-800 dark:active:bg-slate-700"
@@ -681,20 +682,10 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
                     countryName={countryName}
                     won={dailyScore.won}
                     heading={resultHeading}
-                  >
-                    {resultGuide}
-                  </AudioSampleReveal>
-                ) : (
-                  <>
-                    {resultHeading}
-                    {resultGuide}
-                  </>
-                )}
-                <MonthlyChampionshipSummary
+                  />
+                ) : resultHeading}
+                <BonusActions
                   score={dailyScore}
-                  leaderboard={monthlyLeaderboard}
-                  currentUserId={userId}
-                  loading={championshipLoading}
                   canPlayShieldBonus={dailyScore.won && !shieldBonusAttempted}
                   canPlayMapBonus={
                     dailyScore.won &&
@@ -709,6 +700,14 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
                   onPlayMunicipalitiesBonus={() =>
                     setShowMunicipalitiesPhase(true)
                   }
+                />
+                {entry && <DailyReturn entry={entry} day={dayString} score={dailyScore} />}
+                {showAnnual && <YearEndInvite placement="end" count={annual.game.answers.length} />}
+                <MonthlyChampionshipSummary
+                  score={dailyScore}
+                  leaderboard={monthlyLeaderboard}
+                  currentUserId={userId}
+                  loading={championshipLoading}
                   onLoginClick={onLoginClick}
                 />
                 <Share
@@ -723,6 +722,7 @@ function AccountGame({ settingsData, updateSettings, onLoginClick }: GameProps) 
                   dailyScore={dailyScore}
                   audioMode={isAudioDay}
                 />
+                {resultGuide}
               </>
             ) : (
               <form onSubmit={handleSubmit}>

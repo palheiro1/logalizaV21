@@ -1,0 +1,63 @@
+#root dialog { margin:auto }
+#instructions ol { list-style:decimal }
+#mapsInfo ul { list-style:disc }
+#root #league .join, #root #accountButton:not(:has(.face)) { color:white; background:#12374e }
+#root #league .join:hover, #root #accountButton:not(:has(.face)):hover { background:#135479 }
+#league .dialoghead { gap:8px }
+#league .close { min-width:36px }
+#account { display:flex }
+#standings { color:#126151; background:#e1f1e9; padding:8px 12px }
+#standings:hover { background:#d2ecdf }
+#myPoints {
+  padding:4px 8px; min-height:27px; font-size:.74rem; border-radius:9px;
+  color:#4b6170; background:#e6edef; white-space:nowrap; margin:0 auto 0 9px;
+}
+#myPoints.ranked { color:#10614d; background:#ddf0e5 }
+#myPoints.scored { color:white; background:#126151 }
+#myPoints:hover { text-decoration:underline }
+#root .eyebrow #when { letter-spacing:.03em }
+#root .eyebrow #when .icon { flex:none }
+#root .eyebrow #when { min-width:0 }
+#root .eyebrow #when span { text-overflow:ellipsis; overflow:hidden; white-space:nowrap }
+#root .eyebrow .cycle { margin-left:auto }
+#answer[aria-busy="true"] { opacity:.65 }
+#root .tools { gap:6px }
+#root #help { padding-inline:8px }
+@media (max-width:1090px) {
+  #help span,.nickname {display:none}
+  #accountButton:has(.face) {padding:3px; border:none; background:none}
+}
+@media (max-width:880px) {
+  #standings span, #choose .small {display:none}
+  #standings {padding:7px; min-height:36px}
+  #root .tools {gap:4px}
+}
+@media (max-width:640px) {
+  #root .tools {gap:3px}
+  #myPoints {margin-left:6px; font-size:.68rem}
+  #accountButton {min-width:36px}
+  #accountButton:not(:has(.face)) {padding-inline:9px}
+}
+@media (max-width:430px) {
+  #choose span {display:none}
+  #root #choose,#root #standings,#root #help {width:35px; min-height:35px; padding:6px}
+  #root #choose .icon:first-child {width:21px}
+}
+@media (max-width:359px), (max-height:430px) {
+  #root .tools {gap:1px}
+  #root #accountButton:not(:has(.face)) {padding-inline:7px; font-size:.76rem}
+  #root #when .icon {display:none}
+  #root .eyebrow #when {letter-spacing:0}
+  #root .name {font-size:13px}
+}
+@media (max-width:329px) {
+  #root .name {font-size:12px}
+  #root .wordmark {font-size:18px}
+  #root #standings,#root #help,#root #choose {width:32px}
+}
+#league .month { margin-top:14px }
+.ReactModal__Content header button[aria-label="Fechar"] {
+  width:42px; min-height:42px; font-size:26px; line-height:1;
+}
+.ReactModal__Content header button[aria-label="Fechar"] > * { display:none }
+.ReactModal__Content header button[aria-label="Fechar"]::before { content:"×" }

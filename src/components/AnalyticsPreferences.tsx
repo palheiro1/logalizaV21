@@ -23,6 +23,8 @@ export function AnalyticsPreferences() {
     summary.current?.focus();
   }
 
+  if (import.meta.env.VITE_FIM_2026_STAGING === "1") return null;
+
   return (
     <details ref={disclosure} open={choice === null} className="my-4 rounded border border-gray-200 px-3 py-2 text-sm dark:border-gray-700">
       <summary ref={summary} className="cursor-pointer font-semibold">Privacidade e estatísticas</summary>
@@ -30,8 +32,8 @@ export function AnalyticsPreferences() {
         A Vercel conta visitas sem cookies para gerar estatísticas agregadas do Logaliza. Podes desativar a contagem aqui.
       </p>
       <p className="mt-2">
-        Se aceitares a medição adicional, contamos as partidas começadas e terminadas, as tentativas e a rede de origem.
-        Também medimos o desempenho e ativamos o Google Analytics. Podes jogar com qualquer escolha.
+        Se aceitares a medição adicional, contamos as partidas começadas e terminadas, as tentativas, os bónus e a origem da visita. Nas 40 do ano medimos onde se interrompe o jogo, a pontuaçom final, os convites, as partilhas e os registos, sem enviar nomes, ligaçons de desafio nem respostas às estatísticas. Também contamos quantas pessoas voltam a jogar um dia e sete dias depois de chegarem polo especial de fim de ano.
+        Medimos o desempenho e ativamos o Google Analytics. Podes jogar com qualquer escolha.
       </p>
       {browserOptsOut() ? (
         <p className="mt-2">O teu navegador pediu privacidade. As estatísticas estám desativadas.</p>

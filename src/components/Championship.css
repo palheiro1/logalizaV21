@@ -1,0 +1,180 @@
+#root dialog {
+  margin: auto;
+}
+#accountButton {
+  background: #14374b;
+  color: white;
+  gap: 8px;
+  min-width: 40px;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+#accountButton:has(.face) {
+  background: white;
+  border: 1px solid #d5e0e5;
+  color: var(--ink);
+  padding: 4px 10px 4px 5px;
+}
+#accountButton:hover {
+  background: #1b5165;
+  color: white;
+}
+.nickname {
+  max-width: 130px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.face {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+#forfeit .decide {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+#league {
+  width: min(495px, 95vw);
+  padding: 0;
+}
+#league section {
+  padding: 22px;
+}
+#league .close {
+  font-size: 25px;
+  padding: 3px;
+}
+#league .month {
+  font-weight: 700;
+  color: #205961;
+}
+#league .month:first-letter {
+  text-transform: uppercase;
+}
+.league-tabs {
+  display: flex;
+  gap: 5px;
+  border-radius: 12px;
+  background: #e7f0ef;
+  padding: 4px;
+}
+#league .league-tabs button {
+  flex: 1;
+  font-size: 14px;
+  min-height: 36px;
+  border-radius: 9px;
+}
+#league button[aria-pressed="true"] {
+  color: white;
+  background: #14374b;
+}
+#league .personal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: #106151;
+  padding: 12px;
+  border-radius: 10px;
+  background: #d6f1e5;
+}
+#league ol {
+  margin: 10px 0;
+  padding: 0;
+  max-height: 40dvh;
+  overflow: auto;
+  list-style: none;
+}
+#league li {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 11px 6px;
+  border-bottom: 1px solid #dde7e7;
+  margin: 0;
+  font-size: 14px;
+}
+#league li.mine {
+  background: #ebfaf4;
+}
+#league li div {
+  flex: 1;
+  min-width: 0;
+}
+#league li b {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#league li strong {
+  font-variant-numeric: tabular-nums;
+  width: 40px;
+  text-align: center;
+}
+#league li small {
+  display: block;
+  font-weight: 450;
+  color: var(--muted);
+}
+#league .up,
+#league .delta {
+  font-size: 12px;
+  font-weight: 600;
+  width: 29px;
+  text-align: center;
+}
+#league .up {
+  color: #096650;
+}
+#league summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  padding: 10px 0;
+}
+#league .join {
+  width: 100%;
+  margin-top: 7px;
+  font-size: 14px;
+}
+#league p .outline {
+  margin: 9px 0;
+  display: block;
+}
+.ReactModal__Overlay {
+  z-index: 20;
+}
+@media (max-width: 700px) {
+  #accountButton {
+    min-height: 36px;
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+  #accountButton:has(.face) {
+    border: none;
+    padding: 0;
+  }
+  .nickname {
+    display: none;
+  }
+  #league section {
+    padding: 15px;
+  }
+  #league li {
+    gap: 5px;
+    font-size: 13px;
+  }
+  #league li strong {
+    width: 35px;
+  }
+  #league #league-title {
+    font-size: 21px;
+  }
+}

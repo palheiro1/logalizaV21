@@ -6,9 +6,24 @@ export type Json =
   | { [key: string]: Json | undefined }
   | Json[]
 
+interface AnnualGame {
+  user_id: string
+  edition: 'review' | '2026'
+  answers: number[]
+  revealed: boolean
+  challenge_name: string | null
+  rival: string | null
+}
+
 export interface Database {
   public: {
     Tables: {
+      fim_2026_progress: {
+        Row: AnnualGame & { revision: number; updated_at: string }
+        Insert: AnnualGame
+        Update: Omit<AnnualGame, 'user_id' | 'edition'>
+        Relationships: []
+      }
       user_profiles: {
         Row: {
           id: string
@@ -131,6 +146,47 @@ export interface Database {
       }
     }
     Functions: {
+      get_imos_day: {
+        Args: Record<never, never>
+        Returns: Json
+      }
+      play_imos: {
+        Args: {
+          expected_user: string
+          target_day: string
+          challenge: string
+          suffix: string[]
+          command: 'read' | 'pick' | 'easy'
+          region: string | null
+          expected_version: number
+          request_id: string
+        }
+        Returns: Json
+      }
+      get_imos_monthly_leaderboard: {
+        Args: { previous_month: boolean }
+        Returns: Json
+      }
+      get_route_day: {
+        Args: Record<never, never>
+        Returns: Json
+      }
+      play_route: {
+        Args: {
+          expected_user: string
+          target_day: string
+          mode: 'classic' | 'detour'
+          command: 'read' | 'pick' | 'easy' | 'hint'
+          region: string | null
+          expected_version: number
+          request_id: string
+        }
+        Returns: Json
+      }
+      get_route_monthly_leaderboard: {
+        Args: { previous_month: boolean }
+        Returns: Json
+      }
       get_user_rank: {
         Args: {
           user_id: string

@@ -1,8 +1,8 @@
 import { inject, type BeforeSendEvent } from "@vercel/analytics";
 import { injectSpeedInsights } from "@vercel/speed-insights";
-import { forgetAnalyticsHistory, readConsent, rememberEntry } from "./gameAnalytics";
+import { forgetAnalyticsHistory, readConsent, rememberEntry, isMeasurementDisabled } from "./gameAnalytics";
 
-// This is the site's existing Google page-view stream. Game events live in Vercel.
+// Reuse the site's existing GA4 stream only after explicit opt-in.
 const googleId = "G-QV9JMD11ZD";
 declare global {
   interface Window {
@@ -35,6 +35,7 @@ function isInternalTest(url: URL): boolean {
 }
 
 function beforeSendWebAnalytics(event: BeforeSendEvent): BeforeSendEvent | null {
+  if (isMeasurementDisabled()) return null;
   const choice = readConsent();
   if (choice === "denied" || (event.type === "event" && choice !== "granted")) return null;
   if (event.type === "pageview" && isInternalTest(new URL(location.href))) return null;
@@ -47,6 +48,7 @@ let additionalAnalyticsActive = false;
 let googleInitialized = false;
 
 export function configureAnalytics(): void {
+  if (isMeasurementDisabled()) return;
   const choice = readConsent();
   const granted = choice === "granted";
   window["ga-disable-G-QV9JMD11ZD"] = !granted;

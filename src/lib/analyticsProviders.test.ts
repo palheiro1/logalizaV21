@@ -40,7 +40,7 @@ test("counts visits without campaign tags by default and requires consent for ad
 
   history.replaceState({}, "", "?utm_source=logaliza_qa&utm_medium=test");
   expect(send(pageview)).toBeNull();
-  expect(send(event)).not.toBeNull();
+  expect(send(event)).toBeNull();
   expect(sendVital(vital)).toBeNull();
   history.replaceState({}, "", "/");
 

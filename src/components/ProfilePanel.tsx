@@ -13,6 +13,13 @@ import { statsService, UserProfile } from "../services/statsService";
 import { AnalyticsPreferences } from "./AnalyticsPreferences";
 import { Panel } from "./panels/Panel";
 
+const AnnualProfile =
+  import.meta.env.VITE_FIM_2026_INVITE === "1" ||
+  import.meta.env.VITE_FIM_2026_STAGING === "1" ||
+  import.meta.env.VITE_FIM_2026_RELEASE === "1"
+    ? React.lazy(() => import("../fim-2026/AnnualProfile"))
+    : null;
+
 interface ProfilePanelProps {
   isOpen: boolean;
   close: () => void;
@@ -221,6 +228,11 @@ export const ProfilePanel: React.FC<ProfilePanelProps> = ({ isOpen, close }) => 
           </>
         )}
       </form>
+      {isOpen && user && AnnualProfile && (
+        <React.Suspense fallback={null}>
+          <AnnualProfile userId={user.id} close={close} />
+        </React.Suspense>
+      )}
       <AnalyticsPreferences />
     </Panel>
   );
