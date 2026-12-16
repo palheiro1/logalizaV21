@@ -125,3 +125,25 @@ test("applies server removals to acknowledged history while preserving offline p
   expect(localStorage.getItem(gameStorageKey("guessedShield-2026-09-02", "original"))).toBeNull();
   expect(getStatsData("original").played).toBe(2);
 });
+
+test("the routes game shares the profile without loading or claiming original games", async () => {
+  render(<AuthProvider syncOriginalHistory={false}><AccountView /></AuthProvider>);
+  await screen.findByText("original:original");
+  act(() => notifyAuth("SIGNED_IN", session("secondary")));
+  await screen.findByText("secondary:secondary");
+  expect(statsService.loadAccountHistory).not.toHaveBeenCalled();
+  expect(statsService.syncStatsToSupabase).not.toHaveBeenCalled();
+  expect(localStorage.length).toBe(0);
+});
+
+test("the first sign-in from routes creates one shared profile, even on token refresh", async () => {
+  vi.mocked(statsService.getUserProfile).mockResolvedValueOnce(null);
+  vi.mocked(statsService.createUserProfile).mockResolvedValueOnce({ id: "original", username: "original" } as any);
+  render(<AuthProvider syncOriginalHistory={false}><AccountView /></AuthProvider>);
+  await screen.findByText("original:original");
+  act(() => notifyAuth("TOKEN_REFRESHED", session("original")));
+  expect(statsService.createUserProfile).toHaveBeenCalledWith("original", "original");
+  expect(statsService.createUserProfile).toHaveBeenCalledTimes(1);
+  expect(statsService.loadAccountHistory).not.toHaveBeenCalled();
+  expect(statsService.syncStatsToSupabase).not.toHaveBeenCalled();
+});

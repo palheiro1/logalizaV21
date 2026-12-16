@@ -210,18 +210,31 @@ async function syncDailyResultWithLegacyUpsert(
 
 export const statsService = {
   async createUserProfile(userId: string, username: string): Promise<UserProfile | null> {
-    const { data, error } = await supabase
+    const insert = (name: string) => supabase
       .from('user_profiles')
       .insert([
         {
           id: userId,
-          username,
+          username: name,
           avatar_emoji: DEFAULT_AVATAR_EMOJI,
           avatar_color: DEFAULT_AVATAR_COLOR
         }
       ])
       .select()
       .single()
+
+    const initialName = username.slice(0, 50)
+    let { data, error } = await insert(initialName)
+    if (error?.code === '23505') {
+      // Another tab may already have created this account's profile.
+      const current = await statsService.getUserProfile(userId)
+      if (current) return current
+
+      // Different email addresses can share the same local part.
+      const retry = await insert(`user_${crypto.randomUUID().slice(0, 8)}`)
+      data = retry.data
+      error = retry.error
+    }
 
     if (error) {
       if (error.code === 'PGRST204' && error.message.includes('avatar_')) {
@@ -230,7 +243,7 @@ export const statsService = {
           .insert([
             {
               id: userId,
-              username
+              username: initialName
             }
           ])
           .select()
@@ -261,7 +274,7 @@ export const statsService = {
       .from('user_profiles')
       .select('*')
       .eq('id', userId)
-      .single()
+      .maybeSingle()
 
     if (error) {
       console.error('Error fetching user profile:', error)

@@ -5,15 +5,31 @@ import { consentKey } from "./lib/gameAnalytics";
 import "./index.css";
 import "./i18n";
 import App from "./App";
+import { consumeGameReturn } from "./config/app";
+import { supabase } from "./lib/supabase";
 import * as serviceWorkerRegistration from "./serviceWorkerRegistration";
 import reportWebVitals from "./reportWebVitals";
 
-ReactDOM.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-  document.getElementById("root")
-);
+function mount() {
+  ReactDOM.render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>,
+    document.getElementById("root")
+  );
+}
+
+// Let Supabase consume the OAuth callback on its configured origin before
+// going back to the game. Never forward the URL fragment or its credentials.
+const returnTo = consumeGameReturn();
+if (returnTo) {
+  supabase.auth.getSession().then(({ data }) => {
+    if (data.session) window.location.replace(returnTo);
+    else mount();
+  }, mount);
+} else {
+  mount();
+}
 
 configureAnalytics();
 window.addEventListener("storage", (event) => {

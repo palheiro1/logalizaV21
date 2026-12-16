@@ -1,0 +1,48 @@
+// Gera a mesma partida num único HTML para abrir sem servidor ou publicar.
+// Executar com Node 24 a partir do repositório, sem tocar no dist da Logaliza.
+import { readFile, mkdir, writeFile } from "node:fs/promises";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { build } from "vite";
+import { recordings } from "../por-onde-imos/falas.mjs";
+
+const src = new URL("../por-onde-imos/", import.meta.url);
+const out = new URL("../output/", import.meta.url);
+const [html, css, favicon] = await Promise.all([
+  readFile(new URL("index.html", src), "utf8"),
+  readFile(new URL("estilo.css", src), "utf8"),
+  readFile(new URL("favicon.png", src), "base64"),
+]);
+const bundle = await build({
+  configFile: false,
+  root: fileURLToPath(src),
+  publicDir: false,
+  build: {
+    lib: { entry: fileURLToPath(new URL("jogo.mjs", src)), name: "Rotas", formats: ["iife"] },
+    target: "es2020",
+    write: false,
+  },
+});
+const script = bundle[0].output[0].code;
+let standalone = html
+  .replace('href="/" aria-label="Logaliza"','href="https://logaliza.vercel.app/" aria-label="Logaliza"')
+  .replace('href="favicon.png"', 'href="data:image/png;base64,' + favicon + '"')
+  .replace('<!-- offline-css -->', () => '<style>\n'+css+'</style>')
+  .replace('<script type="module" src="/src/por-onde-imos/main.tsx"></script>', () => '<script>\n'+script.replace(/<\/script/gi,'<\\/script')+'\nRotas.start();</script>');
+// No servidor os áudios só se pedem ao escuitá-los. A cópia para abrir
+// localmente inclui os dous excertos, sem modificar os MP3 creditados.
+const webDirectory = process.argv[2];
+if (webDirectory) {
+  await mkdir(join(webDirectory,"audio/"), { recursive: true });
+  await writeFile(join(webDirectory,"index.html"), standalone.replaceAll("../audio/","./audio/"));
+  await writeFile(join(webDirectory,"capa.jpg"), await readFile(new URL("por-onde-imos-capa.jpg",out)));
+  await writeFile(join(webDirectory,"favicon.ico"), await readFile(new URL("../public/favicon.ico",src)));
+}
+for (const {file} of Object.values(recordings)) {
+  if (!standalone.includes(file)) throw new Error("Falta a gravaçom " + file);
+  const audio = await readFile(new URL("../public/"+file.slice(3),import.meta.url));
+  if (webDirectory) await writeFile(join(webDirectory,file.slice(3)),audio);
+  standalone = standalone.replaceAll(file,"data:audio/mpeg;base64,"+audio.toString("base64"));
+}
+await mkdir(out, { recursive: true });
+await writeFile(new URL("por-onde-imos.html", out), standalone);

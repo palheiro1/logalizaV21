@@ -1,0 +1,595 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#152e43;--muted:#52697a;--grey:#d7e1e3;--blue:#1262ac;--red:#c04330;--mint:#096650;--fog:#f8f9f5;--paper:#fff;--f:Inter,"Segoe UI",system-ui,sans-serif}
+html{background:var(--fog);color:var(--ink);font:16px/1.45 var(--f);-webkit-font-smoothing:antialiased}
+body,:where(#root) h1,:where(#root) h2,:where(#root) p{margin:0}
+:where(#root) button,:where(#root) select{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
+:where(#root) button{border:none;background:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 13px;border-radius:12px;font-weight:650;transition:transform .14s}
+:where(#root) button:hover{background:#e8edeb}
+:where(#root) button:active{transform:translateY(1px)}
+:where(#root) button:focus-visible,:where(#root) select:focus-visible,:where(#root) textarea:focus-visible{outline:3px solid #087ab9;outline-offset:3px}
+:where(#root) button:disabled{cursor:default}
+[hidden]{display:none!important}
+.ui{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:where(#root) header{border-bottom:1px solid var(--grey)}
+.shell{margin:auto;width:min(1140px,93%)}
+.top{display:flex;align-items:center;justify-content:space-between;min-height:75px;gap:8px}
+.brand{font-family:"Inter Display",var(--f);color:#152937;letter-spacing:-.05em;font-weight:900;font-size:26px;line-height:1}
+.brand span,:where(#root) h1 span{color:#e94243}
+.tools{display:flex;align-items:center;font-size:.885rem;gap:10px}
+#choose{border:1px solid #cedbdd;background:#fff;gap:10px}
+#choose:hover{background:#edf4f5}
+.map{grid-area:map;position:relative;overflow:hidden;isolation:isolate;border-radius:26px;border:1px solid #b1cfd1;align-self:start;background-color:#cce9ec;background-image:linear-gradient(to right,#73a9af26 1px,transparent 1px),linear-gradient(to bottom,#73a9af26 1px,transparent 1px),radial-gradient(ellipse at 70% 27%,#e0f2ed88,transparent 75%);background-size:50px 50px,50px 50px,auto}
+#atlas{display:block;width:100%;aspect-ratio:1.102;overflow:hidden;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.district{stroke:#829f9f;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;fill:#fffcf1}
+.district.opt{stroke-width:4;stroke:var(--a);fill:var(--t)}
+#regions.playable .district{cursor:pointer}
+.district.closed{fill:url(#bar);stroke:#664b45;stroke-width:4}
+@media (hover:hover){#regions.playable .district:not([data-result]):hover{fill:#ffe292;stroke:#ba7b13}}
+#signs,#routes{pointer-events:none}
+#signs text{font-family:var(--f);font-weight:770}
+.badge{position:absolute;bottom:15px;left:15px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:12px;color:#234965;font-weight:640;line-height:1.4;padding:7px 10px;border-radius:8px;background:#ffffffdb;pointer-events:none;max-width:80%}
+.badge::before{content:"";width:12px;height:12px;flex-shrink:0;border:1.5px solid var(--a);background:var(--t);border-radius:3px}
+#enlarge{position:absolute;padding:0;bottom:13px;right:13px;width:40px;height:40px;min-height:40px;background:#ffffffde;border:1px solid #abc8cb}
+#enlarge:hover{background:white}
+#enlarge .ui{width:19px;height:19px}
+#map.large{position:fixed;inset:0;z-index:5;display:grid;place-items:center;align-self:stretch;border-radius:0}
+#map.large #atlas{height:100dvh;max-height:none;aspect-ratio:auto}
+@media (max-aspect-ratio:4/5){
+ #map.large{display:block;overflow:auto;overscroll-behavior:contain}
+ #map.large #atlas{width:max(155vw,640px);touch-action:pan-x pan-y pinch-zoom}
+ #map.large #enlarge,#map.large .badge{position:fixed}
+}
+#map.large #enlarge{top:12px;bottom:auto}
+body.zoom{overflow:hidden}
+:where(#root) dialog{background:white;border:none;color:var(--ink);width:min(440px,93vw);padding:24px;border-radius:23px;box-shadow:0 12px 50px #19364930;max-height:88dvh}
+:where(#root) dialog::backdrop{background:#122c42aa}
+.dialoghead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.dialoghead h2{font-size:24px}
+.close{padding:8px;min-width:40px}
+:where(#root) dialog ol{padding-left:22px;font-size:15px}
+:where(#root) dialog li{padding-left:4px;margin-bottom:10px}
+:where(#root) dialog p{margin:10px 0;font-size:14px;color:var(--muted)}
+:where(#root) dialog b{color:var(--ink)}
+#start{width:100%;margin-top:10px}
+#list{display:grid;gap:5px}
+#list button{display:flex;justify-content:space-between;width:100%;gap:5px;border:1px solid var(--grey);border-radius:10px;min-height:53px;font-size:14px}
+#list button[aria-current=true]{background:#e5f2f1;color:#10534e;border-color:#8ebdbb}
+#list small{color:#586c78;font-weight:510}
+#list em{font-size:12px;color:#12695c;font-style:normal}
+#list .ui{height:17px;width:17px}
+#lite{max-width:620px;margin:0 auto;padding:24px 18px 42px}
+#lite h1{margin-top:24px;font-size:clamp(31px,5vw,43px)}
+#lite p{margin:10px 0}
+#lite .notice{font-size:14px;color:var(--muted)}
+#nojs{position:relative;--height:clamp(170px,28vh,295px);padding-top:var(--height);margin-top:16px}
+#nojs svg{position:absolute;top:0;left:0;width:100%;height:var(--height);pointer-events:none}
+#nojs .simplemap{background:#d9eef0;border-radius:20px}
+#nojs:has(#trip :is(.r0,.r1,.r10,.r11):checked) .origin{--LUG:visible}
+#nojs:has(#trip :is(.r0,.r1):checked) .end{--PON:visible}
+#nojs:has(#trip :is(.r2,.r3):checked) .origin{--COR:visible}
+#nojs:has(#trip :is(.r2,.r3):checked) .end{--VIG:visible}
+#nojs:has(#trip :is(.r4,.r5):checked) .origin{--OUR:visible}
+#nojs:has(#trip :is(.r4,.r5):checked) .end{--TRA:visible}
+#nojs:has(#trip :is(.r6,.r7):checked) .origin{--COS:visible}
+#nojs:has(#trip :is(.r6,.r7):checked) .end{--TLE:visible}
+#nojs:has(#trip :is(.r8,.r9):checked) .origin{--COM:visible}
+#nojs:has(#trip :is(.r8,.r9):checked) .end{--VDO:visible}
+#nojs:has(#trip :is(.r10,.r11):checked) .end{--BAM:visible}
+#nojs:has(#trip :is(.r12,.r13):checked) .origin{--VIG:visible}
+#nojs:has(#trip :is(.r12,.r13):checked) .end{--MAR:visible}
+#nojs .assess{display:none}
+#nojs .assess svg{fill:var(--area,#ff998b);stroke:var(--border,#b8322b);stroke-width:6;stroke-linejoin:round}
+#lite label{display:block;font-weight:650;font-size:15px;margin-top:12px}
+#lite select{display:block;width:100%;border:1px solid #b5cdd1;background:#fff;color:var(--ink);border-radius:11px;padding:12px;font:inherit;margin-top:5px}
+#lite .bad,#lite .win{font-size:14px;font-weight:590;padding:10px;border-radius:10px}
+#lite .bad{color:#982d19;background:#f6e1d7;display:var(--invalid,block)}
+#lite .win{background:#d7eee6;color:var(--mint);display:none}
+#lite button{font-size:14px;margin-top:14px}
+#lite .stage .stage{display:none}
+#nojs .stage>select:valid+.assess{display:block}
+#nojs select:has(.MAR:checked)+.assess{--MAR:visible}
+#nojs select:has(.TCH:checked)+.assess{--TCH:visible}
+#nojs select:has(.TNA:checked)+.assess{--TNA:visible}
+#nojs select:has(.BUR:checked)+.assess{--BUR:visible}
+#nojs select:has(.LUG:checked)+.assess{--LUG:visible}
+#nojs select:has(.ULH:checked)+.assess{--ULH:visible}
+#nojs select:has(.ORT:checked)+.assess{--ORT:visible}
+#nojs select:has(.TRA:checked)+.assess{--TRA:visible}
+#nojs select:has(.EUM:checked)+.assess{--EUM:visible}
+#nojs select:has(.COR:checked)+.assess{--COR:visible}
+#nojs select:has(.BER:checked)+.assess{--BER:visible}
+#nojs select:has(.COS:checked)+.assess{--COS:visible}
+#nojs select:has(.MUR:checked)+.assess{--MUR:visible}
+#nojs select:has(.BAR:checked)+.assess{--BAR:visible}
+#nojs select:has(.TMO:checked)+.assess{--TMO:visible}
+#nojs select:has(.VIG:checked)+.assess{--VIG:visible}
+#nojs select:has(.BAM:checked)+.assess{--BAM:visible}
+#nojs select:has(.RIB:checked)+.assess{--RIB:visible}
+#nojs select:has(.CEL:checked)+.assess{--CEL:visible}
+#nojs select:has(.BAL:checked)+.assess{--BAL:visible}
+#nojs select:has(.LIM:checked)+.assess{--LIM:visible}
+#nojs select:has(.ARN:checked)+.assess{--ARN:visible}
+#nojs select:has(.MON:checked)+.assess{--MON:visible}
+#nojs select:has(.VIA:checked)+.assess{--VIA:visible}
+#nojs select:has(.SEA:checked)+.assess{--SEA:visible}
+#nojs select:has(.VDO:checked)+.assess{--VDO:visible}
+#nojs select:has(.CAB:checked)+.assess{--CAB:visible}
+#nojs select:has(.TCA:checked)+.assess{--TCA:visible}
+#nojs select:has(.DEC:checked)+.assess{--DEC:visible}
+#nojs select:has(.CAR:checked)+.assess{--CAR:visible}
+#nojs select:has(.OUR:checked)+.assess{--OUR:visible}
+#nojs select:has(.TLE:checked)+.assess{--TLE:visible}
+#nojs select:has(.COU:checked)+.assess{--COU:visible}
+#nojs select:has(.SAR:checked)+.assess{--SAR:visible}
+#nojs select:has(.ANC:checked)+.assess{--ANC:visible}
+#nojs select:has(.BEZ:checked)+.assess{--BEZ:visible}
+#nojs select:has(.SAL:checked)+.assess{--SAL:visible}
+#nojs select:has(.PON:checked)+.assess{--PON:visible}
+#nojs select:has(.MOR:checked)+.assess{--MOR:visible}
+#nojs select:has(.TAV:checked)+.assess{--TAV:visible}
+#nojs select:has(.CHA:checked)+.assess{--CHA:visible}
+#nojs select:has(.ARC:checked)+.assess{--ARC:visible}
+#nojs select:has(.TME:checked)+.assess{--TME:visible}
+#nojs select:has(.MAS:checked)+.assess{--MAS:visible}
+#nojs select:has(.COM:checked)+.assess{--COM:visible}
+#nojs select:has(.CAL:checked)+.assess{--CAL:visible}
+#nojs select:has(.ORD:checked)+.assess{--ORD:visible}
+#nojs select:has(.VDI:checked)+.assess{--VDI:visible}
+#nojs select:has(.PAR:checked)+.assess{--PAR:visible}
+#nojs select:has(.CND:checked)+.assess{--CND:visible}
+#nojs select:has(.TTR:checked)+.assess{--TTR:visible}
+:where(#root) :is(#trip:has(.r0:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r0:checked)~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r0:checked)~.stage #st3:has(:checked:is(.TMO)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.CHA,.TME,.ULH)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.CHA))~.stage #st2:has(:checked:is(.DEC,.OUR)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.TME))~.stage #st2:has(:checked:is(.ARC,.DEC)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.ULH))~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.ARC))~.stage #st3:has(:checked:is(.COM)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.DEC))~.stage #st3:has(:checked:is(.COM,.TAV)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.OUR))~.stage #st3:has(:checked:is(.RIB)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.COM))~.stage #st4:has(:checked:is(.CAL)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.RIB))~.stage #st4:has(:checked:is(.TMO)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.CAL,.TMO)),
+#trip:has(.r2:checked)~.stage #st1:has(:checked:is(.ORD)),
+#trip:has(.r2:checked)~.stage #st2:has(:checked:is(.COM)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.CAL,.TAV)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.CAL))~.stage #st4:has(:checked:is(.PON,.TMO)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.TMO)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.MAS,.ORD)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.MAS))~.stage #st2:has(:checked:is(.ARC,.TME)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.ORD))~.stage #st2:has(:checked:is(.ARC)),
+#trip:has(.r3:checked)~.stage #st3:has(:checked:is(.DEC)),
+#trip:has(.r3:checked)~.stage #st4:has(:checked:is(.CAR,.TAV)),
+#trip:has(.r3:checked)~.stage #st5:has(:checked:is(.TMO)),
+#trip:has(.r4:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r4:checked)~.stage #st2:has(:checked:is(.LUG)),
+#trip:has(.r4:checked)~.stage #st3:has(:checked:is(.TCH)),
+#trip:has(.r4:checked)~.stage #st4:has(:checked:is(.EUM,.ORT)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CAR,.CHA)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CAR))~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CHA))~.stage #st2:has(:checked:is(.DEC,.ULH)),
+#trip:has(.r5:checked)~.stage #st2:has(:checked:is(.DEC))~.stage #st3:has(:checked:is(.ARC,.TME)),
+#trip:has(.r5:checked)~.stage #st2:has(:checked:is(.ULH))~.stage #st3:has(:checked:is(.TME)),
+#trip:has(.r5:checked)~.stage #st3:has(:checked:is(.ARC))~.stage #st4:has(:checked:is(.MAS)),
+#trip:has(.r5:checked)~.stage #st3:has(:checked:is(.TME))~.stage #st4:has(:checked:is(.MAS,.TCH)),
+#trip:has(.r5:checked)~.stage #st4:has(:checked:is(.MAS))~.stage #st5:has(:checked:is(.EUM)),
+#trip:has(.r5:checked)~.stage #st4:has(:checked:is(.TCH))~.stage #st5:has(:checked:is(.EUM,.ORT)),
+#trip:has(.r6:checked)~.stage #st1:has(:checked:is(.COM)),
+#trip:has(.r6:checked)~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r6:checked)~.stage #st3:has(:checked:is(.CHA)),
+#trip:has(.r7:checked)~.stage #st1:has(:checked:is(.COM)),
+#trip:has(.r7:checked)~.stage #st2:has(:checked:is(.TAV)),
+#trip:has(.r7:checked)~.stage #st3:has(:checked:is(.CAR)),
+#trip:has(.r7:checked)~.stage #st4:has(:checked:is(.CHA,.OUR)),
+#trip:has(.r8:checked)~.stage #st1:has(:checked:is(.DEC)),
+#trip:has(.r8:checked)~.stage #st2:has(:checked:is(.CHA)),
+#trip:has(.r8:checked)~.stage #st3:has(:checked:is(.SAR,.TLE)),
+#trip:has(.r8:checked)~.stage #st4:has(:checked:is(.COU)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.ARC,.DEC,.TAV)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.ARC))~.stage #st2:has(:checked:is(.TME)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.DEC))~.stage #st2:has(:checked:is(.CAR,.CHA,.TME,.ULH)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.TAV))~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.OUR)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.CHA))~.stage #st3:has(:checked:is(.LUG,.OUR,.SAR,.TLE)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.TME,.ULH))~.stage #st3:has(:checked:is(.LUG)),
+#trip:has(.r9:checked)~.stage #st3:has(:checked:is(.LUG,.SAR))~.stage #st4:has(:checked:is(.ANC)),
+#trip:has(.r9:checked)~.stage #st3:has(:checked:is(.OUR,.TLE))~.stage #st4:has(:checked:is(.TCA)),
+#trip:has(.r9:checked)~.stage #st4:has(:checked:is(.ANC))~.stage #st5:has(:checked:is(.BEZ)),
+#trip:has(.r9:checked)~.stage #st4:has(:checked:is(.TCA))~.stage #st5:has(:checked:is(.TTR)),
+#trip:has(.r10:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r10:checked)~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r10:checked)~.stage #st3:has(:checked:is(.TMO)),
+#trip:has(.r10:checked)~.stage #st4:has(:checked:is(.CND,.VIG)),
+#trip:has(.r11:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.CAR,.OUR)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.RIB)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.OUR))~.stage #st3:has(:checked:is(.CEL,.RIB)),
+#trip:has(.r11:checked)~.stage #st4:has(:checked:is(.PAR)),
+#trip:has(.r11:checked)~.stage #st5:has(:checked:is(.CND)),
+#trip:has(.r12:checked)~.stage #st1:has(:checked:is(.TMO)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.CAR,.TAV)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.CHA,.DEC)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.TAV))~.stage #st3:has(:checked:is(.DEC)),
+#trip:has(.r12:checked)~.stage #st3:has(:checked:is(.CHA))~.stage #st4:has(:checked:is(.LUG)),
+#trip:has(.r12:checked)~.stage #st3:has(:checked:is(.DEC))~.stage #st4:has(:checked:is(.TME)),
+#trip:has(.r12:checked)~.stage #st4:has(:checked:is(.LUG))~.stage #st5:has(:checked:is(.BUR,.TCH)),
+#trip:has(.r12:checked)~.stage #st4:has(:checked:is(.TME))~.stage #st5:has(:checked:is(.TCH)),
+#trip:has(.r13:checked)~.stage #st1:has(:checked:is(.PON)),
+#trip:has(.r13:checked)~.stage #st2:has(:checked:is(.CAL)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.COM,.TAV)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.COM))~.stage #st4:has(:checked:is(.ARC,.DEC,.ORD)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.DEC)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.ARC))~.stage #st5:has(:checked:is(.MAS,.TME)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.DEC))~.stage #st5:has(:checked:is(.TME)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.ORD))~.stage #st5:has(:checked:is(.MAS)),
+#trip:has(.r13:checked)~.stage #st5:has(:checked:is(.MAS))~.stage #st6:has(:checked:is(.EUM,.TCH)),
+#trip:has(.r13:checked)~.stage #st5:has(:checked:is(.TME))~.stage #st6:has(:checked:is(.TCH)))~.stage{display:block}
+:where(#root) :is(#trip:has(.r0:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r0:checked)~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r0:checked)~.stage #st3:has(:checked:is(.TMO)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.CHA,.TME,.ULH)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.CHA))~.stage #st2:has(:checked:is(.DEC,.OUR)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.TME))~.stage #st2:has(:checked:is(.ARC,.DEC)),
+#trip:has(.r1:checked)~.stage #st1:has(:checked:is(.ULH))~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.ARC))~.stage #st3:has(:checked:is(.COM)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.DEC))~.stage #st3:has(:checked:is(.COM,.TAV)),
+#trip:has(.r1:checked)~.stage #st2:has(:checked:is(.OUR))~.stage #st3:has(:checked:is(.RIB)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.COM))~.stage #st4:has(:checked:is(.CAL)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.RIB))~.stage #st4:has(:checked:is(.TMO)),
+#trip:has(.r1:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.CAL,.TMO)),
+#trip:has(.r2:checked)~.stage #st1:has(:checked:is(.ORD)),
+#trip:has(.r2:checked)~.stage #st2:has(:checked:is(.COM)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.CAL,.TAV)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.CAL))~.stage #st4:has(:checked:is(.PON,.TMO)),
+#trip:has(.r2:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.TMO)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.MAS,.ORD)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.MAS))~.stage #st2:has(:checked:is(.ARC,.TME)),
+#trip:has(.r3:checked)~.stage #st1:has(:checked:is(.ORD))~.stage #st2:has(:checked:is(.ARC)),
+#trip:has(.r3:checked)~.stage #st3:has(:checked:is(.DEC)),
+#trip:has(.r3:checked)~.stage #st4:has(:checked:is(.CAR,.TAV)),
+#trip:has(.r3:checked)~.stage #st5:has(:checked:is(.TMO)),
+#trip:has(.r4:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r4:checked)~.stage #st2:has(:checked:is(.LUG)),
+#trip:has(.r4:checked)~.stage #st3:has(:checked:is(.TCH)),
+#trip:has(.r4:checked)~.stage #st4:has(:checked:is(.EUM,.ORT)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CAR,.CHA)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CAR))~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r5:checked)~.stage #st1:has(:checked:is(.CHA))~.stage #st2:has(:checked:is(.DEC,.ULH)),
+#trip:has(.r5:checked)~.stage #st2:has(:checked:is(.DEC))~.stage #st3:has(:checked:is(.ARC,.TME)),
+#trip:has(.r5:checked)~.stage #st2:has(:checked:is(.ULH))~.stage #st3:has(:checked:is(.TME)),
+#trip:has(.r5:checked)~.stage #st3:has(:checked:is(.ARC))~.stage #st4:has(:checked:is(.MAS)),
+#trip:has(.r5:checked)~.stage #st3:has(:checked:is(.TME))~.stage #st4:has(:checked:is(.MAS,.TCH)),
+#trip:has(.r5:checked)~.stage #st4:has(:checked:is(.MAS))~.stage #st5:has(:checked:is(.EUM)),
+#trip:has(.r5:checked)~.stage #st4:has(:checked:is(.TCH))~.stage #st5:has(:checked:is(.EUM,.ORT)),
+#trip:has(.r6:checked)~.stage #st1:has(:checked:is(.COM)),
+#trip:has(.r6:checked)~.stage #st2:has(:checked:is(.DEC)),
+#trip:has(.r6:checked)~.stage #st3:has(:checked:is(.CHA)),
+#trip:has(.r7:checked)~.stage #st1:has(:checked:is(.COM)),
+#trip:has(.r7:checked)~.stage #st2:has(:checked:is(.TAV)),
+#trip:has(.r7:checked)~.stage #st3:has(:checked:is(.CAR)),
+#trip:has(.r7:checked)~.stage #st4:has(:checked:is(.CHA,.OUR)),
+#trip:has(.r8:checked)~.stage #st1:has(:checked:is(.DEC)),
+#trip:has(.r8:checked)~.stage #st2:has(:checked:is(.CHA)),
+#trip:has(.r8:checked)~.stage #st3:has(:checked:is(.SAR,.TLE)),
+#trip:has(.r8:checked)~.stage #st4:has(:checked:is(.COU)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.ARC,.DEC,.TAV)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.ARC))~.stage #st2:has(:checked:is(.TME)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.DEC))~.stage #st2:has(:checked:is(.CAR,.CHA,.TME,.ULH)),
+#trip:has(.r9:checked)~.stage #st1:has(:checked:is(.TAV))~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.OUR)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.CHA))~.stage #st3:has(:checked:is(.LUG,.OUR,.SAR,.TLE)),
+#trip:has(.r9:checked)~.stage #st2:has(:checked:is(.TME,.ULH))~.stage #st3:has(:checked:is(.LUG)),
+#trip:has(.r9:checked)~.stage #st3:has(:checked:is(.LUG,.SAR))~.stage #st4:has(:checked:is(.ANC)),
+#trip:has(.r9:checked)~.stage #st3:has(:checked:is(.OUR,.TLE))~.stage #st4:has(:checked:is(.TCA)),
+#trip:has(.r9:checked)~.stage #st4:has(:checked:is(.ANC))~.stage #st5:has(:checked:is(.BEZ)),
+#trip:has(.r9:checked)~.stage #st4:has(:checked:is(.TCA))~.stage #st5:has(:checked:is(.TTR)),
+#trip:has(.r10:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r10:checked)~.stage #st2:has(:checked:is(.CAR)),
+#trip:has(.r10:checked)~.stage #st3:has(:checked:is(.TMO)),
+#trip:has(.r10:checked)~.stage #st4:has(:checked:is(.CND,.VIG)),
+#trip:has(.r11:checked)~.stage #st1:has(:checked:is(.CHA)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.CAR,.OUR)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.RIB)),
+#trip:has(.r11:checked)~.stage #st2:has(:checked:is(.OUR))~.stage #st3:has(:checked:is(.CEL,.RIB)),
+#trip:has(.r11:checked)~.stage #st4:has(:checked:is(.PAR)),
+#trip:has(.r11:checked)~.stage #st5:has(:checked:is(.CND)),
+#trip:has(.r12:checked)~.stage #st1:has(:checked:is(.TMO)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.CAR,.TAV)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.CAR))~.stage #st3:has(:checked:is(.CHA,.DEC)),
+#trip:has(.r12:checked)~.stage #st2:has(:checked:is(.TAV))~.stage #st3:has(:checked:is(.DEC)),
+#trip:has(.r12:checked)~.stage #st3:has(:checked:is(.CHA))~.stage #st4:has(:checked:is(.LUG)),
+#trip:has(.r12:checked)~.stage #st3:has(:checked:is(.DEC))~.stage #st4:has(:checked:is(.TME)),
+#trip:has(.r12:checked)~.stage #st4:has(:checked:is(.LUG))~.stage #st5:has(:checked:is(.BUR,.TCH)),
+#trip:has(.r12:checked)~.stage #st4:has(:checked:is(.TME))~.stage #st5:has(:checked:is(.TCH)),
+#trip:has(.r13:checked)~.stage #st1:has(:checked:is(.PON)),
+#trip:has(.r13:checked)~.stage #st2:has(:checked:is(.CAL)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.COM,.TAV)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.COM))~.stage #st4:has(:checked:is(.ARC,.DEC,.ORD)),
+#trip:has(.r13:checked)~.stage #st3:has(:checked:is(.TAV))~.stage #st4:has(:checked:is(.DEC)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.ARC))~.stage #st5:has(:checked:is(.MAS,.TME)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.DEC))~.stage #st5:has(:checked:is(.TME)),
+#trip:has(.r13:checked)~.stage #st4:has(:checked:is(.ORD))~.stage #st5:has(:checked:is(.MAS)),
+#trip:has(.r13:checked)~.stage #st5:has(:checked:is(.MAS))~.stage #st6:has(:checked:is(.EUM,.TCH)),
+#trip:has(.r13:checked)~.stage #st5:has(:checked:is(.TME))~.stage #st6:has(:checked:is(.TCH)))~.assess{--invalid:none;--area:#68d39c;--border:#08774c}
+:where(#root) :is(#trip:has(.r0:checked)~.stage #st4:has(:checked:is(.PON)),
+#trip:has(.r1:checked)~.stage #st5:has(:checked:is(.PON)),
+#trip:has(.r2:checked)~.stage #st5:has(:checked:is(.VIG)),
+#trip:has(.r3:checked)~.stage #st6:has(:checked:is(.VIG)),
+#trip:has(.r4:checked)~.stage #st5:has(:checked:is(.TRA)),
+#trip:has(.r5:checked)~.stage #st6:has(:checked:is(.TRA)),
+#trip:has(.r6:checked)~.stage #st4:has(:checked:is(.TLE)),
+#trip:has(.r7:checked)~.stage #st5:has(:checked:is(.TLE)),
+#trip:has(.r8:checked)~.stage #st5:has(:checked:is(.VDO)),
+#trip:has(.r9:checked)~.stage #st6:has(:checked:is(.VDO)),
+#trip:has(.r10:checked)~.stage #st5:has(:checked:is(.BAM)),
+#trip:has(.r11:checked)~.stage #st6:has(:checked:is(.BAM)),
+#trip:has(.r12:checked)~.stage #st6:has(:checked:is(.MAR)),
+#trip:has(.r13:checked)~.stage #st7:has(:checked:is(.MAR)))~.win{display:block}
+:where(#root) :is(#trip:has(.r0:checked)~.stage #st4:has(:checked:is(.PON)),
+#trip:has(.r1:checked)~.stage #st5:has(:checked:is(.PON)),
+#trip:has(.r2:checked)~.stage #st5:has(:checked:is(.VIG)),
+#trip:has(.r3:checked)~.stage #st6:has(:checked:is(.VIG)),
+#trip:has(.r4:checked)~.stage #st5:has(:checked:is(.TRA)),
+#trip:has(.r5:checked)~.stage #st6:has(:checked:is(.TRA)),
+#trip:has(.r6:checked)~.stage #st4:has(:checked:is(.TLE)),
+#trip:has(.r7:checked)~.stage #st5:has(:checked:is(.TLE)),
+#trip:has(.r8:checked)~.stage #st5:has(:checked:is(.VDO)),
+#trip:has(.r9:checked)~.stage #st6:has(:checked:is(.VDO)),
+#trip:has(.r10:checked)~.stage #st5:has(:checked:is(.BAM)),
+#trip:has(.r11:checked)~.stage #st6:has(:checked:is(.BAM)),
+#trip:has(.r12:checked)~.stage #st6:has(:checked:is(.MAR)),
+#trip:has(.r13:checked)~.stage #st7:has(:checked:is(.MAR)))~.assess{--invalid:none;--area:#68d39c;--border:#08774c}
+
+:root{--ink:#122f43;--fog:#f6f8f6;--grey:#d7e3e3;--a:#1262ac;--t:#c4e6ff}
+:where(#root) header{background:#fff}
+.shell{width:min(1110px,93%)}
+.top{min-height:68px}
+:where(#root) button{line-height:1.3}
+#choose .ui:last-child{width:16px}
+.intro{grid-area:intro;min-width:0}
+.play{grid-area:play;min-width:0}
+.poster{border-radius:24px;min-height:190px;background:linear-gradient(100deg,#e0f2f1 0%,#e0f2f1 41%,#b0e1ec 100%);position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;box-shadow:0 1px 0 #3466821c}
+.coast{height:100%;position:absolute;right:0;bottom:0;pointer-events:none;z-index:-1}
+.prompt{padding:25px 0 25px 30px;width:68%}
+.date{display:flex;align-items:center;gap:6px;color:#175b62;font-size:12px;font-weight:760;text-transform:uppercase;letter-spacing:.085em}
+.date .ui{width:16px;height:16px}
+:where(#root) h1,:where(#root) h2{letter-spacing:-.04em}
+:where(#root) h1{font:830 clamp(33px,3.55vw,43px)/1.07 "Inter Display",var(--f);letter-spacing:-.047em;margin:12px 0}
+:where(#root) h1.long{font-size:35px}
+:where(#root) h1.longer{font-size:29px}
+#goal{color:#254c5c;font-size:15px}
+#goal b{font-weight:780}
+.settings,.qrow,.actions,.modes,.progress{display:flex;align-items:center}
+.settings,.actions,.qrow{justify-content:space-between}
+.settings{gap:9px;margin:17px 0}
+.modes{background:#e2eae9;border-radius:13px;font-size:14px;gap:3px;padding:4px}
+.modes button{min-height:37px;border-radius:10px;padding:7px 15px;color:#4b606c;gap:8px}
+.modes .ui{width:18px;height:18px}
+.modes button[aria-pressed=true],.solid{background:var(--ink);color:#fff;box-shadow:0 2px 3px #15344b14}
+.solid:hover{background:#24516a}
+.outline{border:1px solid #b1c6cb;background:#fff}
+#easy{font-size:14px;gap:8px;padding:7px 3px 7px 9px;color:#324d5f}
+#easy .ui{width:18px}
+#easy i{background:#7c909c;border-radius:20px;position:relative;width:40px;height:23px;margin-left:3px}
+#easy i::before{content:'';position:absolute;left:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #23405a50}
+#easy[aria-checked=true] i{background:#086f61}
+#easy[aria-checked=true] i:before{left:20px}
+#easy[aria-checked=true]{color:#056357}
+.progress{padding:18px 0;border-block:1px solid var(--grey);display:block}
+#track{display:flex;align-items:center;gap:12px}
+#track .pin{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:740;line-height:1.2;color:#105e9f}
+#track .pin:last-child{color:#674598;text-align:right}
+#track .ui{width:18px;height:18px;stroke-width:2.4}
+#track .link{display:flex;align-items:center;flex:1;gap:7px;color:#527488}
+#track .link:before,#track .link:after{content:"";flex:1;border-top:1px dashed #91aab3}
+#track .link.complete{color:var(--mint)}
+#track .link.complete:before,#track .link.complete:after{border-top:2px solid currentColor}
+#journey{font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.6}
+#journey:empty,#copied:empty{display:none}
+#journey span{color:#708894;padding:0 4px}
+#journey b{color:var(--mint)}
+.qrow{gap:8px;margin:19px 0 13px}
+:where(#root) h2{font-size:22px;font-weight:770;line-height:1.24}
+#ask span{color:#0a5d9c}
+#hint{font-size:14px;min-height:37px;color:#744d13;background:#fff7dc;border:1px solid #dcb875;gap:5px;padding:7px 11px;flex-shrink:0}
+#hint svg{width:17px;height:17px}
+#hint:hover{background:#ffeeb7}
+#hint:disabled{opacity:.64}
+#feedback{font-size:14px;line-height:1.48;color:var(--muted);min-height:1.65em;margin:16px 0 22px}
+#feedback.bad{color:#a3361e}
+#feedback.clue{color:#83530b}
+#feedback.good{color:var(--mint)}
+.actions{border-top:1px solid var(--grey);padding-top:16px;flex-wrap:wrap;gap:8px;font-size:14px}
+.actions .ui{width:17px;height:17px}
+#restart{color:var(--muted);padding:8px 4px}
+#restart:disabled{opacity:.5}
+#advance{background:#e0eaeb;margin-left:auto}
+#share{padding:12px 17px}
+.won{display:flex;align-items:center;gap:15px;padding:22px 0}
+.cup{display:grid;place-items:center;flex-shrink:0;border-radius:50%;background:#fceaba;color:#95550b;width:55px;height:55px}
+.cup .ui{width:29px;height:29px}
+#winTitle{color:var(--mint);font-size:25px;outline:none}
+#score{font-size:14px;color:#36505d;margin-top:4px}
+#score strong{display:block;color:var(--ink);font-size:1.08em;margin-bottom:3px;text-wrap:balance}
+#newTrip{width:100%;margin-bottom:13px}
+#list{gap:7px}
+#list button{min-height:48px;display:grid;grid-template-columns:39px 1fr 19px;text-align:left;padding:10px;font-size:14px;gap:5px}
+#list button span{line-height:1.35}
+#create label{display:block;font-size:14px;font-weight:660;margin-top:16px}
+#create small{color:var(--muted);font-weight:520;font-size:13px}
+:where(#root) select{appearance:auto;width:100%;padding:10px;border:1px solid #b5c8ca;border-radius:9px;background:#fff;margin-top:5px}
+#swap{padding:6px 0;font-size:13px;color:var(--blue);margin-top:5px;min-height:34px}
+#swap+label{margin-top:4px}
+#begin{width:100%}
+#begin:disabled{opacity:.55}
+#editorStatus{margin:14px 0}
+#editorStatus.bad{color:#a43721}
+#copy{font:15px/1.53 var(--f);color:var(--ink);width:100%;height:265px;resize:vertical;border-radius:13px;background:#f0f7f6;border:1px solid #bfd4cf;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+#shareActions{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;font-size:14px}
+#shareActions button{flex-grow:1}
+#copied{font-size:13px;color:var(--mint);margin:13px 0 0}
+#map{--a:#1164a4;--t:#a8dbff}
+#map .district.origin,#nojs .simplemap .origin{fill:#579fe8;stroke:#125a9d;stroke-width:5;stroke-linejoin:round}
+#map .district.end,#nojs .simplemap .end{fill:#c5a5f5;stroke:#674598;stroke-width:5;stroke-linejoin:round}
+#map .district.tip{fill:#ffda6f;stroke:#aa6815;stroke-width:6}
+#map .district.correct{fill:#68d39c;stroke:#08774c;stroke-width:5}
+#map .district.wrong{fill:#ff998b;stroke:#b8322b;stroke-width:5}
+#map .district.wrong.tip{stroke:#b16b03;stroke-width:8}
+
+#map .badge{font-size:12px}
+@media(min-width:950px){
+ .with-map .poster{min-height:140px;border-radius:19px}
+ .with-map .prompt{padding:18px 0 18px 20px;width:72%}
+ .with-map .coast{height:100%;max-width:81%;right:0;bottom:0}
+ .with-map h1{font-size:30px;margin:8px 0}
+ .with-map h1.long{font-size:26px}
+ .with-map h1.longer{font-size:23px}
+ .with-map .settings{margin:13px 0}
+ .with-map .progress{padding:14px 0}
+ .with-map #track .pin{font-size:14px}
+ .with-map .modes button{padding:7px 10px}
+ .with-map .qrow{margin:14px 0 10px}
+ .with-map #feedback{margin:14px 0}
+}
+@media(max-width:949px){
+ .badge{bottom:8px;left:8px}
+ #enlarge{bottom:8px;right:8px}
+}
+@media(max-width:700px){
+ .shell,:where(#root) main.shell{width:calc(100% - 32px)}
+ .top{min-height:60px}.brand{font-size:23px}.tools{gap:6px}.tools button{font-size:13px;min-height:38px;padding:5px 8px}#choose{gap:6px}
+ #help span{display:none}#help{padding:6px}#help svg{width:23px;height:23px}
+ .poster{min-height:155px;border-radius:17px}
+ .prompt{padding:19px 0 18px 18px;width:73%}
+ .coast{max-width:89%;right:-2%;height:auto}
+ :where(#root) h1{font-size:clamp(26px,5.9vw,36px);margin:9px 0}
+ :where(#root) h1.long{font-size:clamp(23px,5vw,30px)}
+ :where(#root) h1.longer{font-size:clamp(21px,4.5vw,26px)}
+ .date{font-size:11px;gap:6px}
+ .date .ui{width:15px}
+ #goal{font-size:14px}
+ .settings{margin:13px 0;gap:5px}
+ .modes{font-size:13px;padding:3px;gap:2px}
+ .modes button{padding:7px 10px;gap:4px;min-height:35px}
+ .modes .ui{width:16px;height:16px}
+ #easy{padding:5px 0 5px 3px;font-size:13px;gap:6px}
+ #easy .ui{display:none}
+ #easy i{margin-left:1px;width:36px;height:22px}
+ #easy i:before{width:16px;height:16px}
+ #easy[aria-checked=true] i:before{left:17px}
+ .progress{padding:14px 0}
+ #track{gap:7px}
+ #track .pin{font-size:13px;gap:4px;max-width:32%}
+ #track .ui{width:15px;height:15px}
+ .qrow{margin:14px 0 11px}
+ :where(#root) h2{font-size:19px}
+ #hint{font-size:13px;padding:7px 9px;min-height:35px}
+ #feedback{font-size:13.5px;margin:13px 0 17px}
+ .actions{padding-top:11px;gap:6px;font-size:13px}
+ .actions button{min-height:43px}
+ #share{padding:10px 13px}
+ #score{font-size:13px}
+ #winTitle{font-size:21px}
+ .won{padding:16px 0;gap:12px}
+ .cup{width:45px;height:45px}
+ .cup .ui{width:24px}
+ #map .badge{font-size:10px}
+ :where(#root) dialog{padding:19px}
+ .dialoghead h2{font-size:22px}
+ #copy{font-size:14px;height:265px;padding:12px}
+}
+@media(max-width:480px){
+ .poster{min-height:138px}
+ .prompt{width:79%;padding:16px 0 16px 15px}
+ .coast{max-width:86%;right:-4%}
+ .date{font-size:10px}
+ #goal{font-size:13px}
+ #track .pin{max-width:31%}
+ #track .pin .ui{display:none}
+}
+@media(max-width:369px){
+ .shell,:where(#root) main.shell{width:calc(100% - 24px)}
+ .modes button{font-size:12px;padding:7px 9px}
+ .modes .ui{display:none}
+ #easy{font-size:12px}
+ #track .pin{font-size:12px}
+ #track{gap:5px}
+ .brand{font-size:21px}#share{padding:10px}#restart{padding-left:0}
+ #list button{font-size:13px}
+ #goal{font-size:12px}
+ :where(#root) h1{font-size:24px}
+}
+@media(prefers-reduced-motion:no-preference){#easy i:before{transition:left .2s ease}}
+.poster:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e0f2f1 0%,#e0f2f1 37%,#e0f2f1c9 52%,#e0f2f14f 64%,#e0f2f100 73%);z-index:-1}
+.coast{z-index:-2}
+:where(#root) h1{text-wrap:balance}
+:where(#root) h1 .origin,:where(#root) h1 .dest{color:inherit;display:inline-block}
+:where(#root) h1 .origin{margin-right:.04em}
+#copy{height:auto;max-height:54dvh;resize:none}
+#shareActions .ui{width:18px}
+
+#journey{display:flex;flex-wrap:wrap;gap:3px}
+#journey .leg{padding:0;white-space:nowrap;color:inherit}
+@media(max-width:700px){
+ .poster:before{background:linear-gradient(90deg,#e0f2f1 0%,#e0f2f1 38%,#e0f2f1ce 56%,#e0f2f184 64%,#e0f2f100 77%)}
+}
+@media(max-width:355px){.qrow h2{font-size:17px}}
+
+#move{display:flex;align-items:stretch;gap:10px}
+#selectArea{position:relative;flex:1;min-width:0}
+.searchBox{border:1px solid #aebfc8;display:flex;align-items:center;gap:9px;padding:0 2px 0 14px;background:white;border-radius:12px;box-shadow:0 2px 1px #18394a0a;min-height:51px}
+.searchBox:focus-within,.searchBox.open{border-color:var(--blue);box-shadow:0 0 0 3px #1059971e}
+.searchBox>.ui{width:18px;color:var(--muted)}
+#comarca{background:none;min-width:0;width:100%;height:46px;color:var(--ink);font:560 16px var(--f);border:0;outline:0;padding:0}
+#comarca::placeholder{font-weight:460;color:#556e7a}
+#drop{border-radius:9px;min-width:40px;padding:0 8px;align-self:stretch}
+#drop:hover{background:#edf4f6}
+#drop[aria-expanded=true] svg{transform:rotate(180deg)}
+#popup{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:4;border:1px solid #c1d1d6;border-radius:13px;background:white;box-shadow:0 12px 35px #0e34512b;overflow:hidden}
+#popup.above{top:auto;bottom:calc(100% + 6px)}
+#options{list-style:none;padding:4px;margin:0;overflow-y:auto;max-height:var(--height,262px);scrollbar-width:thin;overscroll-behavior:contain}
+#options:empty{display:none}
+#options li{padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:7px;line-height:1.26;min-height:42px;font-size:15px;cursor:pointer;border-radius:9px;touch-action:manipulation}
+#options li[aria-selected=true]{color:#14599c;background:#e2f0fd;font-weight:650}
+#options small{color:#677680;font-size:12px;white-space:nowrap}
+#options small.correct{color:#076643}
+#options small.wrong{color:#a12722}
+#options .hint{color:#805017}
+#none{padding:13px;font-size:14px;color:var(--muted)}
+#go{background:#11625a;gap:9px;font-size:15px;padding:10px 18px}
+#go:hover{background:#094e48}
+#go .ui{width:17px}
+#silhouette{fill:#fffdf1;stroke:#678f90;stroke-width:3.2;stroke-linejoin:round;filter:url(#shadow)}
+#legend.outlineMode:before{display:none}
+#legend.outlineMode{padding:7px 10px}
+#legend.outlineMode .ui{width:15px;height:15px}
+#legend .key{display:inline-flex;align-items:center;gap:4px;line-height:1.2}
+#legend .key .ui{width:14px;height:14px;stroke-width:3;padding:1px;color:white;border-radius:50%}
+#legend .key.correct .ui{background:#08774c}
+#legend .key.wrong .ui{background:#b8322b}
+#legend .key+.key{margin-left:3px}
+#map.large #legend{font-size:13px}
+@media(min-width:950px){
+ .with-map .poster{margin-bottom:2px}
+ .with-map #feedback{margin:13px 0 18px}
+}
+@media(max-width:700px){
+ #move{gap:7px}
+ #go{font-size:14px;padding:8px 13px;gap:6px}
+ .searchBox{padding-left:10px;gap:7px;min-height:48px}
+ #drop{min-width:34px;padding:0 6px}
+ #comarca::placeholder{font-size:14px}
+ #popup{right:-55px}
+ #options li{font-size:15px;min-height:44px}
+ .map{border-radius:17px}
+ #enlarge{width:34px;height:34px;min-height:34px}
+ #legend.outlineMode{font-size:11px;padding:5px 7px}
+ #feedback{margin:11px 0 14px}
+ .progress{padding:11px 0}
+ .qrow{margin:11px 0 9px}
+}
+@media(max-width:375px){
+ #go .ui,.searchBox>.ui{display:none}
+ #go{padding:8px 11px}
+}

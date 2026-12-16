@@ -1,0 +1,119 @@
+@import "../components/Championship.css";
+#root .brand {
+  white-space: nowrap;
+  text-decoration: none;
+}
+.league-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding-top: 10px;
+}
+#standings {
+  gap: 7px;
+  min-height: 30px;
+  padding: 3px 0;
+  color: #11625a;
+  font-size: 14px;
+}
+#standings .ui {
+  color: #92600f;
+  width: 17px;
+}
+#standingMode {
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 8px;
+  font-weight: 650;
+  color: #4e6471;
+  background: #e6edef;
+}
+#standingMode.ranked {
+  color: #096450;
+  background: #d1f1df;
+}
+#myPoints {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 13px;
+  background: #d6efe7;
+  color: #115e4d;
+  font-size: 14px;
+}
+#myPoints:after {
+  content: "→";
+  padding-left: 6px;
+}
+#syncAlert {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #963b21;
+}
+#retry,
+#syncAlert button {
+  color: #16548b;
+  text-decoration: underline;
+}
+#playToday {
+  margin-bottom: 10px;
+  width: 100%;
+  font-size: 14px;
+}
+#picker h3 {
+  margin: 4px 0 8px;
+  font-weight: 700;
+}
+#avoid:disabled {
+  opacity: 0.52;
+}
+@media (max-width: 700px) {
+  .top .tools {
+    gap: 5px;
+  }
+  #standings {
+    font-size: 13px;
+    gap: 5px;
+  }
+  #standingMode {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+  .league-strip {
+    padding-top: 6px;
+  }
+  #play .qrow {
+    margin-top: 7px;
+  }
+}
+@media (max-width: 390px) {
+  #choose .ui:last-child {
+    display: none;
+  }
+  #choose {
+    padding: 5px 6px;
+    gap: 4px;
+  }
+  #help {
+    padding: 4px;
+  }
+  #standings {
+    font-size: 12px;
+  }
+  #standingMode {
+    font-size: 10px;
+  }
+}
+@media (max-width: 349px) {
+  #choose span {
+    display: none;
+  }
+  #choose {
+    width: 34px;
+  }
+  #standingMode {
+    max-width: 115px;
+    text-align: center;
+  }
+}

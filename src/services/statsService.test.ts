@@ -471,6 +471,34 @@ describe("statsService championship methods", () => {
     });
   });
 
+  it("keeps the existing profile when two devices create it concurrently", async () => {
+    const profile = { id: "user-1", username: "xiana" };
+    const builder = {
+      insert: vi.fn().mockReturnThis(), select: vi.fn().mockReturnThis(),
+      single: vi.fn().mockResolvedValue({ data: null, error: { code: "23505" } }),
+      eq: vi.fn().mockReturnThis(), maybeSingle: vi.fn().mockResolvedValue({ data: profile, error: null }),
+    };
+    vi.mocked(supabase.from).mockReturnValue(builder as any);
+    expect(await statsService.createUserProfile("user-1", "xiana")).toEqual(profile);
+    expect(builder.eq).toHaveBeenCalledWith("id", "user-1");
+    expect(builder.insert).toHaveBeenCalledTimes(1);
+  });
+
+  it("retries with a distinct username when the email prefix is already taken", async () => {
+    const insert = vi.fn().mockReturnThis();
+    const builder = {
+      insert, select: vi.fn().mockReturnThis(), eq: vi.fn().mockReturnThis(),
+      maybeSingle: vi.fn().mockResolvedValue({ data: null, error: null }),
+      single: vi.fn()
+        .mockResolvedValueOnce({ data: null, error: { code: "23505" } })
+        .mockImplementationOnce(async () => ({ data: insert.mock.calls[1][0][0], error: null })),
+    };
+    vi.mocked(supabase.from).mockReturnValue(builder as any);
+    const result = await statsService.createUserProfile("user-2", "xiana");
+    expect(insert).toHaveBeenCalledTimes(2);
+    expect(result).toMatchObject({ id: "user-2", username: expect.stringMatching(/^user_[0-9a-f]{8}$/) });
+  });
+
   it("updates username and avatar together", async () => {
     const single = jest.fn().mockResolvedValue({
       data: {

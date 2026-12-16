@@ -131,6 +131,47 @@ export interface Database {
       }
     }
     Functions: {
+      get_imos_day: {
+        Args: Record<never, never>
+        Returns: Json
+      }
+      play_imos: {
+        Args: {
+          expected_user: string
+          target_day: string
+          challenge: string
+          suffix: string[]
+          command: 'read' | 'pick' | 'easy'
+          region: string | null
+          expected_version: number
+          request_id: string
+        }
+        Returns: Json
+      }
+      get_imos_monthly_leaderboard: {
+        Args: { previous_month: boolean }
+        Returns: Json
+      }
+      get_route_day: {
+        Args: Record<never, never>
+        Returns: Json
+      }
+      play_route: {
+        Args: {
+          expected_user: string
+          target_day: string
+          mode: 'classic' | 'detour'
+          command: 'read' | 'pick' | 'easy' | 'hint'
+          region: string | null
+          expected_version: number
+          request_id: string
+        }
+        Returns: Json
+      }
+      get_route_monthly_leaderboard: {
+        Args: { previous_month: boolean }
+        Returns: Json
+      }
       get_user_rank: {
         Args: {
           user_id: string
