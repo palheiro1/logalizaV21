@@ -9,6 +9,7 @@ import { configureAnalytics } from "../lib/analyticsProviders";
 import { consentKey, recordAnnualEvent } from "../lib/gameAnalytics";
 import { useSettings } from "../hooks/useSettings";
 import { Quiz } from "./Quiz";
+import { recordQuizEvent } from "./count";
 import { DailyCard } from "./DailyCard";
 import { useAnnualProgress } from "./useAnnualProgress";
 import { edition, total } from "./storage";
@@ -154,7 +155,7 @@ function AccountQuiz({
         hash={hash}
         synced={game}
         onProgress={changed}
-        onEvent={recordAnnualEvent}
+        onEvent={recordQuizEvent}
         renderDaily={(outcome) => (
           <DailyCard userId={user?.id} settings={settings} outcome={outcome} />
         )}
