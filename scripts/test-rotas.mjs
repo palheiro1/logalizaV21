@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { atlas } from "../por-onde-imos/atlas.mjs";
 import {
   attempt, challenges, codes, first, goal, done, check, shortest, customGame, shareText, calendar,
-  finishIfConnected, stepCount, marks, neighbors, nameOf, week,
+  ended, errorCount, errorLimit, finishIfConnected, solution, stepCount, marks, neighbors, nameOf, week,
 } from "../por-onde-imos/percursos.mjs";
 import { areaStyle, avoided, onAtlas, reached, revealed, trace } from "../por-onde-imos/paisagem.mjs";
 import { cando, sections, tambre, towns } from "../por-onde-imos/geografia.mjs";
@@ -80,9 +80,10 @@ test("Pelerinaxes reúne oito jornadas em sete comarcas e cinco respostas", asyn
     const clue=game.passages[state.path.length].clue;
     assert.ok(clue && !clue.includes(nameOf(k)));
     const before=revealed(game,state.path);
-    assert.notEqual(attempt(game,state,"VIA"),"ok");
-    assert.equal(game.passages[state.path.length].clue,clue);
-    assert.deepEqual(revealed(game,state.path),before);
+    const wrong=structuredClone(state);
+    assert.notEqual(attempt(game,wrong,"VIA"),"ok");
+    assert.equal(game.passages[wrong.path.length].clue,clue);
+    assert.deepEqual(revealed(game,wrong.path),before);
     assert.equal(attempt(game,state,k),"ok");
     const legs=revealed(game,state.path);
     assert.equal(legs.length,i===4 ? 6 : i+1);
@@ -443,6 +444,66 @@ test("Rande tem duas épocas. Só a segunda utiliza a ponte",()=>{
   follow(g.after,["MOR","VIG","BAM"]);
   assert.equal(reached(g,g.route),null);
   assert.ok(reached(g.after,g.after.route).road);
+});
+
+test("Ao quarto erro a viagem termina, sem somar passos da soluçom",()=>{
+  assert.equal(errorLimit,4);
+  for (const g of [...parts,customGame("COR","BEZ","TCH")]) {
+    const s=fresh(g);
+    const guesses=codes.filter(k=>!["ok","stay"].includes(check(g,s.path,k))).slice(0,4);
+    for (const [i,k] of guesses.entries()) {
+      assert.equal(ended(g,s),false,g.id);
+      assert.equal(solution(g,s),null);
+      attempt(g,s,k);
+      attempt(g,s,k);
+      assert.equal(errorCount(s),i+1,g.id);
+    }
+    assert.ok(ended(g,s),g.id);
+    assert.equal(done(g,s.path),false);
+    const before=structuredClone(s);
+    const answer=solution(g,s);
+    follow(g,answer);
+    assert.equal(attempt(g,s,answer[1]),"stay");
+    assert.deepEqual(s,before);
+    assert.equal(stepCount(g,s.path),0);
+  }
+});
+
+test("No Courel falta o Sam Simom. A soluçom passa pola Terra Chá sem repetir comarcas",()=>{
+  const game=find("queijos"), s=fresh(game);
+  for (const k of ["ORD","ARC","DEC","CHA","TLE","COU"]) assert.equal(attempt(game,s,k),"ok");
+  assert.equal(check(game,s.path,"BEZ"),"pending");
+  assert.deepEqual(marks(game,s.path).map(m=>m.code),[undefined,"COU"]);
+  for (const k of ["BEZ","BEZ","ULH","EUM","VIG"]) attempt(game,s,k);
+  assert.equal(errorCount(s),4);
+  const answer=solution(game,s);
+  assert.deepEqual(answer.slice(0,s.path.length),s.path);
+  assert.deepEqual(marks(game,answer).map(m=>m.code),["TCH","COU"]);
+  assert.equal(stepCount(game,s.path),6);
+  assert.equal(new Set(answer).size,answer.length);
+  follow(game,answer);
+  const won=fresh(game);
+  for (const k of answer.slice(1,-1)) assert.equal(attempt(game,won,k),"ok");
+  assert.ok(done(game,won.path));
+  assert.equal(solution(game,won),null);
+});
+
+test("O limite soma as duas viagens de Rande e respeita vitórias antigas",()=>{
+  const g=find("rande"), previous=fresh(g);
+  for (const k of ["VIG","VIG","COR","PON","VIG"]) attempt(g,previous,k);
+  assert.ok(done(g,previous.path));
+  const s={...fresh(g.after),previous};
+  attempt(g.after,s,"PON");
+  assert.equal(errorCount(s),3);
+  const win=structuredClone(s);
+  attempt(g.after,win,"VIG");
+  assert.ok(done(g.after,win.path));
+  win.errors=5;
+  assert.equal(solution(g.after,win),null);
+  attempt(g.after,s,"COR");
+  assert.ok(ended(g.after,s));
+  assert.deepEqual(solution(g.after,s),g.after.route);
+  assert.equal(errorCount(s),4);
 });
 
 test("As paragens admitem várias soluçons. Cada produto conta só numha comarca",()=>{

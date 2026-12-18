@@ -18,6 +18,12 @@ A categoria é fixa para cada dia da semana. A viagem seguinte dessa categoria c
 
 Os sete ícones da semana abrem o catálogo da categoria sem interromper a partida. Durante os testes, **Viagens** permite jogar qualquer dia, mudar de categoria e repetir quantas viagens quiseres. As setas no fundo do catálogo mudam de página. **Desafio de hoje** recupera a partida do dia. Cada viagem de treino conserva o progresso no separador durante o dia, se `sessionStorage` estiver disponível. A conta da Logaliza permite retomar a partida do campeonato noutro dispositivo. Para repetir umha viagem acabada escolhe a sua fila, marcada com **Jogar de novo**. As rotas livres som adicionais e ficam fora do calendário.
 
+## Paragens e limite de erros
+
+Um círculo assinala cada paragem pendente. Um visto indica que já a cumpriste. As paragens continuam à vista com o teclado aberto. No desafio dos queijos, passar polo Courel permite recolher o Zebreiro. Para levar também o de Sam Simom da Costa há que passar pola Terra Chá.
+
+Ao quarto erro termina a partida, tanto no treino como no campeonato. Repetir o mesmo erro sem avançar só desconta umha vez. A soluçom a dourado prolonga o caminho que já figeste. **Ver soluçom** mostra a continuaçom e as paragens. Os passos revelados nom contam como acertos nem se incluem na partilha. Em Rande, o limite aplica-se ao conjunto das duas viagens.
+
 ## Pelerinaxes · Julho de 1927
 
 [Joga a viagem da geraçom Nós](https://logaliza.vercel.app/desafio/?rota=pelerinaxes). Em cada passo, lê a data e os lugares e escreve a comarca correspondente. Um erro mantém o texto e o troço anterior. Ao chegares, **Diário de viagem** abre as oito jornadas com ligaçons aos textos de Afonso Mato no [especial do Consello da Cultura Galega](https://consellodacultura.gal/especiais/nos/pelerinaxes.php).
@@ -48,14 +54,14 @@ A linha a pontos é umha reconstruçom aproximada entre localidades. Emprega o [
 A página [Desafio](https://logaliza.vercel.app/desafio/) partilha a sessom, o perfil e o avatar da Logaliza. A taça da cabeceira abre as classificaçons do mês corrente e do anterior. As ligaçons antigas com `/por-onde-imos/` e as do domínio [por-onde-imos.vercel.app](https://por-onde-imos.vercel.app/) levam à mesma página, conservando a rota e a data. O progresso anónimo do antigo domínio fica nesse navegador e nom se incorpora à conta.
 
 - Entra antes de jogar e abre **Desafio de hoje**. Cada conta tem umha partida de campeonato por dia. As viagens do catálogo, as rotas livres e as repetiçons ficam disponíveis para treino.
-- A partida vale 100 pontos. Cada erro distinto no mesmo passo desconta 25 até ao mínimo de zero. Umha viagem sem erros e com o mínimo de passos ganha 20 de bónus. Em Rande contam as duas etapas da mesma partida.
+- A partida vale 100 pontos. Cada erro distinto no mesmo passo desconta 25. Ao quarto erro a partida fica registada com zero pontos. Umha viagem sem erros e com o mínimo de passos ganha 20 de bónus.
 - Se ativares o **Modo fácil** durante a viagem do campeonato, o jogo pede confirmaçom. Ao confirmares, o resto dessa partida passa a treino até à meia-noite na Galiza. Um resultado já concluído fica guardado.
 - Desempatam mais viagens perfeitas, menos erros e menos passos adicionais, por esta ordem. Se persistir o empate, partilha-se a posiçom. Vês as 100 primeiras pessoas e a tua própria posiçom, ainda que fiques fora das 100. A variaçom compara o lugar de hoje com o de ontem dentro do mesmo mês.
 - Dezembro de 2026 é a pré-temporada. O primeiro campeonato completo começa a 1 de janeiro de 2027. Cada mês começa com zero pontos. A data vem do servidor, no fuso `Europe/Madrid`.
 
 ## Integraçom com Supabase
 
-O Vite compila `por-onde-imos/index.html` com `src/por-onde-imos/main.tsx`. O cliente Supabase e os componentes de conta e classificaçom som comuns aos jogos. O regresso da autenticaçom só permite destinos locais reconhecidos com rota e data. O jogo nom importa partidas de convidado para o campeonato nem escreve nas estatísticas da Logaliza ou de «Liga!».
+O Vite compila `desafio/index.html` com `src/por-onde-imos/main.tsx`. O cliente Supabase e os componentes de conta e classificaçom som comuns aos jogos. O regresso da autenticaçom só permite destinos locais reconhecidos com rota e data. O jogo nom importa partidas de convidado para o campeonato nem escreve nas estatísticas da Logaliza ou de «Liga!».
 
 A [migraçom](../supabase/migrations/20261215091151_por_onde_imos_monthly_championship.sql) criou o esquema privado `rotas_private` com o calendário, as regras, as partidas e os movimentos. Mantém esse esquema fora da API de dados. As tabelas tenhem RLS e carecem de acesso direto para visitantes e membros.
 
@@ -99,7 +105,7 @@ Para repetir a prova de ecráns, gera o HTML autónomo e executa `node scripts/t
 - Os acertos ficam a verde-água. Um erro deixa umha mancha vermelha com umha cruz, sem avançar. A comarca muda para verde-água quando a escolha passa a ser válida. Repetir um erro no mesmo passo só conta umha vez.
 - `percursos.mjs` verifica as regras antes de avançar. Num percurso aberto, aceita qualquer passo que permita acabar. Se o desafio pedir o trajeto mais curto, valem todos os mínimos. As paragens obrigatórias contam quando se entra na comarca correspondente.
 - Ao escolheres a penúltima comarca, o jogo verifica se podes entrar na meta. Se for possível, completa o último troço e mostra o resultado. Só as escolhas certas contam como passos. A partida e a meta ficam fora da conta. Umha rota livre entre vizinhas termina ao abrir, com zero passos.
-- `catalogo.mjs` organiza as sete séries. Cada desafio do catálogo termina com umha **Descoberta** própria e fontes para saber mais. Só na chegada aparecem **Partilhar** e **Copiar resultado**. A ligaçom identifica o desafio sem incluir as respostas. O texto leva o título, o enunciado, os passos e os erros, com a data no desafio do dia.
+- `catalogo.mjs` organiza as sete séries. Cada desafio do catálogo termina com umha **Descoberta** própria e fontes para saber mais. Só ao acabar a partida aparecem **Partilhar** e **Copiar resultado**. A ligaçom identifica o desafio sem incluir as respostas. O texto leva o título, o enunciado, os passos e os erros, com a data no desafio do dia.
 - `geografia.mjs` e `tracados.mjs` guardam as linhas reais. `paisagem.mjs` mostra cada trecho percorrido a partir do primeiro acerto, incluindo a saída. As linhas de pontos unem comarcas nos percursos de livre escolha. Os obstáculos a evitar só se revelam ao concluir.
 
 ## Como representar o território por comarcas

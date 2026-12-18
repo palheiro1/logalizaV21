@@ -1,6 +1,7 @@
 import {
-  attempt, calendar, challenges, check, codes, customGame, done, first, fresh,
-  finishIfConnected, goal, last, marks, nameOf, shareText, shortest, stepCount, week,
+  attempt, calendar, challenges, check, codes, customGame, done, ended, errorCount,
+  errorLimit, first, fresh, finishIfConnected, goal, last, marks, nameOf, shareText,
+  shortest, solution, stepCount, week,
 } from "./percursos.mjs";
 import { center, paint, setupMap } from "./mapa.mjs";
 import { stageAt } from "./etapas.mjs";
@@ -23,7 +24,7 @@ const games = new Map();
 const byId = new Map(challenges.map(g=>[g.id,g]));
 const sequence = Array.from({length:Math.max(...week.map(w=>w.games.length))},(_,i)=>
   week.map(w=>w.games[i]).filter(Boolean)).flat();
-let today = calendar(), day = today, game, base, state, best, copyTimer;
+let today = calendar(), day = today, game, base, state, best, answerPath, copyTimer;
 let easy = false, pickedDay = today.weekday;
 const guess = typeahead(el("guess"),()=>{ el("go").disabled=!guess.suggestion(); },true);
 const customFields = Object.fromEntries(["from","to","avoid"].map(id=>[id,typeahead(el(id),previewCustom)]));
@@ -172,14 +173,14 @@ function setPlayer(next) {
 function drawView() {
   if (!game) return;
   fitBoard();
-  paint(game,state,easy);
+  paint(game,state,easy,answerPath);
   guess.position();
 }
 
 function toggleMap() {
   if (!easy && counting()) return el("forfeit").showModal();
   setMap(!easy);
-  if (easy && !done(game,state.path)) {
+  if (easy && !ended(game,state)) {
     state.usedMap = true;
     save();
   }
@@ -325,7 +326,7 @@ function openGame(g,navigate=true,repeat=false,asDaily=false) {
   day=today;
   base=g;
   state=load(g);
-  if (repeat && done(g.after || g,state.path)) state=fresh(g,easy);
+  if (repeat && ended(g.after || g,state)) state=fresh(g,easy);
   game=state.previous ? base.after : base;
   best=shortest(game,[first(game)]);
   clearTimeout(copyTimer);
@@ -345,6 +346,7 @@ function cycle(delta) {
 
 function displayMarks() {
   const items=marks(game,state.path);
+  const oneLeft=items.length>1 && items.filter(m=>!m.code).length===1;
   el("finds").hidden=!items.length;
   el("finds").replaceChildren(...items.map(({label,code,detail})=>{
     const item=document.createElement("li");
@@ -356,18 +358,32 @@ function displayMarks() {
       item.append(label,place);
       item.title=label+" · "+detail;
       item.setAttribute("aria-label",label+" em "+nameOf(code)+", "+detail);
-    } else item.textContent=label;
+    } else {
+      item.textContent=(oneLeft ? "Falta " : "")+label;
+      item.setAttribute("aria-label","Falta "+label);
+    }
     return item;
   }));
 }
 
+function pendingStops() {
+  // A própria meta pode dar o último crédito (por exemplo, Ourense).
+  const missing=marks(game,[...state.path,goal(game)]).filter(m=>!m.code).map(m=>m.label);
+  if (!missing.length) return "";
+  return (missing.length===1 ? "Falta " : "Faltam ")+new Intl.ListFormat("pt").format(missing)+".";
+}
+
 function redraw(notice, tone) {
-  if (easy && !done(game,state.path)) state.usedMap=true;
+  const finished=ended(game,state);
+  if (easy && !finished) state.usedMap=true;
   indicators();
   save();
   const {path}=state;
-  const finished=done(game,path);
-  el("legend").textContent=finished ? "" : totals().score;
+  answerPath=solution(game,state);
+  const {moves,errors}=totals();
+  const legend=el("legend");
+  legend.textContent=finished ? "" : steps(moves)+" · Erros "+errors+"/"+errorLimit;
+  legend.classList.toggle("last-chance",errors===errorLimit-1);
   showNote(path);
   el("active").hidden=finished;
   el("result").hidden=!finished;
@@ -378,6 +394,7 @@ function redraw(notice, tone) {
   el("go").disabled=true;
   displayMarks();
   el("board").classList.toggle("finished",finished);
+  el("board").classList.toggle("lost",!!answerPath);
   if (finished) {
     showResult();
     drawView();
@@ -386,6 +403,7 @@ function redraw(notice, tone) {
   el("journey").innerHTML=path.map(code=>"<span>"+nameOf(code)+"</span>").join(icon("right"));
   if (notice) message(notice,tone);
   else if (path.length===1) welcome();
+  else if (game.stops && check(game,path,goal(game))==="pending") message(pendingStops());
   else {
     const stop=stageAt(game,path.length-1);
     message(stop ? nameOf(last(path))+" · "+stop+"." : "Acertaste! "+nameOf(last(path))+".","good");
@@ -421,8 +439,7 @@ function feedback(code,here,result) {
   }
   if (result==="ok") {
     const reward=marks(game,state.path).find(m=>m.code===code);
-    redraw(reward && reward.label+" · "+reward.detail+". Paragem feita!","good");
-    if (done(game,state.path)) el("victory").focus({preventScroll:true});
+    redraw(reward && reward.label+" · "+reward.detail+". "+(pendingStops() || "Paragem feita!"),"good");
   } else {
     const name=nameOf(code);
     const why={
@@ -434,23 +451,25 @@ function feedback(code,here,result) {
       trap:"Por "+name+" ficarias sem saída para completar a viagem.",
       off:game.ring ? "Nom podes fechar a volta a "+nameOf(game.ring)+" por aí. Tenta outra vizinha."
         : name+" é vizinha, mas o traçado nom passa por aí agora.",
-      pending:"Ainda falta cumprir umha paragem antes de chegar à meta.",
+      pending:pendingStops(),
       entry:"Essa entrada nom passa polo Zebreiro.",
       twice:"Só podes cruzar o Minho umha vez.",
       province:"Essa escolha nom permite passar por umha comarca de cada província.",
       bearing:name+" nom fica mais a "+({x:"oeste",y:"norte",south:"sul"})[game.bearing]+" no mapa.",
       detour:"Esse passo alongaria a viagem. Procura outro caminho.",
     };
-    redraw(game.passages?.[state.path.length]?.mistakes?.[code] || why[result],"error");
+    const warning=errorCount(state)===errorLimit-1 ? " Mais um erro e a viagem acaba." : "";
+    redraw((game.passages?.[state.path.length]?.mistakes?.[code] || why[result])+warning,"error");
   }
+  if (ended(game,state)) el("victory").focus({preventScroll:true});
 }
 
 function totals() {
   const before=state.previous;
   const moves=stepCount(game,state.path)+(before ? stepCount(base,before.path) : 0);
-  const errors=state.errors+(before?.errors || 0);
+  const errors=errorCount(state);
   return {
-    extra:stepCount(game,state.path)-stepCount(game,best),
+    moves,extra:Math.max(0,stepCount(game,state.path)-stepCount(game,best)),
     score:steps(moves)+" · "+count(errors,"erro","erros"),
     easy:!!(state.usedMap || before?.usedMap),errors,
   };
@@ -458,9 +477,10 @@ function totals() {
 
 function showResult() {
   const {extra,score,errors}=totals();
-  el("victory").textContent=!extra && !errors ? "Viagem perfeita!" : "Chegaste à meta!";
+  const path=answerPath || state.path;
+  el("victory").textContent=answerPath ? "Limite de erros" : !extra && !errors ? "Viagem perfeita!" : "Chegaste à meta!";
   el("score").textContent=score;
-  if (state.previous) {
+  if (state.previous && !answerPath) {
     const legend=document.createElement("span");
     legend.className="comparison";
     legend.innerHTML='<span>1970 · '+steps(stepCount(base,state.previous.path))+'</span><span>1990 · '+steps(stepCount(game,state.path))+'</span>';
@@ -483,11 +503,18 @@ function showResult() {
       return link;
     }));
   }
-  el("advice").textContent=state.path.length===2 ? "A partida e a meta já som vizinhas. A chegada é automática."
+  const advice=el("advice");
+  if (answerPath) {
+    const next=document.createElement("strong");
+    next.textContent=nameOf(path[state.path.length]);
+    const rest=document.createElement("span");
+    rest.textContent=" → "+path.slice(state.path.length+1).map(nameOf).join(" → ");
+    advice.replaceChildren(nameOf(last(state.path))+" → ",next,rest);
+  } else advice.textContent=state.path.length===2 ? "A partida e a meta já som vizinhas. A chegada é automática."
     : extra ? "Podes encurtar o percurso em "+steps(extra)+"." : "";
   const details=el("tripDetails");
   details.replaceChildren();
-  el("trip").querySelector("span").textContent=game.diary?"Diário de viagem":
+  el("trip").querySelector("span").textContent=answerPath?"Ver soluçom":game.diary?"Diário de viagem":
     state.previous?"As tuas duas viagens":extra?"Comparar percursos":"O teu percurso";
   function trip(label,path,part=game) {
     if (label) {
@@ -495,7 +522,7 @@ function showResult() {
       heading.textContent=label;
       details.append(heading);
     }
-    if (!stageAt(part,0)) {
+    if (!part || !stageAt(part,0)) {
       const text=document.createElement("p");
       text.textContent=path.map(nameOf).join(" → ");
       details.append(text);
@@ -512,10 +539,20 @@ function showResult() {
     });
     details.append(list);
   }
+  if (answerPath) {
+    trip("Um caminho até à meta",path.slice(state.path.length-1),null);
+    const pending=marks(game,state.path);
+    for (const [i,m] of marks(game,path).entries()) {
+      if (pending[i].code) continue;
+      const text=document.createElement("p");
+      text.textContent="Faltava "+m.label+" · "+m.detail+" ("+nameOf(m.code)+")";
+      details.append(text);
+    }
+  }
   if (state.previous) trip("1970",state.previous.path,base);
   if (game.diary) {
     const route=document.createElement("p");
-    route.textContent=state.path.map(nameOf).join(" → ");
+    route.textContent=path.map(nameOf).join(" → ");
     const diary=document.createElement("ol");
     diary.className="diary";
     for (const {date,title,story,url} of game.diary) {
@@ -530,14 +567,21 @@ function showResult() {
     }
     const credit=document.createElement("p");
     credit.textContent="As datas correspondem a julho de 1927. As ligaçons abrem a reconstruçom de Afonso Mato para o Consello da Cultura Galega. A linha a pontos une as paragens documentadas.";
-    details.append(route,diary,credit);
-  } else trip(state.previous?"1990":extra?"O teu percurso":"",state.path);
-  if (extra) trip("Um caminho mais curto",best);
+    if (!answerPath) details.append(route);
+    details.append(diary,credit);
+  } else if (answerPath && game.after) {
+    trip("1970",path);
+    trip("1990",game.after.route,game.after);
+  } else if (!answerPath || state.previous || stageAt(game,0)) {
+    trip(state.previous?"1990":answerPath?"Etapas":extra?"O teu percurso":"",path);
+  }
   if (game.stops) for (const m of marks(game,state.path)) {
+    if (!m.code) continue;
     const text=document.createElement("p");
-    text.textContent=m.label+" · "+m.detail+" ("+nameOf(m.code)+")";
+    text.textContent=(answerPath ? "✓ " : "")+m.label+" · "+m.detail+" ("+nameOf(m.code)+")";
     details.append(text);
   }
+  if (best.length<path.length) trip("Um caminho mais curto",best);
 }
 
 function openDetail(id,title) {
@@ -562,10 +606,11 @@ function readDiscovery() {
   openDetail("reading",game.discovery);
 }
 async function share(copyOnly = false) {
-  if (!done(game, state.path)) return;
+  if (!ended(game,state)) return;
   const url = link(base.id,daily && !!service,day.key,"https://logaliza.vercel.app/desafio/");
   const payload = shareText(base, service && !daily ? {...day,id:null} : day, url, {
     victory: el("victory").textContent,
+    lost: !!answerPath,
     score: totals().score+(ranked() && remote?.points!=null ? " · "+remote.points+" pontos" : ""),
     easy: totals().easy,
   });
@@ -598,11 +643,12 @@ function showCategory(index) {
   el("games").innerHTML=section.games.map(g=>{
     const saved=daily && g.id===base.id && ranked() && remote ? state : load(g);
     const complete=done(g.after || g,saved.path);
+    const lost=!complete && ended(g.after || g,saved);
     const started=saved.path.length>1 || saved.previous || saved.errors;
     return '<button class="game'+(complete?' completed':'')+'" data-id="'+g.id+'"'+
       (base.id===g.id ? ' aria-current="true"':'')+'>'+icon(g.symbol || section.symbol)+'<span>'+g.short+
       (g.id===today.id?' <b>HOJE</b>':'')+'<small>'+nameOf(first(g))+' → '+nameOf(goal(g))+
-      (complete?' · Feito · Jogar de novo':started?' · Continuar':'')+'</small></span>'+icon(complete?'ok':'right')+'</button>';
+      (complete?' · Feito · Jogar de novo':lost?' · Jogar de novo':started?' · Continuar':'')+'</small></span>'+icon(complete?'ok':'right')+'</button>';
   }).join("");
   el("games").scrollTop=0;
   updatePages();
@@ -702,13 +748,13 @@ el("guess").addEventListener("beforeinput",e=>{ if (pending) e.preventDefault();
 el("answer").onsubmit=e=>{
   e.preventDefault();
   const code=guess.suggestion();
-  if (pending || failed || !code || done(game,state.path)) return;
+  if (pending || failed || !code || ended(game,state)) return;
   const stage=game;
   guess.set("");
   el("go").disabled=true;
   if (counting()) { submit("pick",code); return; }
   choose(code);
-  if (stage===game && !done(game,state.path)) el("guess").focus({preventScroll:true});
+  if (stage===game && !ended(game,state)) el("guess").focus({preventScroll:true});
 };
 el("easy").onclick=toggleMap;
 el("train").onclick=()=>{ el("forfeit").close(); submit("easy"); };
@@ -727,7 +773,7 @@ function refreshDay() {
     return resume();
   }
   // Umha viagem começada conserva a data e o resultado originais.
-  if (!location.search && !state.previous && (!state.errors && state.path.length===1 || done(game,state.path))) {
+  if (!location.search && !state.previous && (!state.errors && state.path.length===1 || ended(game,state))) {
     enterPage();
   }
   if (el("picker").open) picker();

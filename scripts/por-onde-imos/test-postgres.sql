@@ -76,6 +76,36 @@ begin
   res := public.play_imos(who,d,'folha','pick','COM',1,gen_random_uuid());
   assert res->>'status'='training' and res->>'points' is null;
   assert jsonb_array_length(public.get_imos_monthly_leaderboard()->'rows')=2;
+  -- The second leg of Rande inherits the first leg's two errors.
+  d := date '2026-12-17';
+  perform set_config('fixture.day',d::text,true);
+  res := public.play_imos(who,d,'rande','pick','VIG',0,gen_random_uuid());
+  res := public.play_imos(who,d,'rande','pick','VIG',1,gen_random_uuid());
+  assert res->>'version'='1' and res#>>'{state,errors}'='1';
+  res := public.play_imos(who,d,'rande','pick','COR',1,gen_random_uuid());
+  res := public.play_imos(who,d,'rande','pick','PON',2,gen_random_uuid());
+  res := public.play_imos(who,d,'rande','pick','VIG',3,gen_random_uuid());
+  res := public.play_imos(who,d,'rande','pick','PON',4,gen_random_uuid());
+  assert res->>'status'='playing' and res#>>'{state,previous,errors}'='2';
+  request := gen_random_uuid();
+  res := public.play_imos(who,d,'rande','pick','COR',5,request);
+  assert res->>'status'='finished' and res->>'points'='0' and res#>>'{state,errors}'='2';
+  assert res#>'{state,path}'='["MOR"]'::jsonb;
+  again := public.play_imos(who,d,'rande','pick','COR',5,request);
+  assert (again-'outcome')=(res-'outcome');
+  again := public.play_imos(who,d,'rande','pick','VIG',6,gen_random_uuid());
+  assert (again->>'conflict')::boolean and again->'state'=res->'state' and again->>'points'='0';
+  assert exists (select 1 from rotas_private.runs where user_id=who and game_date=d
+    and errors=4 and points=0 and finished_at is not null and version=6);
+  -- Older over-limit attempts keep their real path and score on resume.
+  d := date '2026-12-18';
+  perform set_config('fixture.day',d::text,true);
+  insert into rotas_private.runs(user_id,game_date,slug,errors,state)
+    select who,d,slug,5,rotas_private.fresh(rule)||'{"errors":5}'::jsonb from rotas_private.rules where slug='queijos';
+  res := public.play_imos(who,d,'queijos','read',null,0,gen_random_uuid());
+  assert res->>'status'='finished' and res->>'points'='0' and res#>>'{state,errors}'='5';
+  again := public.play_imos(who,d,'queijos','read',null,0,gen_random_uuid());
+  assert again=res;
   -- An alternative route is worth 100 without the perfect bonus. Invalid
   -- shortcuts, reused comarcas and truncated continuations cannot advance.
   select date '2026-12-14'+weekday+slot*7 into d from rotas_private.rules where slug='cando';

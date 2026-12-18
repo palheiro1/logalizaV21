@@ -14,6 +14,7 @@ node scripts/por-onde-imos/fixtures.mjs > "$temp/examples.sql"
 psql -X -1 -q -v ON_ERROR_STOP=1 -f scripts/como-chegar/fixtures.sql \
   -f supabase/migrations/*_por_onde_imos_monthly_championship.sql \
   -f supabase/migrations/*_por_onde_imos_pelerinaxes.sql \
+  -f supabase/migrations/*_por_onde_imos_error_limit.sql \
   -f "$temp/verify.sql" \
   -c 'savepoint tests;create temp table samples(data jsonb);' -f "$temp/examples.sql" \
   -f scripts/por-onde-imos/test-postgres.sql -c 'rollback to tests;'
