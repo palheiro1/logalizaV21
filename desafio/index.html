@@ -85,7 +85,7 @@
         <button id="dismiss" aria-label="Fechar o teclado"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
       </div>
       <p id="note" hidden></p>
-      <ul id="finds" aria-label="Paragens da viagem" hidden></ul>
+      <ul id="finds" aria-label="Paragens da viagem" aria-live="polite" hidden></ul>
       <section id="listening" aria-label="Gravaçom" hidden>
         <audio id="clip" controls preload="none" aria-label="Escuita a gravaçom"></audio>
         <button id="audioCredits" aria-label="Descriçom e créditos da gravaçom" title="Descriçom e créditos" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></button>
@@ -170,7 +170,7 @@
       </div>
     </section>
       <div class="map-foot">
-        <div id="legend" aria-label="Progresso da viagem"></div>
+        <div id="legend" role="status"></div>
         <button id="credits" aria-haspopup="dialog" aria-label="Fontes da cartografia">© OpenStreetMap<span> · Fontes</span></button>
         <button id="easy" role="switch" aria-checked="false" aria-controls="map"><span class="switch"></span>Modo fácil</button>
       </div>
@@ -199,6 +199,7 @@
           <h2 tabindex="-1" id="victory"></h2>
           <p id="score"></p>
         </div>
+        <p id="advice"></p>
         <section id="learning" aria-labelledby="discovery" hidden>
           <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Descoberta</div>
           <h3 id="discovery"></h3>
@@ -207,7 +208,6 @@
           <button id="read" aria-haspopup="dialog" aria-labelledby="readAction discovery"><span class="sr" id="readAction">Ler a descoberta</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
         </section>
         <div id="summary">
-          <p id="advice"></p>
           <div class="secondary">
             <button id="trip" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span></span></button>
             <button id="copy" aria-label="Copiar resultado"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar<span>resultado</span></button>
@@ -241,11 +241,12 @@
     <p>Parte da comarca com o marcador azul e chega à bandeira. Escreve sempre o <b>nome de umha comarca</b>, mesmo que o enunciado fale de umha vila, um rio ou umha ponte.</p>
     <ol>
       <li>Começa a escrever e escolhe umha sugestom. Usa as setas e <b>Enter</b> ou preme <b>Avançar</b>. No <b>Modo fácil</b> vês as fronteiras e podes consultar os nomes no mapa.</li>
-      <li>Cada acerto fica a verde-água e revela o caminho percorrido. Se errares, aparece umha cruz sobre fundo vermelho e continuas onde estavas. Repetir o mesmo erro nesse passo só conta umha vez.</li>
+      <li>Cada acerto fica a verde-água. Se errares, aparece umha cruz sobre fundo vermelho e continuas onde estavas. Repetir o mesmo erro nesse passo só conta umha vez.</li>
+      <li>Ao <b>quarto erro</b> acaba a partida. O mapa mostra a dourado o caminho que faltava. Abre <b>Ver soluçom</b> para leres as comarcas e as paragens.</li>
       <li>Nos percursos marcados segue o traçado, mesmo que volte a entrar numha comarca. Nos de livre escolha podes procurar qualquer caminho sem repetir comarcas. Todas as paragens som obrigatórias.</li>
     </ol>
     <p>Quando a última ligaçom for válida, <b>chegas automaticamente</b>. A partida e a meta ficam fora da contagem. Umha viagem perfeita fai-se polo caminho mais curto e sem erros.</p>
-    <p>Há um novo desafio à meia-noite na Galiza. A categoria repete-se todas as semanas. Toca num dia da semana para escolheres umha das suas viagens. Em <b>Viagens</b> podes voltar ao desafio de hoje. A partilha fica disponível na meta.</p>
+    <p>Há um novo desafio à meia-noite na Galiza. A categoria repete-se todas as semanas. Toca num dia da semana para escolheres umha das suas viagens. Em <b>Viagens</b> podes voltar ao desafio de hoje. Podes partilhar o resultado ao acabar a partida.</p>
     <p id="champInfo" hidden>Entra com a conta da Logaliza e abre o <b>Desafio de hoje</b> para competir. A viagem vale 100 pontos. Perdes 25 por erro distinto em cada passo, até zero. Umha viagem perfeita soma mais 20. O modo fácil, as repetiçons e as outras rotas som de treino.</p>
     <details id="mapsInfo"><summary>O mapa e as fontes</summary>
       <p>Valem as 51 comarcas da Logaliza. Segue as ligaçons terrestres, exceto nas viagens que usam a ponte de Rande. Os pontos unem comarcas nos percursos de livre escolha. As linhas contínuas seguem o traçado geográfico simplificado.</p>

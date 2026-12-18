@@ -10,6 +10,15 @@ export const last = path => path[path.length - 1];
 export const goal = game => game.route ? last(game.route) : game.goal;
 export const done = (game, path) => last(path) === goal(game);
 export const stepCount = (game, path) => path.length - 1 - Number(done(game, path));
+export const errorLimit = 4;
+export const errorCount = state => state.errors + (state.previous?.errors || 0);
+export const ended = (game, state) => done(game,state.path) || errorCount(state) >= errorLimit;
+
+// A soluçom prolonga a viagem real. Os passos revelados nunca contam como acertos.
+export function solution(game, state) {
+  if (done(game,state.path) || errorCount(state) < errorLimit) return null;
+  return [...state.path.slice(0,-1), ...shortest(game,state.path)];
+}
 
 const localDate = new Intl.DateTimeFormat("en-GB", {
   timeZone: "Europe/Madrid", day: "2-digit", month: "2-digit", year: "numeric",
@@ -209,6 +218,7 @@ export function finishIfConnected(game, state) {
 }
 
 export function attempt(game, state, code) {
+  if (ended(game,state)) return "stay";
   const result = check(game, state.path, code);
   if (result === "stay") return result;
   if (result === "ok") {
@@ -231,7 +241,7 @@ export function shareText(game, day, url, result) {
     "",
     game.shareTitle || game.title,
     "",
-    "🏁 "+result.victory+(result.easy ? " · Modo fácil" : ""),
+    (result.lost ? "🛑 " : "🏁 ")+result.victory+(result.easy ? " · Modo fácil" : ""),
     result.score,
     "",
     url,

@@ -31,7 +31,7 @@ function placeNames() {
 
 // Mantém o nome dentro do mapa e procura deixar livres os centros das
 // comarcas vizinhas. As duas etiquetas nunca bloqueiam os toques no mapa.
-function pins(game, path, finished, misses, visiblePoints) {
+function pins(game, path, finished, misses, visiblePoints, nextIndex) {
   const size = clamp(12.1 * Math.max(sea.w / svg.clientWidth, sea.h / svg.clientHeight),32,122);
   const matrix=svg.getScreenCTM();
   // Quando o teclado encurta o mapa, podemos usar o espaço dos lados
@@ -44,12 +44,12 @@ function pins(game, path, finished, misses, visiblePoints) {
   });
   const obstacle=el("avoided").querySelector("rect")?.getBBox();
   if (obstacle) labels.push([obstacle.x,obstacle.y,obstacle.x+obstacle.width,obstacle.y+obstacle.height]);
-  const endpoints = finished ? [last(path)] : [last(path), goal(game)];
+  const endpoints = nextIndex ? [path[nextIndex],goal(game)] : finished ? [last(path)] : [last(path),goal(game)];
   return endpoints.map((code, i) => {
     const {name} = atlas[code];
-    const stop=game.passages?.at(i ? -1 : path.length-1);
+    const stop=game.passages?.at(i ? -1 : nextIndex || path.length-1);
     const [x,y]=stop ? locationOnAtlas(last(stop.sites)) : [atlas[code].x,atlas[code].y];
-    const color = i ? "var(--ink)" : path.length > 1 ? "var(--success)" : "var(--accent)";
+    const color = i ? "var(--ink)" : nextIndex ? "var(--solution)" : path.length > 1 ? "var(--success)" : "var(--accent)";
     const rad = Math.min(42,size * .64), gap = rad + 22, h = size * 1.7;
     const w = size * (name.length * .56 + 1.18);
     const trials = [[x+gap,y-h/2],[x-w-gap,y-h/2],[x-w/2,y-gap-h],[x-w/2,y+gap],
@@ -98,7 +98,7 @@ function pins(game, path, finished, misses, visiblePoints) {
     }
     labels.push([left,top,left+w,top+h]);
     const failed = misses.includes(code);
-    const symbol = failed ? "x" : i ? "flag" : finished || path.length>1 ? "ok" : "pin";
+    const symbol = failed ? "x" : i ? "flag" : nextIndex ? "right" : finished || path.length>1 ? "ok" : "pin";
     const side = rad * 1.22;
     return '<path d="M'+x+' '+y+' L'+(left+w/2)+' '+(top+h/2)+'" stroke="'+color+'" stroke-width="8"/>'+
       '<rect x="'+left+'" y="'+top+'" width="'+w+'" height="'+h+'" rx="14" fill="'+color+'" stroke="white" stroke-width="4"/>'+
@@ -183,9 +183,11 @@ function pastTrip(state) {
     '<polyline points="'+points+'" stroke="#8f6738" stroke-width="8" stroke-dasharray="15 12"/>';
 }
 
-export function paint(game, state, showBorders) {
+export function paint(game, state, showBorders, solution) {
   highlight();
-  const {path, misses} = state;
+  const path=solution || state.path;
+  const misses=solution ? state.misses.filter(k=>!path.includes(k)) : state.misses;
+  const nextIndex=solution ? state.path.length : 0;
   const finished = done(game, path);
   const advance = game.id === previousGame && previousPath.every((code,i) => code === path[i])
     ? path.length - previousPath.length : 0;
@@ -198,13 +200,15 @@ export function paint(game, state, showBorders) {
     el("labels").setAttribute("aria-pressed","false");
   }
   for (const [code, area] of areas) {
-    const cls = areaStyle(game, state, code);
+    const cls = solution && !state.path.includes(code) && path.includes(code)
+      ? code===goal(game) ? "destination" : "remaining"
+      : areaStyle(game, {path,misses}, code);
     area.setAttribute("class", "area " + cls + (finished ? " finished" : ""));
   }
   for (const k of [goal(game),...misses,...path]) el("regions").appendChild(areas.get(k));
   const legs = revealed(game,path);
   if (previousGame !== game.id || previousPath.length !== path.length || previousPath.some((k,i)=>k!==path[i])) {
-    el("trail").innerHTML=renderTrail(game,legs,advance);
+    el("trail").innerHTML=renderTrail(game,legs,solution ? 0 : advance);
     el("past").innerHTML=pastTrip(state);
     el("terrain").innerHTML=renderFeature(game,path,finished);
   }
@@ -215,11 +219,12 @@ export function paint(game, state, showBorders) {
   el("avoided").innerHTML = renderObstacle(feature);
   const caption=finished && game.ring && !misses.includes(game.ring) ?
     '<g transform="translate('+waypoint(game.ring).join(" ")+')"><circle r="23" fill="#455e94" stroke="white" stroke-width="5"/><use href="#i-loop" x="-14" y="-14" width="28" height="28" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>' : "";
-  el("markers").innerHTML=caption+pins(game,path,finished,misses,legs.flat());
+  el("markers").innerHTML=caption+pins(game,path,finished,misses,legs.flat(),nextIndex);
   svg.setAttribute("aria-label", [
     "Mapa da Galiza" + (easy ? " com as fronteiras das comarcas" : ""),
     "Partida em " + nameOf(path[0]) + " e meta em " + nameOf(goal(game)),
-    "Percurso até agora. " + path.map(nameOf).join(", "),
+    "Percurso até agora. " + state.path.map(nameOf).join(", "),
+    solution ? "Soluçom a partir daqui. "+path.slice(nextIndex).map(nameOf).join(", ") : "",
     misses.length ? "Erros. "+misses.map(nameOf).join(", ") : "",
     feature?.name || reached(game,path)?.name,
   ].filter(Boolean).join(". "));

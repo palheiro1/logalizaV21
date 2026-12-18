@@ -223,6 +223,40 @@ async function run(browser) {
     sql("select count(*) from rotas_private.runs where status='finished'"),
     1
   );
+  fixtureDay("2026-12-18");
+  const { page: cheese } = await open(browser, 0, { width: 369, height: 800 });
+  for (const name of ["Ordes", "Ulhoa", "Arçua", "Deça", "Chantada", "Terra de Lemos"])
+    await pick(cheese, name);
+  await cheese.setViewportSize({ width: 369, height: 360 });
+  await pick(cheese, "Courel");
+  await cheese.waitForSelector("body.writing #finds li:not(.found)");
+  assert.match(await cheese.textContent("#message"), /Falta Sam Simom da Costa/);
+  assert.match(await cheese.textContent("#finds .found"), /Zebreiro/);
+  assert.match(await cheese.textContent("#legend"), /6 passos · Erros 1\/4/);
+  await pick(cheese, "Berzo");
+  await pick(cheese, "Berzo");
+  assert.match(await cheese.textContent("#message"), /Sam Simom da Costa/);
+  await pick(cheese, "Eume");
+  assert.match(await cheese.textContent("#message"), /Mais um erro/);
+  assert.equal(await cheese.isVisible("#share"), false);
+  await cheese.setViewportSize({ width: 369, height: 800 });
+  await pick(cheese, "Vigo");
+  await cheese.waitForSelector("#result");
+  assert.equal(await cheese.textContent("#myPoints"), "0 pontos");
+  assert.equal(await cheese.textContent("#score"), "6 passos · 4 erros");
+  assert.equal(await cheese.textContent("#victory"), "Limite de erros");
+  assert.equal(await cheese.isVisible("#guess"), false);
+  assert.equal(await cheese.isVisible("[data-code=TCH].remaining"), true);
+  await cheese.reload();
+  await cheese.waitForSelector("#result");
+  await cheese.click("#trip");
+  assert.match(await cheese.textContent("#tripDetails"), /Sam Simom da Costa · Vilalba \(Terra Chá\)/);
+  await cheese.click("#detail .close");
+  await cheese.click("#choose");
+  await cheese.click('#games [data-id="queijos"]');
+  assert.match(await cheese.textContent("#legend"), /Erros 0\/4/);
+  assert.equal(await cheese.textContent("#myPoints"), "Treino");
+  await cheese.close();
   const { challenges, first, shortest, nameOf } = await import(
     "../../por-onde-imos/percursos.mjs"
   );

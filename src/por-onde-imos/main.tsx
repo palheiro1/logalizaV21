@@ -21,8 +21,9 @@ ReactDOM.render(
         <>
           <p>
             O desafio de hoje vale 100 pontos. Por cada erro distinto no mesmo
-            passo perdes 25, até um mínimo de zero. Chega polo caminho mais
-            curto e sem erros para somar mais 20.
+            passo perdes 25. Ao quarto erro a partida termina com zero pontos
+            e vês a soluçom. Chega polo caminho mais curto e sem erros para
+            somar mais 20.
           </p>
           <p>
             Conta umha viagem por dia. Podes retomá-la noutro dispositivo. O
