@@ -1,4 +1,4 @@
-# Por onde imos? · As 75 viagens
+# Por onde imos? · As 76 viagens
 
 [Joga o desafio de hoje](https://por-onde-imos.vercel.app/) ou abre qualquer título para jogar essa viagem. Podes copiar a ligaçom para que outra pessoa jogue o mesmo desafio. As respostas e a descoberta ficam para o fim.
 
@@ -63,12 +63,13 @@ No jogo, **Desafios** permite passar de um dia para outro. A opçom **Jogar de n
 | [O Caminho Português da Costa](https://por-onde-imos.vercel.app/?rota=portugues) | Baixo Minho | Compostela |
 | [A grande volta em comboio](https://por-onde-imos.vercel.app/?rota=comboio) | Vigo | Corunha |
 
-## Quinta-feira · História e cultura (8)
+## Quinta-feira · História e cultura (9)
 
 | Desafio | Partida | Chegada |
 | --- | --- | --- |
 | [Antes e depois de Rande](https://por-onde-imos.vercel.app/?rota=rande) | Morraço | Baixo Minho |
 | [A terra de Castelao](https://por-onde-imos.vercel.app/?rota=castelao) | Costa da Morte | Vigo |
+| [Pelerinaxes · 1927](https://logaliza.vercel.app/por-onde-imos/?rota=pelerinaxes) | Ourense | Ortegal |
 | [O castelo de Pambre](https://por-onde-imos.vercel.app/?rota=pambre) | Corunha | Ourense |
 | [A casa de Rosalia](https://por-onde-imos.vercel.app/?rota=rosalia) | Vigo | Lugo |
 | [Os monges e a lagoa](https://por-onde-imos.vercel.app/?rota=sobrado) | Compostela | Marinha |

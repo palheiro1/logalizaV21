@@ -1,6 +1,6 @@
 # Por onde imos?
 
-[Jogar hoje](https://logaliza.vercel.app/por-onde-imos/) · [As 75 viagens com ligaçons diretas](rotas-catalogo.md) · [Verificaçom da publicaçom](../output/por-onde-imos-publicacao.md)
+[Jogar hoje](https://logaliza.vercel.app/por-onde-imos/) · [As 76 viagens com ligaçons diretas](rotas-catalogo.md) · [Verificaçom da publicaçom](../output/por-onde-imos-publicacao.md)
 
 ## Sete dias, sete categorias
 
@@ -11,12 +11,37 @@ A categoria é fixa para cada dia da semana. A viagem seguinte dessa categoria c
 | Segunda-feira | À volta de umha comarca | 22 | [À volta de Lugo](https://por-onde-imos.vercel.app/?rota=volta-lug) |
 | Terça-feira | Rios, serras e mar | 12 | [Umha folha no Sil](https://por-onde-imos.vercel.app/?rota=folha) |
 | Quarta-feira | Caminhos e transportes | 10 | [As curvas da N-541](https://por-onde-imos.vercel.app/?rota=n541) |
-| Quinta-feira | História e cultura | 8 | [Antes e depois de Rande](https://por-onde-imos.vercel.app/?rota=rande) |
+| Quinta-feira | História e cultura | 9 | [Antes e depois de Rande](https://por-onde-imos.vercel.app/?rota=rande) |
 | Sexta-feira | Sabores e ofícios | 6 | [Dous queijos de vaca](https://por-onde-imos.vercel.app/?rota=queijos) |
 | Sábado | As falas | 6 | [Umha voz da raia](https://por-onde-imos.vercel.app/?rota=sela) |
 | Domingo | Rumos e fronteiras | 11 | [A voo de ave](https://por-onde-imos.vercel.app/?rota=voo) |
 
 Durante os testes, **Desafios** permite jogar qualquer dia, mudar de categoria e repetir quantas viagens quiseres. As setas no fundo do catálogo mudam de página. **Desafio de hoje** recupera a partida do dia. Cada viagem de treino conserva o progresso no separador durante o dia, se `sessionStorage` estiver disponível. A conta da Logaliza permite retomar a partida do campeonato noutro dispositivo. Para repetir umha viagem acabada escolhe a sua fila, marcada com **Jogar de novo**. As rotas livres som adicionais e ficam fora do calendário.
+
+## Pelerinaxes · Julho de 1927
+
+[Joga a viagem da geraçom Nós](https://logaliza.vercel.app/por-onde-imos/?rota=pelerinaxes). Em cada passo, lê a data e os lugares e escreve a comarca correspondente. Um erro mantém o texto e o troço anterior. Ao chegares, **Diário de viagem** abre as oito jornadas com ligaçons aos textos de Afonso Mato no [especial do Consello da Cultura Galega](https://consellodacultura.gal/especiais/nos/pelerinaxes.php).
+
+O desafio ocupa a terceira das nove quintas-feiras de História e cultura. Estreia no calendário a 31 de dezembro de 2026 e volta a 8 de julho de 2027, durante o centenário. A [migraçom do calendário](../supabase/migrations/20261218084929_por_onde_imos_pelerinaxes.sql) mantém os dous primeiros títulos e desloca os seis seguintes umha semana. O teste de PostgreSQL compara todas as regras migradas com o catálogo.
+
+<details>
+<summary>Ver o itinerário e os critérios cartográficos</summary>
+
+| Julho de 1927 | Lugares da viagem | Comarca da Logaliza |
+| --- | --- | --- |
+| 4 | Ourense e Cudeiro | Ourense, partida |
+| 4 | A Barrela, Bucinhos e Viana de Chantada | Chantada |
+| 5 e 6 | Monterroso e Palas de Rei | Ulhoa |
+| 7 | Lugo, Outeiro de Rei e Rábade | Lugo |
+| 8 | O Trobo e Vilalba | Terra Chá |
+| 9 | As Pontes de Garcia Rodríguez | Eume |
+| 10 e 11 | Ortigueira, Mera e Santo André de Teixido, em Cedeira | Ortegal, chegada automática |
+
+A unidade é a comarca das paragens documentadas. A Viana do primeiro dia fica em Chantada. O [quarto dia](https://consellodacultura.gal/especiais/nos/detalle_pelerinaxes.php?c=7303) inclui a mudança de planos pola chuva. O [sétimo](https://consellodacultura.gal/especiais/nos/detalle_pelerinaxes.php?c=7307) e o [oitavo](https://consellodacultura.gal/especiais/nos/detalle_pelerinaxes.php?c=7308) incluem a viagem em automóvel, a travessia em lancha e a subida à Capelada.
+
+A linha a pontos é umha reconstruçom aproximada entre localidades. Emprega o [nomenclátor de assentamentos da Xunta](https://ideg.xunta.gal/servizos/rest/services/NomesXeograficos/visor_AsentamentosPoboacion/MapServer/0), referências geográficas do monte Caxado e do santuário, e o mesmo ajuste Web Mercator do atlas. Os pontos de cada troço guardam-se em `por-onde-imos/pelerinaxes.mjs`, em longitude e latitude. Só aparecem ao acertar a comarca. A linha nom representa um trilho para navegaçom.
+
+</details>
 
 ## Conta e campeonato mensal
 

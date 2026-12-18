@@ -11,6 +11,14 @@ export function onAtlas([x,y]) {
 
 export const trace = game => sections[game.id] || tracks[game.id];
 
+// Quadrícula Web Mercator de geografia.mjs. Só ligamos os pontos
+// documentados de umha etapa depois de acertar a comarca correspondente.
+export function locationOnAtlas([lon,lat]) {
+  const x = ((lon+180)/360*512-241)*256;
+  const y = (256*(1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)-185)*256;
+  return onAtlas([x,y]);
+}
+
 export function waypoint(code) {
   // A vila de Noia está ao sul da foz do Tambre.
   if (code === "MUR") return onAtlas(towns.MUR);
@@ -23,6 +31,10 @@ const crossings = { LUGSAR:"porto", CHATLE:"belesar" };
 // de partida. Os erros e as mudanças de modo conservam a linha.
 export function revealed(game,path) {
   if (path.length < 2) return [];
+  if (game.passages) {
+    return game.passages.slice(1,path.length).map(({sites},i) =>
+      [game.passages[i].sites.at(-1),...sites].map(locationOnAtlas));
+  }
   const parts=trace(game);
   if (!parts) {
     return path.slice(1).map((code,i)=>{

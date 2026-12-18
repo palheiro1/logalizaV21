@@ -13,6 +13,12 @@ begin
   assert not has_table_privilege('authenticated','rotas_private.runs','select');
   assert not has_table_privilege('authenticated','rotas_private.runs','insert');
   assert not has_table_privilege('anon','rotas_private.rules','select');
+  perform set_config('fixture.day','2026-12-17',true);
+  assert public.get_imos_day()->>'id'='rande';
+  perform set_config('fixture.day','2026-12-24',true);
+  assert public.get_imos_day()->>'id'='castelao';
+  perform set_config('fixture.day','2027-07-08',true);
+  assert public.get_imos_day()->>'id'='pelerinaxes';
   for item in select jsonb_array_elements(samples.data) from samples loop
     d := (item->>'day')::date;
     perform set_config('fixture.day',d::text,true);
