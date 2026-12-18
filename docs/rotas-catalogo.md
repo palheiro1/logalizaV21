@@ -1,4 +1,4 @@
-# Por onde imos? · As 76 viagens
+# Desafio · As 76 viagens
 
 [Joga o desafio de hoje](https://por-onde-imos.vercel.app/) ou abre qualquer título para jogar essa viagem. Podes copiar a ligaçom para que outra pessoa jogue o mesmo desafio. As respostas e a descoberta ficam para o fim.
 

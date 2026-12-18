@@ -100,7 +100,7 @@ export const rounds = rings.map(([ring, name, sequence, discovery, fact, url]) =
   return {
     id: "volta-" + ring.toLowerCase(), ring, route, short: label,
     title: "Dá a volta " + name + ".",
-    note: "Passa polas " + route.length + " vizinhas umha vez cada, da azul à lilás, sem entrar na comarca do centro.",
+    note: "Passa polas " + route.length + " vizinhas umha vez cada, da partida à bandeira, sem entrar na comarca do centro.",
     discovery, fact, source: ["Turismo de Galicia", url],
   };
 });

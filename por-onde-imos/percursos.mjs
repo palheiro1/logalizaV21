@@ -224,9 +224,9 @@ export function attempt(game, state, code) {
 
 export function shareText(game, day, url, result) {
   if (!result) return "";
-  const heading = day.id === game.id ? "📅 Desafio do dia · "+day.label : "📍 Desafio";
+  const heading = day.id === game.id ? "📅 Desafio do dia · "+day.label : "📍 Viagem";
   return [
-    "🧭 Por onde imos? · Logaliza",
+    "🎒 Desafio · LoGaliZa",
     heading+" · "+game.short,
     "",
     game.shareTitle || game.title,

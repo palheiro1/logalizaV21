@@ -289,6 +289,7 @@ test("Só se partilha um resultado final, com o enunciado, a data e a ligaçom f
   assert.equal(shareText(g,day,link),"");
   const score={victory:"Chegaste à meta!",score:"6 passos · 1 erro",easy:true};
   const result=shareText(g,day,link,score);
+  assert.match(result,/Desafio · LoGaliZa/);
   assert.match(result,/Desafio do dia · 12\/01/);
   assert.ok(result.includes(g.title) && result.includes(g.short));
   assert.ok(result.endsWith(link));

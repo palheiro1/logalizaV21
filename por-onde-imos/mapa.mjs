@@ -37,7 +37,7 @@ function pins(game, path, finished, misses, visiblePoints) {
   // Quando o teclado encurta o mapa, podemos usar o espaço dos lados
   // para manter o texto legível sem ocultar as comarcas assinaladas.
   const sideRoom=Math.max(0,(svg.clientWidth/matrix.a-sea.w)/2-18);
-  const labels=[...document.querySelectorAll("#legend:not([hidden]), #easy, #labels:not([hidden]), .zoom")].map(node=>{
+  const labels=[...document.querySelectorAll("#labels:not([hidden]), .zoom")].map(node=>{
     const box=node.getBoundingClientRect();
     return [(box.left-matrix.e)/matrix.a, (box.top-matrix.f)/matrix.d,
       (box.right-matrix.e)/matrix.a, (box.bottom-matrix.f)/matrix.d];
@@ -49,7 +49,7 @@ function pins(game, path, finished, misses, visiblePoints) {
     const {name} = atlas[code];
     const stop=game.passages?.at(i ? -1 : path.length-1);
     const [x,y]=stop ? locationOnAtlas(last(stop.sites)) : [atlas[code].x,atlas[code].y];
-    const color = i ? "#764199" : path.length > 1 ? "#056749" : "#105bb1";
+    const color = i ? "#472013" : path.length > 1 ? "#861e11" : "#bf170f";
     const rad = Math.min(42,size * .64), gap = rad + 22, h = size * 1.7;
     const w = size * (name.length * .56 + 1.18);
     const trials = [[x+gap,y-h/2],[x-w-gap,y-h/2],[x-w/2,y-gap-h],[x-w/2,y+gap],
@@ -98,7 +98,7 @@ function pins(game, path, finished, misses, visiblePoints) {
     }
     labels.push([left,top,left+w,top+h]);
     const failed = misses.includes(code);
-    const symbol = failed ? "x" : finished ? "ok" : i ? "flag" : "pin";
+    const symbol = failed ? "x" : i ? "flag" : finished || path.length>1 ? "ok" : "pin";
     const side = rad * 1.22;
     return '<path d="M'+x+' '+y+' L'+(left+w/2)+' '+(top+h/2)+'" stroke="'+color+'" stroke-width="8"/>'+
       '<rect x="'+left+'" y="'+top+'" width="'+w+'" height="'+h+'" rx="14" fill="'+color+'" stroke="white" stroke-width="4"/>'+
@@ -193,7 +193,6 @@ export function paint(game, state, showBorders) {
   easy = showBorders;
   svg.classList.toggle("easy",easy);
   el("labels").hidden = !easy;
-  el("legend").hidden = easy;
   if (!easy) {
     el("names").setAttribute("hidden","");
     el("labels").setAttribute("aria-pressed","false");

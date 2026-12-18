@@ -78,13 +78,8 @@ function article(code) {
     if (articles[key].split(" ").includes(code)) return key;
   return "";
 }
-function direction(code, from) {
-  const art = article(code);
-  const prep = from
-    ? art
-      ? "d" + art
-      : "de"
-    : { a: "à", o: "ao", os: "aos", as: "às" }[art] || "a";
+function direction(code) {
+  const prep = { a: "à", o: "ao", os: "aos", as: "às" }[article(code)] || "a";
   return prep + " " + nameOf(code);
 }
 const keyOf = (a, b, c) => [a, b, c].filter(Boolean).join("-").toLowerCase();
@@ -421,15 +416,13 @@ function heading() {
     : idx >= 0
     ? "Viagem " + (idx + 1) + " de " + games.length
     : "O teu percurso";
-  const title = direction(a, true) + " " + direction(b, false);
+  const title = namePath([a, b]);
   $("title").className =
-    title.length > 25 ? "longer" : title.length > 19 ? "long" : "";
-  $("title").innerHTML =
-    'Como chegar <br><span class="origin">' +
-    direction(a, true) +
-    '</span> <span class="dest">' +
-    direction(b, false) +
-    "<span>?</span></span>";
+    title.length > 30 ? "longer" : title.length > 24 ? "long" : "";
+  const arrow = document.createElement("span");
+  arrow.className = "arrow";
+  arrow.textContent = "→";
+  $("title").replaceChildren(nameOf(a) + " ", arrow, " " + nameOf(b));
   $("avoidNotice").hidden = !c;
   $("goal").hidden = !!c;
   $("avoidNotice").innerHTML = c
@@ -449,15 +442,10 @@ function heading() {
 function track() {
   const { path } = state,
     progress = path.length - 1;
-  const line =
-    '<div class="link' +
-    (done() ? " complete" : "") +
-    '" aria-hidden="true">' +
-    ui(done() ? "check" : "next") +
-    "</div>";
-  const pin = (k, symbol) =>
-    '<div class="pin">' + ui(symbol) + "<span>" + nameOf(k) + "</span></div>";
-  $("track").innerHTML = pin(route.a, "pin") + line + pin(route.b, "flag");
+  // Count crossings already made. Keep the optimum private until arrival.
+  $("stepsCount").textContent = String(progress).padStart(2, "0");
+  $("clueCount").textContent = String(state.clues).padStart(2, "0");
+  $("errorCount").textContent = String(state.errors).padStart(2, "0");
   $("journey").innerHTML = progress
     ? path
         .map(
@@ -499,7 +487,7 @@ function render() {
   $("restart").title = restart;
   $("myPoints").hidden = !ended || !ranked;
   syncStatus();
-  const subject = ended ? "resultado" : "desafio";
+  const subject = ended ? "resultado" : "viagem";
   $("share").querySelector(".subject").textContent = " " + subject;
   $("share").setAttribute("aria-label", "Partilhar " + subject);
   available = ended ? [] : frontier(route, state.picks);
@@ -553,7 +541,7 @@ function finish() {
   const actual = state.path.length - 1;
   $("winTitle").textContent = perfectTrip()
     ? "Viagem perfeita!"
-    : "Chegaste " + direction(route.b, false) + "!";
+    : "Chegaste " + direction(route.b) + "!";
   const summary = [
     amount(state.errors, "erro", "erros"),
     amount(state.clues, "pista", "pistas"),
@@ -584,10 +572,10 @@ function drawMap() {
   const fs = Math.min(68, Math.max(32, Math.round(12 / scale)));
   const rad = Math.min(44, Math.max(27, Math.round(9 / scale)));
   const center = (k) => land[k].x + "," + land[k].y;
-  const correct = "#08774c",
+  const correct = "#550d9a",
     wrong = "#b8322b",
-    goal = "#674598",
-    start = "#125a9d";
+    goal = "#3e0a4c",
+    start = "#6412db";
   const outcomes = (k) =>
     k === route.c
       ? "fechada"
@@ -671,17 +659,20 @@ function drawMap() {
   $("routes").innerHTML =
     path.length > 1
       ? routeLine +
-        ' stroke="white" stroke-width="17"/>' +
+        ' stroke="white" stroke-width="26"/>' +
         routeLine +
-        ' stroke="#17659c" stroke-width="9" stroke-dasharray="14 14"/>' +
+        ' stroke="#41084d" stroke-width="19"/>' +
+        routeLine +
+        ' stroke="#ffca2a" stroke-width="9"/>' +
         '<circle cx="' +
         land[route.a].x +
         '" cy="' +
         land[route.a].y +
-        '" r="13" fill="#fff" stroke="#14679c" stroke-width="6"/>'
+        '" r="13" fill="#fff" stroke="#41084d" stroke-width="6"/>'
       : "";
   const labels = [],
     pins = done() ? [here] : [here, end];
+  if (!done() && here !== route.a) pins.push(route.a);
   if (lastPick && picks.get(lastPick) === false && !pins.includes(lastPick))
     pins.push(lastPick);
   function label(k, col) {
@@ -799,7 +790,7 @@ function drawMap() {
       ? correct
       : k === end
       ? goal
-      : k === here
+      : k === route.a
       ? start
       : wrong;
     signs += label(k, col);
@@ -841,7 +832,7 @@ function challengeText() {
   const { a, b, c } = route;
   const perfect = perfectTrip();
   const lines = [
-    perfect ? "🏆 Logaliza · Viagem perfeita!" : "🧭 Desafio Logaliza",
+    "🧩 Liga! · LoGaliZa" + (perfect ? " · Viagem perfeita!" : ""),
     "📍 " + nameOf(a) + " → " + nameOf(b) + " 🏁",
   ];
   if (c) lines.push("🚧 Sem passar por " + nameOf(c));
@@ -898,14 +889,14 @@ function manualCopy() {
 $("copyText").onclick = async () => {
   try {
     await navigator.clipboard.writeText($("copy").value);
-    $("copied").textContent = "Desafio copiado! Já o podes enviar.";
+    $("copied").textContent = "Texto copiado! Já o podes enviar.";
   } catch (e) {
     manualCopy();
   }
 };
 $("send").onclick = async () => {
   try {
-    await navigator.share({ text: $("copy").value });
+    await navigator.share({ title: document.title, text: $("copy").value });
   } catch (e) {
     if (e.name !== "AbortError") manualCopy();
   }

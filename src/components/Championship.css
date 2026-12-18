@@ -2,7 +2,7 @@
   margin: auto;
 }
 #accountButton {
-  background: #14374b;
+  background: var(--ink);
   color: white;
   gap: 8px;
   min-width: 40px;
@@ -16,7 +16,7 @@
   padding: 4px 10px 4px 5px;
 }
 #accountButton:hover {
-  background: #1b5165;
+  background: var(--accent);
   color: white;
 }
 .nickname {
@@ -53,7 +53,7 @@
 }
 #league .month {
   font-weight: 700;
-  color: #205961;
+  color: var(--ink);
 }
 #league .month:first-letter {
   text-transform: uppercase;
@@ -62,7 +62,7 @@
   display: flex;
   gap: 5px;
   border-radius: 12px;
-  background: #e7f0ef;
+  background: var(--tint);
   padding: 4px;
 }
 #league .league-tabs button {
@@ -73,16 +73,16 @@
 }
 #league button[aria-pressed="true"] {
   color: white;
-  background: #14374b;
+  background: var(--ink);
 }
 #league .personal {
   display: flex;
   justify-content: space-between;
   font-size: 15px;
-  color: #106151;
+  color: var(--ink);
   padding: 12px;
   border-radius: 10px;
-  background: #d6f1e5;
+  background: var(--tint);
 }
 #league ol {
   margin: 10px 0;
@@ -101,7 +101,7 @@
   font-size: 14px;
 }
 #league li.mine {
-  background: #ebfaf4;
+  background: var(--tint);
 }
 #league li div {
   flex: 1;
@@ -131,7 +131,7 @@
   text-align: center;
 }
 #league .up {
-  color: #096650;
+  color: var(--accent);
 }
 #league summary {
   cursor: pointer;

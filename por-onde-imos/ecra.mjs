@@ -28,7 +28,7 @@ export function fitBoard() {
   // Mede o enunciado, as paragens e a descoberta reais. A mesma largura
   // pode dar alturas muito diferentes segundo a letra e a viagem.
   const bounds = board.getBoundingClientRect();
-  const minMap = Math.min(finished ? 222 : 258, map.clientWidth*.68, bounds.height*.42);
+  const minMap = Math.min(finished ? 222 : 246, map.clientWidth*.66, bounds.height*.42);
   function fits() {
     return play.getBoundingClientRect().bottom<=bounds.bottom-2 && map.clientHeight>=minMap;
   }

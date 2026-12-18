@@ -8,10 +8,9 @@ import { recordings } from "../por-onde-imos/falas.mjs";
 
 const src = new URL("../por-onde-imos/", import.meta.url);
 const out = new URL("../output/", import.meta.url);
-const [html, css, favicon] = await Promise.all([
+const [html, css] = await Promise.all([
   readFile(new URL("index.html", src), "utf8"),
   readFile(new URL("estilo.css", src), "utf8"),
-  readFile(new URL("favicon.png", src), "base64"),
 ]);
 const bundle = await build({
   configFile: false,
@@ -26,17 +25,24 @@ const bundle = await build({
 const script = bundle[0].output[0].code;
 let standalone = html
   .replace('href="/" aria-label="Logaliza"','href="https://logaliza.vercel.app/" aria-label="Logaliza"')
-  .replace('href="favicon.png"', 'href="data:image/png;base64,' + favicon + '"')
   .replace('<!-- offline-css -->', () => '<style>\n'+css+'</style>')
   .replace('<script type="module" src="/src/por-onde-imos/main.tsx"></script>', () => '<script>\n'+script.replace(/<\/script/gi,'<\\/script')+'\nRotas.start();</script>');
+for (const [file, type] of [
+  ["desafio.svg", "image/svg+xml"],
+  ["desafio-180.png", "image/png"],
+  ["desafio.webp", "image/webp"],
+]) {
+  const path = "/jogos/" + file;
+  const data = await readFile(new URL("../public" + path, src), "base64");
+  standalone = standalone.replace(path, "data:" + type + ";base64," + data);
+}
 // No servidor os áudios só se pedem ao escuitá-los. A cópia para abrir
 // localmente inclui os dous excertos, sem modificar os MP3 creditados.
 const webDirectory = process.argv[2];
 if (webDirectory) {
   await mkdir(join(webDirectory,"audio/"), { recursive: true });
   await writeFile(join(webDirectory,"index.html"), standalone.replaceAll("../audio/","./audio/"));
-  await writeFile(join(webDirectory,"capa.jpg"), await readFile(new URL("por-onde-imos-capa.jpg",out)));
-  await writeFile(join(webDirectory,"favicon.ico"), await readFile(new URL("../public/favicon.ico",src)));
+  await writeFile(join(webDirectory,"capa.jpg"), await readFile(new URL("../public/por-onde-imos-capa.jpg",src)));
 }
 for (const {file} of Object.values(recordings)) {
   if (!standalone.includes(file)) throw new Error("Falta a gravaçom " + file);

@@ -58,6 +58,7 @@ function lock(busy,problem=false) {
   el("guess").setAttribute("aria-disabled",String(busy));
   el("go").disabled=busy || !guess.suggestion();
   el("easy").disabled=busy || problem;
+  el("week").inert=busy;
   for (const id of ["prev","next","choose","standings"]) el(id).disabled=busy;
   indicators();
 }
@@ -276,9 +277,11 @@ function showClip() {
 function renderHeading() {
   const section=week[base.weekday];
   const isToday=base.id===day.id && (!service || daily);
-  const label=isToday ? (service?"Hoje":"Desafio do dia")+" · "+day.label :
-    game.diary ? game.short : section?.name || "Rota livre";
-  el("when").innerHTML=icon(isToday?"day":section?.symbol || "route")+"<span>"+label+"</span>";
+  for (const button of el("week").children)
+    button.setAttribute("aria-current",String(+button.dataset.day===base.weekday));
+  const label=game.diary ? game.short : section?.name || "Rota livre";
+  el("when").innerHTML=(isToday ? icon("day")+"<b>Hoje · "+day.label+"</b>" : "")+
+    '<span title="'+label+'">'+label+'</span>';
   indicators();
   const title=el("title");
   title.className=game.title.length>49?"long":game.title.length>32?"medium":"";
@@ -304,7 +307,7 @@ function showNote(path) {
     delete note.dataset.entry;
     note.removeAttribute("aria-live");
     note.textContent=game.note || "";
-    note.hidden=!game.note;
+    note.hidden=!note.textContent;
   }
 }
 
@@ -364,6 +367,7 @@ function redraw(notice, tone) {
   save();
   const {path}=state;
   const finished=done(game,path);
+  el("legend").textContent=finished ? "" : totals().score;
   showNote(path);
   el("active").hidden=finished;
   el("result").hidden=!finished;
@@ -560,7 +564,7 @@ function readDiscovery() {
 async function share(copyOnly = false) {
   if (!done(game, state.path)) return;
   const url = location.protocol.startsWith("http") ? link(base.id,daily && !!service,day.key)
-    : "https://por-onde-imos.vercel.app/?rota=" + encodeURIComponent(base.id);
+    : "https://logaliza.vercel.app/por-onde-imos/?rota=" + encodeURIComponent(base.id);
   const payload = shareText(base, service && !daily ? {...day,id:null} : day, url, {
     victory: el("victory").textContent,
     score: totals().score+(ranked() && remote?.points!=null ? " · "+remote.points+" pontos" : ""),
@@ -570,7 +574,7 @@ async function share(copyOnly = false) {
   clearTimeout(copyTimer);
   if (!copyOnly && navigator.share) {
     try {
-      await navigator.share({ title: base.shareTitle || base.title, text: payload });
+      await navigator.share({ title: document.title, text: payload });
       return;
     } catch (error) {
       if (error.name === "AbortError") return;
@@ -605,14 +609,14 @@ function showCategory(index) {
   updatePages();
 }
 
-function picker() {
+function picker(index=base.weekday ?? pickedDay) {
   el("clip").pause();
   el("catalogIntro").textContent=challenges.length+" viagens. Durante os testes, joga quantas quiseres.";
   el("todayName").textContent=byId.get(today.id).short;
   el("categories").innerHTML=week.map(({day,name,symbol},index)=>
     '<button data-day="'+index+'" aria-label="'+day+' · '+name+'" aria-controls="games">'+icon(symbol)+
     '<span><b>'+day+'</b><small>'+name+'</small></span><strong aria-hidden="true">'+day.slice(0,3)+'</strong></button>').join("");
-  showCategory(base.weekday ?? pickedDay);
+  showCategory(index);
   el("picker").showModal();
   el("picker").scrollTop=0;
   updatePages();
@@ -649,7 +653,15 @@ el("custom").onsubmit=e=>{
 };
 el("prev").onclick=()=>cycle(-1);
 el("next").onclick=()=>cycle(1);
-el("choose").onclick=el("advance").onclick=picker;
+el("choose").onclick=el("advance").onclick=()=>picker();
+// Abrir um dia consulta a categoria sem interromper a viagem em curso.
+el("week").innerHTML=week.map(({day,name,symbol},index)=>
+  '<button data-day="'+index+'" title="'+name+'" aria-label="'+day+' · '+name+
+  '" aria-haspopup="dialog" aria-controls="picker">'+icon(symbol)+day.slice(0,3)+'</button>').join("");
+el("week").onclick=e=>{
+  const item=e.target.closest("button");
+  if (item && !pending) picker(+item.dataset.day);
+};
 function help(sources) {
   el("clip").pause();
   el("mapsInfo").open=sources;

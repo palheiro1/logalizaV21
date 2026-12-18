@@ -3,43 +3,42 @@
   white-space: nowrap;
   text-decoration: none;
 }
-.league-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
-  padding-top: 10px;
-}
 #standings {
-  gap: 7px;
-  min-height: 30px;
-  padding: 3px 0;
-  color: #11625a;
-  font-size: 14px;
+  min-width: 35px;
+  padding-inline: 8px;
+  color: var(--accent);
+  background: var(--tint);
 }
-#standings .ui {
-  color: #92600f;
-  width: 17px;
+@media (max-width: 1050px) {
+  #standings span, .nickname { display: none; }
+}
+@media (max-width: 470px) {
+  .top #choose span, .top #choose .ui:last-child { display:none }
+  .top #choose { min-width:35px }
+  .top .tools { gap:3px }
 }
 #standingMode {
-  padding: 4px 8px;
+  padding: 2px 8px;
+  margin-left: auto;
+  letter-spacing: normal;
+  text-transform: none;
   font-size: 12px;
   border-radius: 8px;
   font-weight: 650;
-  color: #4e6471;
-  background: #e6edef;
+  color: #715076;
+  background: #f0e2ff;
 }
 #standingMode.ranked {
-  color: #096450;
-  background: #d1f1df;
+  color: #6712dc;
+  background: #ebdcff;
 }
 #myPoints {
   display: flex;
   justify-content: space-between;
   width: 100%;
   margin-bottom: 13px;
-  background: #d6efe7;
-  color: #115e4d;
+  background: #ebdcff;
+  color: #3f104e;
   font-size: 14px;
 }
 #myPoints:after {
@@ -53,7 +52,7 @@
 }
 #retry,
 #syncAlert button {
-  color: #16548b;
+  color: #6712dc;
   text-decoration: underline;
 }
 #playToday {
@@ -72,16 +71,9 @@
   .top .tools {
     gap: 5px;
   }
-  #standings {
-    font-size: 13px;
-    gap: 5px;
-  }
   #standingMode {
     font-size: 11px;
-    padding: 4px 6px;
-  }
-  .league-strip {
-    padding-top: 6px;
+    padding: 2px 6px;
   }
   #play .qrow {
     margin-top: 7px;
@@ -98,22 +90,7 @@
   #help {
     padding: 4px;
   }
-  #standings {
-    font-size: 12px;
-  }
   #standingMode {
     font-size: 10px;
-  }
-}
-@media (max-width: 349px) {
-  #choose span {
-    display: none;
-  }
-  #choose {
-    width: 34px;
-  }
-  #standingMode {
-    max-width: 115px;
-    text-align: center;
   }
 }

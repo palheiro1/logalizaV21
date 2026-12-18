@@ -1,24 +1,21 @@
 #root dialog { margin:auto }
 #instructions ol { list-style:decimal }
 #mapsInfo ul { list-style:disc }
-#root #league .join, #root #accountButton:not(:has(.face)) { color:white; background:#12374e }
-#root #league .join:hover, #root #accountButton:not(:has(.face)):hover { background:#135479 }
+#root #league .join { color:white; background:#491e15 }
+#root #league .join:hover { background:#a91911 }
 #league .dialoghead { gap:8px }
 #league .close { min-width:36px }
 #account { display:flex }
-#standings { color:#126151; background:#e1f1e9; padding:8px 12px }
-#standings:hover { background:#d2ecdf }
+#standings { color:#a91911; background:#ffedcf; padding:8px 12px }
+#standings:hover { background:#ffdc93 }
 #myPoints {
   padding:4px 8px; min-height:27px; font-size:.74rem; border-radius:9px;
-  color:#4b6170; background:#e6edef; white-space:nowrap; margin:0 auto 0 9px;
+  color:#491e15; background:#ffedcf; white-space:nowrap; margin:0 auto 0 9px;
 }
-#myPoints.ranked { color:#10614d; background:#ddf0e5 }
-#myPoints.scored { color:white; background:#126151 }
+#myPoints.ranked { color:#491e15; background:#ffdc93 }
+#myPoints.scored { color:white; background:#a91911 }
 #myPoints:hover { text-decoration:underline }
 #root .eyebrow #when { letter-spacing:.03em }
-#root .eyebrow #when .icon { flex:none }
-#root .eyebrow #when { min-width:0 }
-#root .eyebrow #when span { text-overflow:ellipsis; overflow:hidden; white-space:nowrap }
 #root .eyebrow .cycle { margin-left:auto }
 #answer[aria-busy="true"] { opacity:.65 }
 #root .tools { gap:6px }

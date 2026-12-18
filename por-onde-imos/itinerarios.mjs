@@ -23,8 +23,9 @@ const closed = Object.keys(atlas).filter(k => !east.includes(k)).flatMap(k =>
 export const landscapes = [
   {
     id: "folha", short: "Umha folha no Sil", symbol: "wave",
-    title: "Umha folha cai ao Sil no Barco. Leva-a ao Atlántico.",
-    note: "Segue a margem direita, mesmo ao mudares de rio. Conta os treitos de 1 km ou mais.",
+    title: "Umha folha no Sil",
+    note: "Leva-a do Barco ao Atlántico pola margem direita, mesmo ao mudares de rio. Conta os treitos de 1 km ou mais.",
+    shareTitle: "Umha folha cai ao Sil no Barco. Leva-a ao Atlántico.",
     route: route("VDO COU TLE OUR RIB PAR CND BAM"),
     discovery: "O rio que muda de nome",
     fact: "Nos Peares, o Sil entrega as águas ao Minho. Perto da mesma confluência desemboca também o Búbal. A folha já viaja polo Minho quando chega à cidade de Ourense.",

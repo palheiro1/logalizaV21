@@ -69,20 +69,27 @@ test("Guests can play through an outage without exposing distances or claiming p
   setPlayer(null);
   await ready();
   expect(get("standingMode")).toHaveTextContent("Treino local");
-  expect(get("go")).toHaveAccessibleName("Avançar");
+  expect(get("go")).toHaveAccessibleName("Ligar");
   expect(get("hint")).toHaveAccessibleName("Pista");
-  expect(get("share")).toHaveAccessibleName("Partilhar desafio");
+  expect(get("share")).toHaveAccessibleName("Partilhar viagem");
   expect(get("regions").childElementCount).toBe(2);
   expect(get("area-COR")).toHaveClass("origin");
   expect(get("area-VIG")).toHaveClass("end");
+  expect(document.querySelector(".game-banner")).toHaveAttribute("alt", "Liga!");
+  expect(get("title")).toHaveTextContent(/→/);
+  expect(get("stepsCount")).toHaveTextContent("00");
   select("VDO");
+  expect(get("stepsCount")).toHaveTextContent("00");
+  expect(get("errorCount")).toHaveTextContent("01");
   expect(get("area-VDO")).toHaveClass("wrong");
   for (const code of ["ORD", "COM", "CAL", "PON"]) {
-    expect(get("interactive").textContent).not.toMatch(/\d+ passos?/);
+    expect(get("interactive").textContent).not.toMatch(/mínimo de \d+|\d+ passos?, o mínimo/i);
+    expect(get("score")).toBeEmptyDOMElement();
     select(code);
     expect(get("area-" + code)).toHaveClass("correct");
   }
   expect(get("score")).toHaveTextContent("5 passos, o mínimo possível");
+  expect(get("stepsCount")).toHaveTextContent("05");
   expect(get("score")).toHaveTextContent("1 erro");
   expect(get("area-VIG")).toHaveClass("correct");
   expect(get("restart")).toHaveAccessibleName("Recomeçar");
@@ -132,11 +139,15 @@ test("accepts a longer route, reconnects islands and shares the real length", as
   select("OUR");
   select("CHA");
   expect(get("area-CHA")).toHaveClass("wrong");
+  expect(get("errorCount")).toHaveTextContent("02");
   select("ULH");
   expect(get("area-OUR")).toHaveClass("correct");
+  // ULH connects the two earlier picks, but is just two crossings from ARC.
+  expect(get("stepsCount")).toHaveTextContent("02");
+  expect(get("errorCount")).toHaveTextContent("00");
   expect(get("area-CHA")).toHaveClass("correct");
   expect(get("score")).toBeEmptyDOMElement();
-  expect(get("interactive").textContent).not.toMatch(/\d+ passos?/);
+  expect(get("interactive").textContent).not.toMatch(/mínimo de \d+|\d+ passos?, o mínimo/i);
   select("ARN");
   expect(get("winTitle")).toHaveTextContent("Chegaste à Límia!");
   expect(get("score")).toHaveTextContent("6 passos · Mínimo de 5 passos");
@@ -146,6 +157,7 @@ test("accepts a longer route, reconnects islands and shares the real length", as
   );
   get("share").click();
   const text = (get("copy") as HTMLTextAreaElement).value;
+  expect(text).toContain("Liga! · LoGaliZa");
   expect(text).toContain("Cheguei em 6 passos");
   expect(text).toContain("menos passos");
   expect(text).not.toMatch(/perfeita|Chantada|Arnoia/);
@@ -157,6 +169,7 @@ test("the player can branch and ask for a hint even after leaving the shortest p
   select("TME");
   select("TME");
   get("hint").click();
+  expect(get("clueCount")).toHaveTextContent("01");
   expect(get("feedback")).toHaveTextContent(/Pista · Segue por (Deça|Ulhoa)/);
   for (const k of ["DEC", "CHA", "OUR", "ARN"]) select(k);
   expect(get("score")).toHaveTextContent("5 passos, o mínimo possível");

@@ -17,6 +17,56 @@
   margin-block: 0;
   padding-block: var(--space) max(var(--space), env(safe-area-inset-bottom));
 }
+.compact-name {
+  display: none;
+  color: var(--accent);
+  margin-right: auto;
+  font-weight: 900;
+  letter-spacing: -.05em;
+}
+.game-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 15dvh;
+  background: #c99ffb;
+  object-fit: contain;
+  border-radius: 18px;
+}
+.prompt {
+  padding-bottom: var(--space);
+}
+.tally {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: clamp(9px, 1.5dvh, 17px) 0;
+  background: #440951;
+  color: white;
+  border-radius: 14px;
+}
+.tally span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: .64rem;
+  font-weight: 730;
+  text-transform: uppercase;
+  letter-spacing: .035em;
+}
+.tally span + span {
+  border-left: 2px solid #ffffff36;
+}
+.tally b {
+  font-size: clamp(22px, 3.4dvh, 31px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.05em;
+  font-variant-numeric: tabular-nums;
+}
+#stepsCount {
+  color: #ffce25;
+}
 .route-info {
   grid-area: info;
   min-width: 0;
@@ -35,7 +85,7 @@
 }
 @container (aspect-ratio < 2/1) {
   #map:not(.large) #atlas {
-    height: calc(100% - 23px);
+    height: calc(100% - 16px);
   }
 }
 @container (height < 310px) {
@@ -96,15 +146,7 @@
 /* Phone and portrait tablet. Keep the controls in place as the route grows. */
 @media (max-width: 949px) {
   .top {
-    min-height: clamp(46px, 6.6dvh, 60px);
-  }
-  .with-map .poster {
-    min-height: 0;
-    border-radius: 17px;
-  }
-  .with-map .prompt {
-    padding: clamp(8px, 1.5dvh, 16px) 0 clamp(8px, 1.5dvh, 16px) 15px;
-    width: 78%;
+    min-height: clamp(46px, 5.7dvh, 60px);
   }
   .with-map #title {
     margin: 5px 0;
@@ -120,17 +162,11 @@
     margin: clamp(5px, 1dvh, 12px) 0;
   }
   #goal, #avoidNotice {
-    font-size: 13px;
+    font-size: 14px;
   }
   .progress {
     border-top: 0;
     padding: var(--space) 0;
-  }
-  #track .pin {
-    max-width: 42%;
-  }
-  .league-strip {
-    padding-top: 4px;
   }
   #play .qrow {
     margin: 5px 0 8px;
@@ -151,9 +187,6 @@
   }
 }
 @media (max-width: 949px), (max-height: 795px) {
-  .progress:has(#journey:not(:empty)) #track {
-    display: none;
-  }
   #journey {
     margin-top: 0;
     line-height: 1.45;
@@ -197,22 +230,11 @@
     grid-template-rows: auto auto minmax(0, 1fr);
     column-gap: clamp(14px, 3vw, 48px);
     width: min(1150px, 94%);
-    padding-block: clamp(10px, 100dvh - 740px, 40px);
+    padding-block: clamp(10px, 100dvh - 765px, 40px);
     align-items: start;
   }
   #map:not(.large) {
     max-height: 570px;
-  }
-  .with-map .coast {
-    height: 100%;
-    max-width: 82%;
-    right: 0;
-  }
-  .with-map .prompt {
-    width: 78%;
-  }
-  #track .pin {
-    max-width: 42%;
   }
   .with-map #feedback {
     line-height: 1.35;
@@ -230,21 +252,9 @@
   #game .route-info {
     align-self: end;
   }
-  #track .pin {
-    font-size: 12px;
-  }
-  #track .pin .ui {
-    display: none;
-  }
   .progress {
     padding: 5px 0;
     border-top: 0;
-  }
-  .league-strip {
-    padding-top: 2px;
-  }
-  #standings {
-    font-size: 12px;
   }
   #standingMode {
     font-size: 11px;
@@ -258,12 +268,6 @@
   }
   #game {
     padding-block: 6px max(6px, env(safe-area-inset-bottom));
-  }
-  .with-map .poster {
-    min-height: 0;
-  }
-  .with-map .prompt {
-    padding-block: clamp(5px, 1dvh, 9px);
   }
   .with-map .settings {
     margin: 5px 0;
@@ -306,28 +310,14 @@
   #goal {
     display: none;
   }
-  .with-map .date, .with-map .date svg {
+  .with-map .date svg {
     height: 14px;
-  }
-  .with-map .coast {
-    height: 100%;
-    max-width: 76%;
-    right: 0;
-  }
-  .with-map .prompt {
-    padding-left: 12px;
   }
   #avoidNotice {
     font-size: 12px;
   }
-  .league-strip {
-    padding-top: 2px;
-  }
   #feedback {
     min-height: 2.6em;
-  }
-  .with-map .progress:has(#journey:empty) {
-    display: none;
   }
 }
 @media (max-height: 485px), (min-width: 540px) and (max-width: 600px) and (min-aspect-ratio: 1/1) {
@@ -343,12 +333,6 @@
     padding-block: 4px max(4px, env(safe-area-inset-bottom));
     column-gap: 12px;
   }
-  #game .poster {
-    border-radius: 12px;
-  }
-  #game .prompt {
-    padding: 5px 0 5px 12px;
-  }
   #game #title {
     font-size: 20px;
     margin-block: 3px;
@@ -356,10 +340,8 @@
   #game #title:is(.long,.longer) {
     font-size: 17px;
   }
-  #game .date, #game .date svg {
-    font-size: 10px;
-    height: 14px;
-  }
+  #game .date { font-size: 10px; }
+  #game .date svg { height: 14px; }
   #goal {
     display: none;
   }
@@ -441,7 +423,7 @@
   }
 }
 @media (max-height: 485px) and (max-width: 800px), (min-width: 540px) and (max-width: 600px) and (min-aspect-ratio: 1/1) {
-  .modes .ui, #easy .ui, .searchBox > .ui, #advance .ui, #standings .ui {
+  .modes .ui, #easy .ui, .searchBox > .ui, #advance .ui {
     display: none;
   }
   #easy {
@@ -555,4 +537,49 @@
   #closed { grid-column: 1 / -1; }
   #editorStatus { font-size: 13px; }
   #copy { max-height: calc(100dvh - 164px); }
+}
+
+/* A faixa dos pontos fica colada ao mapa em formato vertical. */
+@media (max-width: 539px) {
+  #game { padding-top: 0; }
+  .game-banner, .tally, #map:not(.large) {
+    margin-inline: calc(50% - 50vw);
+    width: 100vw;
+    max-width: none;
+    border-radius: 0;
+  }
+  .with-map .date { font-size: 10px; }
+  .with-map .progress { padding: 6px 0; }
+  #game .actions { padding-top: 5px; }
+  #game .actions button { min-height: 36px; padding-block: 6px; }
+  #game #feedback { min-height: 1.35em; margin: 6px 0; font-size: 13px; }
+  #game .qrow { margin-block: 3px 6px; }
+  #map:not(.large) #enlarge { top: 9px; left: 10px; bottom: auto; right: auto; }
+  .tally span { font-size: .59rem; }
+  .modes .ui { display: none; }
+  .modes button { padding-inline: 13px; }
+}
+@media (max-height: 749px), (min-width: 540px) and (max-width: 949px) {
+  .game-banner { max-height: 10dvh; }
+  .tally { padding-block: 8px; }
+  .tally span { font-size: .56rem; gap: 4px; }
+  .with-map .progress { padding-block: 5px; }
+}
+@media (max-height: 575px) {
+  .game-banner { display: none; }
+  .compact-name { display: block; }
+  .tally { padding-block: 6px; }
+  .tally b { font-size: 19px; }
+}
+@media (max-width: 380px) and (max-height: 575px) {
+  .top {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 6px;
+    row-gap: 0;
+    align-content: center;
+  }
+  .top .tools { grid-area: 1 / 2 / 3; justify-self: end; gap: 2px; }
+  .top .brand { font-size: 19px; }
+  .compact-name { font-size: 13px; line-height: 1.1; }
 }

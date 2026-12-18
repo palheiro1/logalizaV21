@@ -1,10 +1,12 @@
-# Como chegar? na Logaliza
+# Liga! · LoGaliZa
 
 O jogo abre em [logaliza.vercel.app/como-chegar/](https://logaliza.vercel.app/como-chegar/).
-O Vite compila a Logaliza, «Como chegar?» e «Por onde imos?» no mesmo domínio. Os três jogos usam o cliente de
+O Vite compila a Logaliza, «Liga!» e «Desafio» no mesmo domínio. Os três jogos usam o cliente de
 `src/lib/supabase.ts`, o perfil e o login da Logaliza. O símbolo da Logaliza
 volta ao jogo original. O regresso da autenticação aceita apenas o percurso
 local, a rota e a data, durante 30 minutos, no mesmo separador.
+
+O marcador de Liga! mostra os passos até à comarca atual, as pistas e os erros. Se umha comarca isolada se ligar ao caminho, deixa de contar como erro. O mínimo só se revela no fim.
 
 Cada jogo mantém a sua classificação. A página nova desativa a importação
 de partidas de convidado e a sincronização de estatísticas do jogo original.
