@@ -1,7 +1,7 @@
 {
   "title": "Alternativas de áudio para o LoGaliza",
   "date": "2026-10-24",
-  "scope": "44 novas gravações integradas; 50 comarcas com áudio ativo. Eume recuperado com Eva Veiga; Pacucha Couto e Paco Sarria sem infância local comprovada. Cabreira continua sem excerto galego aprovado.",
+  "scope": "50 comarcas com áudio ativo. Nova revisão da Cabreira: excerto galego de Paco Sarria delimitado, mas infância por confirmar; nenhum novo áudio integrado.",
   "summary": {
     "mapComarcas": 51,
     "publishedHistoricalCatalogue": 49,
@@ -122,13 +122,13 @@
     {
       "name": "Galegos no Baix — Edilberto Rodríguez",
       "url": "https://galegosnobaix.blogspot.com/2022/03/xoves-31-de-marzo-do-2022.html",
-      "finding": "Entrevista e MP3 localizados em Internet Archive. Primeiros seis minutos revistos; respostas analisadas em castelhano, sem excerto galego validado.",
+      "finding": "Entrevista de 18 min 40 s revista integralmente por ASR e trailer de 62,4 s analisado; nenhum excerto galego aprovado. Origem em Pombriego/Silván confirmada.",
       "checked": "2026-10-25"
     },
     {
       "name": "Colexio de Xornalistas — Paco Sarria",
       "url": "https://xornalistas.gal/novas-eventos/novas/paco-sarria-novo-decano-do-colexio-de-xornalistas-1",
-      "finding": "Nascimento na Ponte de Domingo Flórez em 1962 documentado. Ligação profissional posterior a Ourense. A infância e adequação à Cabreira ainda precisam de confirmação.",
+      "finding": "Nascimento na Ponte de Domingo Flórez confirmado; infância desconhecida. Novo recorte galego de 49,15–65,40 s analisado no noticiário de Onda Cero de 11/12/2024, mantido fora da app.",
       "checked": "2026-10-25"
     },
     {
@@ -136,15 +136,20 @@
       "url": "https://aelg.gal/centro-documentacion/autores-as/eva-veiga/videoteca/entrevista/202/1-por-que-comecei-a-escribir",
       "finding": "Eva Veiga integrada para Eume, com infância documentada em Ombre. Medos Romero fica como alternativa analisada; origem e local de gravação distinguidos.",
       "checked": "2026-10-25"
+    },
+    {
+      "name": "Onda Cero — Paco Sarria, 11/12/2024",
+      "url": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html",
+      "finding": "Candidato de pesquisa: 16,25 s de fala galega, sem saturação detetada; origem infantil por confirmar. Ficheiro AAC acessível com pedidos parciais; sem integração.",
+      "checked": "2026-10-25"
     }
   ],
   "selectionRequirements": [
-    "Concluído: três recortes de Íbias, Ulhoa e Corunha, de 15,45 a 25,45 segundos, integrados e testados em produção.",
-    "Concluído: licença, atribuição e cópia estável de Ulhoa; origem do falante separada do local de gravação e da data de publicação.",
-    "Próximo: rever os quatro ficheiros AELG; Terra de Caldelas e Carvalhinho são as prioridades mais diretas.",
-    "Marinhas: confrontar a origem de Xosé Ramón Pena com a alternativa Onda Xove; Courel: avaliar recitação versus fala espontânea.",
-    "Cabreira: encontrar fala galega com infância local comprovada e um ficheiro reproduzível sem publicidade variável.",
-    "Manter fotografia para as sete lacunas até haver excerto adequado."
+    "Integrar apenas ficheiros reproduzíveis e recortes adequados, com voz e origem documentadas; nascimento ou atividade profissional, por si só, não comprovam infância local.",
+    "Cabreira: confirmar onde Paco Sarria cresceu ou encontrar outro falante galego com origem local verificável. O noticiário de 11/12/2024 fica apenas para revisão.",
+    "Evitar publicidade variável, apresentações com o topónimo de origem e atribuições de voz a partir do título do programa.",
+    "Distinguir fala espontânea, leitura e recitação; respeitar atribuição e condições de uso.",
+    "Manter fotografia para CAB enquanto não houver áudio elegível. Preservar os desafios históricos e a inserção futura de Íbias já autorizada."
   ],
   "geographicReview": [
     "Corrigido ANC: ccg-385, de Candín (BEZ no mapa da app), foi substituído por ccg-361, de Becerreá.",
@@ -155,7 +160,7 @@
     "AELG: os locais indicados para TCA, CAR e COU são a origem dos falantes. As entrevistas de Sotelo Blanco e Miguel Anxo Fernández foram gravadas em Compostela e Ourense; a app distingue origem e gravação.",
     "Sela: Antonio Lorenzo nasceu em Eidos de Arriba, de pais da mesma freguesia; viveu também em Fene e Vigo e regressava a Sela aos fins de semana. Uma voz não representa toda a comarca.",
     "Novoneyra é integrado como recitação, tal como o catálogo já admite versos em Viana; mantém-se a procura de fala espontânea para Courel.",
-    "María Barral: Betanzos confirmado pela biografia e pela escolarização local indicada na apresentação. Pacucha Couto: ligação profissional não basta para validar o local de formação da fala. Edilberto: origem local confirmada, mas sem excerto galego validado nos seis minutos revistos.",
+    "María Barral: Betanzos confirmado pela biografia e pela escolarização local indicada na apresentação. Pacucha Couto: ligação profissional não basta para validar o local de formação da fala. Edilberto: origem local confirmada, mas sem excerto galego validado após a revisão automática integral da entrevista.",
     "Infância em Ombre, Pontedeume, confirmada na autobiografia; aos dez anos foi estudar para Mugardos. Não se apresenta a voz adulta como uma amostra dialetal imune a contactos posteriores."
   ],
   "coverage": [
@@ -341,7 +346,7 @@
       "code": "CAB",
       "name": "Cabreira",
       "candidateId": null,
-      "researchStatus": "pending",
+      "researchStatus": "Paco: excerto galego revisto; infância por confirmar",
       "municipalities": [
         "Benuça",
         "Castrilho",
@@ -352,9 +357,10 @@
       "previousSampleId": null,
       "currentStatus": "photo",
       "nextStep": {
-        "note": "Paco Sarria: nascimento na Ponte de Domingo Flórez confirmado, infância por comprovar; entrevista da SER revista até 180 s, com respostas em castelhano e anúncio inicial. Edilberto Rodríguez: revista automaticamente a gravação completa de 18 min 40 s; verificação separada da sua voz confirma castelhano nos trechos selecionados, incluindo a recitação. Nenhum excerto galego adequado validado. A pesquisa por Pombriego, Castroquilame, Benuza e Ponte de Domingo Flórez não acrescentou outro ficheiro elegível nesta ronda.",
-        "url": "https://archive.org/details/edilberto-rodriguez"
-      }
+        "note": "Confirmar a infância de Paco Sarria antes de atribuir o recorte 49,15–65,40 s à Cabreira; procurar fala local alternativa. José García Alonso continua sem validação do áudio.",
+        "url": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html"
+      },
+      "researchNote": "Paco Sarria tem um recorte galego de 16,25 s no noticiário de 11/12/2024, sem patrocínio nesse intervalo e sem saturação detetada. O nascimento na Ponte de Domingo Flórez está documentado, mas não a infância. O trailer completo de Edilberto está em castelhano nas intervenções analisadas. José García Alonso saiu de Pombriego aos cinco anos e a sua entrevista ainda não pôde ser revista. Nenhuma nova integração."
     },
     {
       "code": "CAL",
@@ -5395,9 +5401,9 @@
   "gapResearch": [
     {
       "code": "CAB",
-      "status": "Sem excerto galego aprovado; infância de Paco por confirmar",
-      "note": "Paco Sarria: nascimento na Ponte de Domingo Flórez confirmado, infância por comprovar; entrevista da SER revista até 180 s, com respostas em castelhano e anúncio inicial. Edilberto Rodríguez: revista automaticamente a gravação completa de 18 min 40 s; verificação separada da sua voz confirma castelhano nos trechos selecionados, incluindo a recitação. Nenhum excerto galego adequado validado. A pesquisa por Pombriego, Castroquilame, Benuza e Ponte de Domingo Flórez não acrescentou outro ficheiro elegível nesta ronda.",
-      "url": "https://galegosnobaix.blogspot.com/2022/03/xoves-31-de-marzo-do-2022.html",
+      "status": "Paco: excerto galego revisto; infância por confirmar",
+      "note": "Paco Sarria tem um recorte galego de 16,25 s no noticiário de 11/12/2024, sem patrocínio nesse intervalo e sem saturação detetada. O nascimento na Ponte de Domingo Flórez está documentado, mas não a infância. O trailer completo de Edilberto está em castelhano nas intervenções analisadas. José García Alonso saiu de Pombriego aos cinco anos e a sua entrevista ainda não pôde ser revista. Nenhuma nova integração.",
+      "url": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html",
       "files": [
         {
           "id": "radio-cornella-edilberto",
@@ -5453,6 +5459,114 @@
             "decoded": true
           },
           "languageReview": "ASR dos primeiros 90 s: abertura e intervenção de convidado em galego, comentário intercalado em castelhano. A classificação automática global não basta para atribuir língua e sotaque ao locutor."
+        },
+        {
+          "id": "onda-cero-paco-matinal-20241211",
+          "audioUrl": "https://dpvclip.ondacero.es/mp_audios4//2024/12/11/5AA0D933-C554-44FD-AD77-95F5443BCC9C/5AA0D933-C554-44FD-AD77-95F5443BCC9C.mp4",
+          "recordUrl": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html",
+          "decodedSeconds": 150,
+          "clipStart": 49.15,
+          "clipEnd": 65.4,
+          "selectionStatus": "galician-clip-reviewed-origin-pending",
+          "integrated": false,
+          "probe": {
+            "status": 206,
+            "decoded": true
+          },
+          "review": {
+            "originStatus": "birth-confirmed-childhood-unconfirmed",
+            "finding": "Nascimento na Ponte de Domingo Flórez em 1962 confirmado. A notícia sobre os 40 anos de Con sabor a ensino documenta estudos de Magistério em Ourense no início da carreira, não a infância. A biografia de Onda Cero menciona uma rádio fictícia na adolescência sem indicar o lugar. A expressão hoplita dos salesianos numa crónica não comprova escola, anos de frequência ou residência infantil.",
+            "originSources": [
+              "https://xornalistas.gal/novas-eventos/novas/paco-sarria-novo-decano-do-colexio-de-xornalistas-1",
+              "https://www.ondacero.es/autores/paco-sarria/",
+              "https://www.lavozdegalicia.es/noticia/ourense/ourense/2022/10/26/cuarenta-anos-sabor-span-langglensinospan-ourense/00031666795554423821735.htm",
+              "https://www.novasdoeixoatlantico.com/wp-content/uploads/2017/03/NDEA_27.pdf",
+              "https://www.lavozdegalicia.es/noticia/ourense/verin/2023/02/23/span-langglalvarospan/0003_202302E23P48993.htm"
+            ],
+            "recordUrl": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html",
+            "audioUrl": "https://dpvclip.ondacero.es/mp_audios4//2024/12/11/5AA0D933-C554-44FD-AD77-95F5443BCC9C/5AA0D933-C554-44FD-AD77-95F5443BCC9C.mp4",
+            "publishedAt": "2024-12-11",
+            "duration": 595.487,
+            "reviewedThroughSeconds": 150,
+            "clipStart": 49.15,
+            "clipEnd": 65.4,
+            "clipDuration": 16.25,
+            "voiceAttribution": "A ficha oficial e a abertura identificam Paco como apresentador. Recorte do bloco noticioso contínuo, antes da passagem ao meteorologista; não se utiliza a voz do convidado nem a informação de trânsito.",
+            "content": "Notícias sobre pedidos judiciais, comunicação municipal e prazos de pagamento. Fala lida de rádio; sem topónimo de origem no recorte. Os 150 s revistos contêm publicidade de patrocínio e outras vozes fora do intervalo proposto.",
+            "languageAndQuality": {
+              "language": "gl",
+              "languageProbability": 0.9521211385726929,
+              "rmsDbfs": -18.088380813598633,
+              "peakDbfs": -4.300567626953125,
+              "clippedFraction": 0.0
+            },
+            "qualityDecision": "Sem saturação detetada no PCM de 16 kHz mono; nível suficiente para revisão. Nenhum processamento ou cópia publicada. As medições não garantem ausência de ruído ou naturalidade percetiva.",
+            "http": {
+              "codec": "AAC",
+              "sampleRate": 48000,
+              "channels": 1,
+              "fileBytes": 10024276,
+              "status": 206,
+              "rangeSupported": true,
+              "cors": "*",
+              "repeatedPrefixSha256": "1d11f2dcfde7eab990b1bc8303c9f8010c682869f7abf28ba32fb4fb5af7ec74",
+              "stabilityScope": "Dois pedidos dos primeiros 131072 bytes coincidem; não é uma comparação integral do ficheiro nem uma garantia futura."
+            },
+            "selectionStatus": "galician-clip-reviewed-origin-pending",
+            "integrated": false
+          },
+          "browser": {
+            "playing": true,
+            "seek": 49.15,
+            "stopAt": 65.4,
+            "stoppedAndReset": true,
+            "replayed": true
+          }
+        },
+        {
+          "id": "edilberto-arganeo-trailer",
+          "audioUrl": "https://uh.media.gsstatic.es/2022/10/24/2151963.mp4",
+          "recordUrl": "https://www.menorca.info/videos/2022/10/24/2151963.html",
+          "decodedSeconds": 62.4,
+          "selectionStatus": "rejected-for-galician-slot",
+          "integrated": false,
+          "probe": {
+            "status": 200,
+            "decoded": true
+          },
+          "review": {
+            "speaker": "Edilberto Rodríguez",
+            "recordUrl": "https://www.menorca.info/videos/2022/10/24/2151963.html",
+            "authorRecordUrl": "https://vimeo.com/555304195",
+            "audioUrl": "https://uh.media.gsstatic.es/2022/10/24/2151963.mp4",
+            "duration": 62.4,
+            "reviewedThroughSeconds": 62.4,
+            "speechIntervals": [
+              [
+                19.82,
+                30.58
+              ],
+              [
+                33.29,
+                34.91
+              ],
+              [
+                51.19,
+                59.81
+              ]
+            ],
+            "languageAndQuality": {
+              "language": "es",
+              "languageProbability": 0.9314008951187134,
+              "rmsDbfs": -24.806921005249023,
+              "peakDbfs": -3.7749102115631104,
+              "clippedFraction": 0.0
+            },
+            "finding": "Trailer completo descodificado. As intervenções reconhecidas estão em castelhano, de acordo com a ficha do festival Cinemística. Não constitui excerto galego; não se infere que o falante seja incapaz de falar galego.",
+            "festivalSource": "https://www.cinemistica.com/CM22_fichas/ElUltimoDeArganeo.pdf",
+            "selectionStatus": "rejected-for-galician-slot",
+            "integrated": false
+          }
         }
       ],
       "additionalSources": [
@@ -5468,7 +5582,17 @@
         "https://www.ondacero.es/podcast/emisoras/ourense/mas-de-uno-ourense/cara-actualidade-mas-uno-ourense_2021060960bf56c94beb28c5198c2aa0.html",
         "https://www.lingua.gal/o-galego/proxectalo/areas-galegofalantes-fora-de-galicia",
         "https://cadenaser.com/emisora/2021/05/15/radio_coruna/1621082566_325579.html",
-        "https://www.diariodeleon.es/leon/230527/275001/manuel-fernandez-castroquilame-solucion-pueblos-riqueza-montes.html"
+        "https://www.diariodeleon.es/leon/230527/275001/manuel-fernandez-castroquilame-solucion-pueblos-riqueza-montes.html",
+        "https://www.lavozdegalicia.es/noticia/ourense/ourense/2022/10/26/cuarenta-anos-sabor-span-langglensinospan-ourense/00031666795554423821735.htm",
+        "https://www.novasdoeixoatlantico.com/wp-content/uploads/2017/03/NDEA_27.pdf",
+        "https://www.lavozdegalicia.es/noticia/ourense/verin/2023/02/23/span-langglalvarospan/0003_202302E23P48993.htm",
+        "https://funjdiaz.net/fonoteca-listado.php?id=917&qry=Pombriego",
+        "https://corpusdeliteraturaoral.ujaen.es/farchivo?search_api_fulltext=Pombriego",
+        "https://corpusrural.es/provinciaARC.php?provincia=26",
+        "https://castroquilame.blogspot.com/",
+        "https://cadenaser.com/audio/1731515963956/",
+        "https://www.somoscomarca.es/articulo/audio/a-pasarela-de-quereno-a-primeira-peaxe-de-valdeorras/20181014150927099756.html",
+        "https://www.menorca.info/videos/2022/10/24/2151963.html"
       ]
     }
   ],
@@ -5599,7 +5723,7 @@
     },
     "method": "Descodificação PCM mono 16 kHz, medições de sinal, ASR temporizado Whisper large-v3-turbo e teste do leitor no navegador. Não houve escuta humana especializada."
   },
-  "lastReviewedAt": "2026-10-25",
+  "lastReviewedAt": "2026-10-25T09:27:53.148398+00:00",
   "qualityReviewHistory": [
     {
       "method": "Análise de sinal, ASR temporizado e reprodução no navegador. Não houve escuta humana especializada.",
@@ -6097,6 +6221,170 @@
       "name": "Nieves Fernández Vidueira",
       "reason": "A pastora citada na conversa é de Fornelos de Cova/Quintela do Pando (Viana do Bolo), fora de CAB. Não serve para preencher Cabreira.",
       "source": "https://consellodacultura.gal/album-de-galicia/detalle.php?persoa=28288"
+    }
+  },
+  "cabreiraFollowUp20261025": {
+    "date": "2026-10-25",
+    "decision": "Nenhuma nova integração: a origem infantil de Paco continua por confirmar e não foi aprovado outro excerto galego de CAB.",
+    "method": "Pesquisa documental, descodificação PCM, reconhecimento automático de fala e revisão do texto temporizado; medições técnicas. Sem audição humana especializada. Classificar a língua não certifica o sotaque nem a representatividade da comarca.",
+    "pacoSarria": {
+      "originStatus": "birth-confirmed-childhood-unconfirmed",
+      "finding": "Nascimento na Ponte de Domingo Flórez em 1962 confirmado. A notícia sobre os 40 anos de Con sabor a ensino documenta estudos de Magistério em Ourense no início da carreira, não a infância. A biografia de Onda Cero menciona uma rádio fictícia na adolescência sem indicar o lugar. A expressão hoplita dos salesianos numa crónica não comprova escola, anos de frequência ou residência infantil.",
+      "originSources": [
+        "https://xornalistas.gal/novas-eventos/novas/paco-sarria-novo-decano-do-colexio-de-xornalistas-1",
+        "https://www.ondacero.es/autores/paco-sarria/",
+        "https://www.lavozdegalicia.es/noticia/ourense/ourense/2022/10/26/cuarenta-anos-sabor-span-langglensinospan-ourense/00031666795554423821735.htm",
+        "https://www.novasdoeixoatlantico.com/wp-content/uploads/2017/03/NDEA_27.pdf",
+        "https://www.lavozdegalicia.es/noticia/ourense/verin/2023/02/23/span-langglalvarospan/0003_202302E23P48993.htm"
+      ],
+      "recordUrl": "https://www.ondacero.es/podcast/emisoras/ourense/informativos-ourense/noticias-matinal-ourense-11122024_2024121167593fada4e6b0e4a1f84d6e.html",
+      "audioUrl": "https://dpvclip.ondacero.es/mp_audios4//2024/12/11/5AA0D933-C554-44FD-AD77-95F5443BCC9C/5AA0D933-C554-44FD-AD77-95F5443BCC9C.mp4",
+      "publishedAt": "2024-12-11",
+      "duration": 595.487,
+      "reviewedThroughSeconds": 150,
+      "clipStart": 49.15,
+      "clipEnd": 65.4,
+      "clipDuration": 16.25,
+      "voiceAttribution": "A ficha oficial e a abertura identificam Paco como apresentador. Recorte do bloco noticioso contínuo, antes da passagem ao meteorologista; não se utiliza a voz do convidado nem a informação de trânsito.",
+      "content": "Notícias sobre pedidos judiciais, comunicação municipal e prazos de pagamento. Fala lida de rádio; sem topónimo de origem no recorte. Os 150 s revistos contêm publicidade de patrocínio e outras vozes fora do intervalo proposto.",
+      "languageAndQuality": {
+        "language": "gl",
+        "languageProbability": 0.9521211385726929,
+        "rmsDbfs": -18.088380813598633,
+        "peakDbfs": -4.300567626953125,
+        "clippedFraction": 0.0
+      },
+      "qualityDecision": "Sem saturação detetada no PCM de 16 kHz mono; nível suficiente para revisão. Nenhum processamento ou cópia publicada. As medições não garantem ausência de ruído ou naturalidade percetiva.",
+      "http": {
+        "codec": "AAC",
+        "sampleRate": 48000,
+        "channels": 1,
+        "fileBytes": 10024276,
+        "status": 206,
+        "rangeSupported": true,
+        "cors": "*",
+        "repeatedPrefixSha256": "1d11f2dcfde7eab990b1bc8303c9f8010c682869f7abf28ba32fb4fb5af7ec74",
+        "stabilityScope": "Dois pedidos dos primeiros 131072 bytes coincidem; não é uma comparação integral do ficheiro nem uma garantia futura."
+      },
+      "selectionStatus": "galician-clip-reviewed-origin-pending",
+      "integrated": false
+    },
+    "edilbertoTrailer": {
+      "speaker": "Edilberto Rodríguez",
+      "recordUrl": "https://www.menorca.info/videos/2022/10/24/2151963.html",
+      "authorRecordUrl": "https://vimeo.com/555304195",
+      "audioUrl": "https://uh.media.gsstatic.es/2022/10/24/2151963.mp4",
+      "duration": 62.4,
+      "reviewedThroughSeconds": 62.4,
+      "speechIntervals": [
+        [
+          19.82,
+          30.58
+        ],
+        [
+          33.29,
+          34.91
+        ],
+        [
+          51.19,
+          59.81
+        ]
+      ],
+      "languageAndQuality": {
+        "language": "es",
+        "languageProbability": 0.9314008951187134,
+        "rmsDbfs": -24.806921005249023,
+        "peakDbfs": -3.7749102115631104,
+        "clippedFraction": 0.0
+      },
+      "finding": "Trailer completo descodificado. As intervenções reconhecidas estão em castelhano, de acordo com a ficha do festival Cinemística. Não constitui excerto galego; não se infere que o falante seja incapaz de falar galego.",
+      "festivalSource": "https://www.cinemistica.com/CM22_fichas/ElUltimoDeArganeo.pdf",
+      "selectionStatus": "rejected-for-galician-slot",
+      "integrated": false
+    },
+    "newLeads": [
+      {
+        "speaker": "José García Alonso",
+        "birthplace": "Pombriego",
+        "originSource": "https://garciaalonso.blogspot.com/",
+        "publisherSource": "https://www.fundacionsegundoysantiagomontes.es/wp-content/uploads/2017/03/FSSM-Formas-de-seguir-abrazando.pdf",
+        "originFinding": "O autor relata que saiu de Pombriego quando tinha quase cinco anos. Origem infantil parcial documentada; não equivale a ter passado ali toda a formação da fala.",
+        "recordUrl": "https://cadenaser.com/audio/1731515963956/",
+        "title": "José García Alonso nos presenta su poemario Erosión",
+        "date": "2024-11-13",
+        "audioStatus": "not-reviewed",
+        "reason": "Ficha localizada, mas acesso ao leitor devolveu verificação de navegador e não se obteve ficheiro reproduzível. Língua e qualidade por validar; não integrado."
+      },
+      {
+        "speaker": "Antonio Castro Voces",
+        "recordUrl": "https://www.somoscomarca.es/articulo/audio/a-pasarela-de-quereno-a-primeira-peaxe-de-valdeorras/20181014150927099756.html",
+        "originSource": "https://www.somoscomarca.es/articulo/obarco/aplazada-presentacion-libro-antonio-castro-voces-barco/20220902133418134712.html",
+        "finding": "A gravação sobre a passagem entre Quereño e Ponte de Domingo Flórez pertence a um falante de Quereño (Rubiá, Valdeorras), onde viveu. O tema da gravação não permite atribuí-lo à Cabreira.",
+        "selectionStatus": "outside-CAB"
+      }
+    ],
+    "archiveChecks": [
+      {
+        "source": "Fundación Joaquín Díaz — ATO 915",
+        "url": "https://funjdiaz.net/fonoteca-listado.php?id=917&qry=Pombriego",
+        "finding": "A pesquisa interna encontra canções provenientes de Pombriego, interpretadas por Amador Diéguez Ayerbe em Ponferrada. A referência à recolha de Francisca Gómez não torna a gravação a voz dela. A conversa dialetal identificada é de Suertes de Ancares. Não valida uma voz de CAB."
+      },
+      {
+        "source": "Corpus de Literatura Oral — UJA",
+        "url": "https://corpusdeliteraturaoral.ujaen.es/farchivo?search_api_fulltext=Pombriego",
+        "finding": "Consultas internas por Pombriego e Benuza não devolveram registos. Cabrera devolveu sobretudo apelidos e títulos; não se encontrou amostra local elegível nesta consulta, sem afirmar inexistência no arquivo."
+      },
+      {
+        "source": "COSER — arquivos disponíveis em León",
+        "url": "https://corpusrural.es/provinciaARC.php?provincia=26",
+        "finding": "A lista pública de arquivos disponíveis apresenta sete localidades, nenhuma dos quatro municípios de CAB. Não é uma conclusão sobre a totalidade de gravações não publicadas."
+      },
+      {
+        "source": "Dicionário castrelo",
+        "url": "https://castroquilame.blogspot.com/",
+        "finding": "Repertório escrito da fala dos mais velhos de Castroquilame. Não foi localizado áudio reproduzível nesta consulta."
+      }
+    ],
+    "catalogue": {
+      "activeComarcasBefore": 50,
+      "activeComarcasAfter": 50,
+      "newIntegrations": 0,
+      "missing": [
+        "CAB"
+      ],
+      "scheduleChanged": false
+    },
+    "evidenceDirectory": "/tmp/logaliza-audio-review-20261024",
+    "validation": {
+      "catalogueUnchanged": true,
+      "productionIntegrationUnchanged": true,
+      "htmlJavaScriptSyntax": "passed",
+      "embeddedDataConsistency": "passed",
+      "browser": {
+        "started": {
+          "time": 49.427921,
+          "duration": 595.487,
+          "paused": false,
+          "error": null
+        },
+        "stopped": {
+          "time": 49.15,
+          "paused": true
+        },
+        "replayed": true,
+        "note": "Candidato de pesquisa — não integrado na app. Recorte 0:49.15–1:05.40; origem infantil por confirmar.",
+        "rowCount": 50,
+        "heading": "Cabreira e Paco Sarria — nova pesquisa de 25/10",
+        "overflow": false
+      },
+      "testsNote": "Não se repetiram os testes da app: esta ronda altera apenas os relatórios de pesquisa, sem alterar catálogo, código ou sequência."
+    },
+    "diskBudget": {
+      "estimatedPeakAdditionalBytes": 750000000,
+      "availableBeforeBytes": 214928809984,
+      "availableAfterBytes": 214833041408,
+      "observedFreeSpaceDecreaseBytes": 95768576,
+      "withinEstimate": true
     }
   }
 }
