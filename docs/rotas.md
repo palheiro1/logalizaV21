@@ -94,9 +94,9 @@ Para repetir a prova de ecráns, gera o HTML autónomo e executa `node scripts/t
 
 ## Como se joga
 
-- `atlas.mjs` guarda a silhueta exterior com as ilhas e as 51 comarcas da Logaliza. `mapa.mjs` usa a mesma carta nos dous modos. A partida tem um marcador vermelho e a meta umha bandeira. **Modo fácil** permite ver as fronteiras e consultar os nomes.
+- `atlas.mjs` guarda a silhueta exterior com as ilhas e as 51 comarcas da Logaliza. `mapa.mjs` usa a mesma carta nos dous modos. A partida tem um marcador azul e a meta umha bandeira. **Modo fácil** permite ver as fronteiras e consultar os nomes.
 - Em ambos os modos há que escrever. `escrita.mjs` procura entre todas as comarcas só depois de escreveres. Admite variantes como A Coruña e A Corunha, com ou sem acentos. As sugestons independem da soluçom. Também se pode usar o teclado com as setas, Enter e Escape.
-- Os acertos ficam a amarelo. Um erro deixa umha mancha vermelha com umha cruz, sem avançar. A comarca muda para amarelo quando a escolha passa a ser válida. Repetir um erro no mesmo passo só conta umha vez.
+- Os acertos ficam a verde-água. Um erro deixa umha mancha vermelha com umha cruz, sem avançar. A comarca muda para verde-água quando a escolha passa a ser válida. Repetir um erro no mesmo passo só conta umha vez.
 - `percursos.mjs` verifica as regras antes de avançar. Num percurso aberto, aceita qualquer passo que permita acabar. Se o desafio pedir o trajeto mais curto, valem todos os mínimos. As paragens obrigatórias contam quando se entra na comarca correspondente.
 - Ao escolheres a penúltima comarca, o jogo verifica se podes entrar na meta. Se for possível, completa o último troço e mostra o resultado. Só as escolhas certas contam como passos. A partida e a meta ficam fora da conta. Umha rota livre entre vizinhas termina ao abrir, com zero passos.
 - `catalogo.mjs` organiza as sete séries. Cada desafio do catálogo termina com umha **Descoberta** própria e fontes para saber mais. Só na chegada aparecem **Partilhar** e **Copiar resultado**. A ligaçom identifica o desafio sem incluir as respostas. O texto leva o título, o enunciado, os passos e os erros, com a data no desafio do dia.

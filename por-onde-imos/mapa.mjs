@@ -49,7 +49,7 @@ function pins(game, path, finished, misses, visiblePoints) {
     const {name} = atlas[code];
     const stop=game.passages?.at(i ? -1 : path.length-1);
     const [x,y]=stop ? locationOnAtlas(last(stop.sites)) : [atlas[code].x,atlas[code].y];
-    const color = i ? "#472013" : path.length > 1 ? "#861e11" : "#bf170f";
+    const color = i ? "var(--ink)" : path.length > 1 ? "var(--success)" : "var(--accent)";
     const rad = Math.min(42,size * .64), gap = rad + 22, h = size * 1.7;
     const w = size * (name.length * .56 + 1.18);
     const trials = [[x+gap,y-h/2],[x-w-gap,y-h/2],[x-w/2,y-gap-h],[x-w/2,y+gap],
@@ -103,7 +103,7 @@ function pins(game, path, finished, misses, visiblePoints) {
     return '<path d="M'+x+' '+y+' L'+(left+w/2)+' '+(top+h/2)+'" stroke="'+color+'" stroke-width="8"/>'+
       '<rect x="'+left+'" y="'+top+'" width="'+w+'" height="'+h+'" rx="14" fill="'+color+'" stroke="white" stroke-width="4"/>'+
       '<text x="'+(left+w/2)+'" y="'+(top+h/2+size*.35)+'" text-anchor="middle" fill="white" font-size="'+size+'">'+name+'</text>'+
-      '<circle cx="'+x+'" cy="'+y+'" r="'+rad+'" fill="'+(failed ? "#bb2d27" : color)+'" stroke="white" stroke-width="6"/>'+
+      '<circle cx="'+x+'" cy="'+y+'" r="'+rad+'" fill="'+(failed ? "var(--error)" : color)+'" stroke="white" stroke-width="6"/>'+
       '<use href="#i-'+symbol+'" x="'+(x-side/2)+'" y="'+(y-side/2)+'" width="'+side+'" height="'+side+'" fill="none" stroke="white" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>';
   }).join("");
 }
@@ -209,12 +209,12 @@ export function paint(game, state, showBorders) {
     el("terrain").innerHTML=renderFeature(game,path,finished);
   }
   el("errors").innerHTML = misses.map(k => '<g transform="translate('+atlas[k].x+' '+atlas[k].y+')">'+
-    '<circle r="19" fill="#bb2d27" stroke="white" stroke-width="4"/>'+
+    '<circle r="19" fill="var(--error)" stroke="white" stroke-width="4"/>'+
     '<path d="M-7-7 7 7M-7 7 7-7" stroke="white" stroke-linecap="round" stroke-width="6"/></g>').join("");
   const feature = avoided(game,path);
   el("avoided").innerHTML = renderObstacle(feature);
   const caption=finished && game.ring && !misses.includes(game.ring) ?
-    '<g transform="translate('+waypoint(game.ring).join(" ")+')"><circle r="23" fill="#8c570d" stroke="white" stroke-width="5"/><use href="#i-loop" x="-14" y="-14" width="28" height="28" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>' : "";
+    '<g transform="translate('+waypoint(game.ring).join(" ")+')"><circle r="23" fill="#455e94" stroke="white" stroke-width="5"/><use href="#i-loop" x="-14" y="-14" width="28" height="28" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>' : "";
   el("markers").innerHTML=caption+pins(game,path,finished,misses,legs.flat());
   svg.setAttribute("aria-label", [
     "Mapa da Galiza" + (easy ? " com as fronteiras das comarcas" : ""),

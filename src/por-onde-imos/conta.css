@@ -1,19 +1,19 @@
 #root dialog { margin:auto }
 #instructions ol { list-style:decimal }
 #mapsInfo ul { list-style:disc }
-#root #league .join { color:white; background:#491e15 }
-#root #league .join:hover { background:#a91911 }
+#root #league .join { color:white; background:var(--ink) }
+#root #league .join:hover { background:var(--accent) }
 #league .dialoghead { gap:8px }
 #league .close { min-width:36px }
 #account { display:flex }
-#standings { color:#a91911; background:#ffedcf; padding:8px 12px }
-#standings:hover { background:#ffdc93 }
+#standings { color:var(--accent); background:var(--tint); padding:8px 12px }
+#standings:hover { background:var(--mint) }
 #myPoints {
   padding:4px 8px; min-height:27px; font-size:.74rem; border-radius:9px;
-  color:#491e15; background:#ffedcf; white-space:nowrap; margin:0 auto 0 9px;
+  color:var(--ink); background:var(--tint); white-space:nowrap; margin:0 auto 0 9px;
 }
-#myPoints.ranked { color:#491e15; background:#ffdc93 }
-#myPoints.scored { color:white; background:#a91911 }
+#myPoints.ranked { color:var(--ink); background:var(--mint) }
+#myPoints.scored { color:white; background:var(--accent) }
 #myPoints:hover { text-decoration:underline }
 #root .eyebrow #when { letter-spacing:.03em }
 #root .eyebrow .cycle { margin-left:auto }

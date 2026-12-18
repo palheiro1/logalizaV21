@@ -34,7 +34,9 @@ for (const [file, type] of [
 ]) {
   const path = "/jogos/" + file;
   const data = await readFile(new URL("../public" + path, src), "base64");
-  standalone = standalone.replace(path, "data:" + type + ";base64," + data);
+  const reference = standalone.match(new RegExp(path.replace(".", "\\.") + "(?:\\?v=\\d+)?"))?.[0];
+  if (!reference) throw new Error("Falta a imagem " + file);
+  standalone = standalone.replace(reference, "data:" + type + ";base64," + data);
 }
 // No servidor os áudios só se pedem ao escuitá-los. A cópia para abrir
 // localmente inclui os dous excertos, sem modificar os MP3 creditados.
