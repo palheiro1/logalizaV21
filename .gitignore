@@ -12,6 +12,10 @@
 /build
 /dist
 
+# Local exports, screenshots and design drafts
+/output/
+/generated_images/
+
 # misc
 .DS_Store
 .env.local
