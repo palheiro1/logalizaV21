@@ -96,6 +96,20 @@ test("the cover uses the illustrated map and has an accessible zoom control", ()
   expect(readProgress().answers).toEqual([]);
 });
 
+test("credits Galeguia on the cover and result, outside questions and reviews", () => {
+  saveProgress({ answers: correct.slice(0, 39) });
+  render(<Quiz hash="" />);
+  const credit = () => screen.queryByText("Galeguia");
+  expect(credit()?.closest("footer")).toHaveTextContent("Feito por Galeguia");
+  fireEvent.click(screen.getByRole("button", { name: "Continuar a partida" }));
+  expect(credit()).toBeNull();
+  choose(correct[39]);
+  advance(true);
+  expect(credit()?.closest("footer")).toHaveTextContent("Feito por Galeguia");
+  fireEvent.click(screen.getByRole("button", { name: /^Pergunta 1,/ }));
+  expect(credit()).toBeNull();
+});
+
 function choose(i: number) {
   const button = screen.getByRole("button", {
     name: new RegExp("^" + "ABCD"[i] + " "),

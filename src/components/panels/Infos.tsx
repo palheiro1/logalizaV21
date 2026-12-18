@@ -3,6 +3,7 @@ import { Panel } from "./Panel";
 import React from "react";
 import { SettingsData } from "../../hooks/useSettings";
 import { Twemoji } from "react-emoji-render";
+import { GaleguiaCredit } from "../GaleguiaCredit";
 
 interface InfosProps {
   isOpen: boolean;
@@ -122,16 +123,16 @@ export function Infos({ isOpen, close, settingsData }: InfosProps) {
       </div>
       <div className="space-y-3 text-justify pb-3">
         <div>
-          Feito por{" "}
+          Versom original de{" "}
           <a
             className="underline"
             href="https://twitter.com/Estreleiragal"
             target="_blank"
             rel="noopener noreferrer"
           >
-            @Estreleiragal 
+            @Estreleiragal
           </a>{" "}
-          - e {" "}
+          e{" "}
           <a
             className="underline"
             href="https://twitter.com/SementeGZ"
@@ -151,7 +152,7 @@ export function Infos({ isOpen, close, settingsData }: InfosProps) {
           </a>
           )
         </div>
-       
+        <GaleguiaCredit />
       </div>
     </Panel>
   );

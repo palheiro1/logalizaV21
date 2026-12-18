@@ -33,7 +33,11 @@ async function test(browser) {
         const root = document.documentElement;
         if (root.scrollHeight>innerHeight || root.scrollWidth>innerWidth || scrollY)
           failures.push([id,step,"página"]);
-        const controls = el("result").hidden ? ["guess","go","message"] : ["share","advance","copy","trip"];
+        const playing = el("result").hidden;
+        const credit = document.querySelector(".play .galeguia-credit").getBoundingClientRect();
+        if (playing ? credit.height : !credit.height || credit.top<box("advance").bottom || credit.bottom>innerHeight+.5)
+          failures.push([id,step,"assinatura"]);
+        const controls = playing ? ["guess","go","message"] : ["share","advance","copy","trip"];
         for (const name of ["map","title",...controls]) {
           const r = box(name);
           if (!r.width || !r.height || r.top<0 || r.bottom>innerHeight+.5 || r.left<0 || r.right>innerWidth+.5)

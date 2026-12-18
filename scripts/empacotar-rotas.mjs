@@ -8,10 +8,7 @@ import { recordings } from "../por-onde-imos/falas.mjs";
 
 const src = new URL("../por-onde-imos/", import.meta.url);
 const out = new URL("../output/", import.meta.url);
-const [html, css] = await Promise.all([
-  readFile(new URL("../desafio/index.html", import.meta.url), "utf8"),
-  readFile(new URL("estilo.css", src), "utf8"),
-]);
+const html = await readFile(new URL("../desafio/index.html", import.meta.url), "utf8");
 const bundle = await build({
   configFile: false,
   root: fileURLToPath(src),
@@ -22,7 +19,9 @@ const bundle = await build({
     write: false,
   },
 });
-const script = bundle[0].output[0].code;
+// O Vite incorpora também os estilos partilhados e as suas imagens.
+const script = bundle[0].output.find(asset => asset.type === "chunk").code;
+const css = bundle[0].output.find(asset => asset.fileName.endsWith(".css")).source;
 let standalone = html
   .replace('href="/" aria-label="Logaliza"','href="https://logaliza.vercel.app/" aria-label="Logaliza"')
   .replace('<!-- offline-css -->', () => '<style>\n'+css+'</style>')

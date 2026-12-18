@@ -1,3 +1,4 @@
+import "./estilo.css";
 import {
   attempt, calendar, challenges, check, codes, customGame, done, ended, errorCount,
   errorLimit, first, fresh, finishIfConnected, goal, last, marks, nameOf, shareText,

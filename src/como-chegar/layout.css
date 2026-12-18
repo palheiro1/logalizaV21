@@ -1,3 +1,5 @@
+@import "../components/GaleguiaCredit.css";
+
 /* The map takes the space left by the question and controls. Keep the
    document scrollable when a user increases the minimum font size. */
 #interactive {

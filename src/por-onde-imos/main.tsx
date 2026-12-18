@@ -2,12 +2,11 @@ import React from "react";
 import ReactDOM from "react-dom";
 import "../i18n";
 import "../como-chegar/base.css";
-import "../../por-onde-imos/estilo.css";
+import { start } from "../../por-onde-imos/jogo.mjs";
 import "../components/Championship.css";
 import "./conta.css";
 import { AuthProvider } from "../contexts/AuthContext";
 import { ChampionshipAccount } from "../components/ChampionshipAccount";
-import { start } from "../../por-onde-imos/jogo.mjs";
 import { leaderboard, play, today } from "./api";
 
 const setPlayer = start({ today, play });

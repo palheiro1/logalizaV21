@@ -411,6 +411,9 @@
 .fim-foot span {
   color: var(--red);
 }
+.fim-foot .galeguia-credit {
+  flex-basis: 100%;
+}
 .fim-sources,
 .fim-credits a {
   text-decoration: underline;

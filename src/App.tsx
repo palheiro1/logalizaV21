@@ -27,6 +27,7 @@ import { forcedCountries, randomNumber } from "./hooks/forcedLead";
 import seedrandom from 'seedrandom';
 import { AudioPilotGame, isAudioPilotMode } from "./components/AudioPilotGame";
 import { BrandWordmark } from "./components/BrandWordmark";
+import { GaleguiaCredit } from "./components/GaleguiaCredit";
 import { dailyEntry } from "./fim-2026/rematch";
 import { AppInstallBanner } from "./components/AppInstallBanner";
 
@@ -190,7 +191,8 @@ export default function App() {
                                 />
                             )}
                             {!dailyEntry() && <AppInstallBanner />}
-                            <footer className="flex justify-center items-center mt-8 mb-4">
+                            <footer className="mt-8 mb-4">
+                              <div className="flex justify-center items-center mb-3">
                                 <Twemoji text="❤️" className="flex items-center justify-center mr-1" /> Logaliza? -
                                 {country && supportLink[country.code] != null ? (
                                     <a
@@ -211,6 +213,8 @@ export default function App() {
                                         </div>
                                     </a>
                                 )}
+                              </div>
+                              <GaleguiaCredit />
                             </footer>
                         </div>
                     </div>

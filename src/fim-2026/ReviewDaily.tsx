@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { getDistance, getCompassDirection, getRhumbLineBearing } from "geolib";
 import { BrandWordmark } from "../components/BrandWordmark";
+import { GaleguiaCredit } from "../components/GaleguiaCredit";
 import { dailyImagePath, getCountryName } from "../domain/countries";
 import { getDirectionEmoji, formatDistance } from "../domain/geography";
 import { loadAllGuesses, saveGuesses } from "../domain/guess";
@@ -147,6 +148,9 @@ function PhotoRound({ day }: { day: string }) {
             </form>
           )}
         </section>
+        <footer className="fim-foot">
+          <GaleguiaCredit />
+        </footer>
       </div>
     </main>
   );

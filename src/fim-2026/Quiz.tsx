@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { BrandWordmark } from "../components/BrandWordmark";
+import { GaleguiaCredit } from "../components/GaleguiaCredit";
 import { decodeDuel, Rival, score, nickname as cleanName } from "./duel";
 import { images } from "./images";
 import { questions } from "./questions";
@@ -339,6 +340,7 @@ export function Quiz({
         <footer className="fim-foot">
           Logaliza <span aria-hidden="true">✦</span> Fim de ano 2026
           <ImageCredits />
+          {(screen === "intro" || screen === "result") && <GaleguiaCredit />}
         </footer>
         {preferences}
       </div>
