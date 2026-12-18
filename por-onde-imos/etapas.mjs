@@ -24,5 +24,5 @@ export const stages = {
 };
 
 export function stageAt(game,index) {
-  return stages[game.id]?.[index] || "";
+  return game.passages?.[index]?.place || stages[game.id]?.[index] || "";
 }

@@ -1,6 +1,6 @@
 import { atlas, coast } from "./atlas.mjs";
 import { codes, done, goal, last, marks, nameOf } from "./percursos.mjs";
-import { areaStyle, avoided, onAtlas, reached, revealed, trace, waypoint } from "./paisagem.mjs";
+import { areaStyle, avoided, locationOnAtlas, onAtlas, reached, revealed, trace, waypoint } from "./paisagem.mjs";
 
 const el = id => document.getElementById(id);
 const svg = el("atlas");
@@ -46,7 +46,9 @@ function pins(game, path, finished, misses, visiblePoints) {
   if (obstacle) labels.push([obstacle.x,obstacle.y,obstacle.x+obstacle.width,obstacle.y+obstacle.height]);
   const endpoints = finished ? [last(path)] : [last(path), goal(game)];
   return endpoints.map((code, i) => {
-    const {x, y, name} = atlas[code];
+    const {name} = atlas[code];
+    const stop=game.passages?.at(i ? -1 : path.length-1);
+    const [x,y]=stop ? locationOnAtlas(last(stop.sites)) : [atlas[code].x,atlas[code].y];
     const color = i ? "#764199" : path.length > 1 ? "#056749" : "#105bb1";
     const rad = Math.min(42,size * .64), gap = rad + 22, h = size * 1.7;
     const w = size * (name.length * .56 + 1.18);

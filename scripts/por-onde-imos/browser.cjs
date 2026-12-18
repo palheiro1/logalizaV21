@@ -230,6 +230,7 @@ async function run(browser) {
     ["2026-12-17", "rande"],
     ["2026-12-18", "queijos"],
     ["2026-12-27", "curto"],
+    ["2027-07-08", "pelerinaxes"],
   ]) {
     fixtureDay(when);
     const { page: c } = await open(browser, 2, { width: 375, height: 667 });

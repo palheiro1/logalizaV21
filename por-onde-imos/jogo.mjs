@@ -276,7 +276,8 @@ function showClip() {
 function renderHeading() {
   const section=week[base.weekday];
   const isToday=base.id===day.id && (!service || daily);
-  const label=isToday ? (service?"Hoje":"Desafio do dia")+" · "+day.label : section?.name || "Rota livre";
+  const label=isToday ? (service?"Hoje":"Desafio do dia")+" · "+day.label :
+    game.diary ? game.short : section?.name || "Rota livre";
   el("when").innerHTML=icon(isToday?"day":section?.symbol || "route")+"<span>"+label+"</span>";
   indicators();
   const title=el("title");
@@ -284,9 +285,27 @@ function renderHeading() {
   if (game.id==="ap9") title.innerHTML='Segue a <span class="road">'+icon("road")+'AP-9</span> <br>de norte a sul.';
   else if (game.id==="n541") title.innerHTML='De Pungim a Ponte Vedra pola <span class="road">'+icon("road")+'N-541</span>.';
   else title.textContent=game.title;
-  el("note").hidden=!game.note;
-  el("note").textContent=game.note || "";
   showClip();
+}
+
+function showNote(path) {
+  const note=el("note");
+  const next=game.passages?.[path.length];
+  if (next?.clue) {
+    // Keep the entry visible on mistakes and restore it from the saved path.
+    if (note.dataset.entry===next.date && note.textContent.endsWith(next.clue)) return;
+    note.dataset.entry=next.date;
+    note.setAttribute("aria-live","polite");
+    const date=document.createElement("strong");
+    date.textContent=next.date;
+    note.replaceChildren(date," ",next.clue);
+    note.hidden=false;
+  } else {
+    delete note.dataset.entry;
+    note.removeAttribute("aria-live");
+    note.textContent=game.note || "";
+    note.hidden=!game.note;
+  }
 }
 
 function openGame(g,navigate=true,repeat=false,asDaily=false) {
@@ -345,6 +364,7 @@ function redraw(notice, tone) {
   save();
   const {path}=state;
   const finished=done(game,path);
+  showNote(path);
   el("active").hidden=finished;
   el("result").hidden=!finished;
   el("copyStatus").textContent="";
@@ -417,7 +437,7 @@ function feedback(code,here,result) {
       bearing:name+" nom fica mais a "+({x:"oeste",y:"norte",south:"sul"})[game.bearing]+" no mapa.",
       detour:"Esse passo alongaria a viagem. Procura outro caminho.",
     };
-    redraw(why[result],"error");
+    redraw(game.passages?.[state.path.length]?.mistakes?.[code] || why[result],"error");
   }
 }
 
@@ -463,7 +483,8 @@ function showResult() {
     : extra ? "Podes encurtar o percurso em "+steps(extra)+"." : "";
   const details=el("tripDetails");
   details.replaceChildren();
-  el("trip").querySelector("span").textContent=state.previous?"As tuas duas viagens":extra?"Comparar percursos":"O teu percurso";
+  el("trip").querySelector("span").textContent=game.diary?"Diário de viagem":
+    state.previous?"As tuas duas viagens":extra?"Comparar percursos":"O teu percurso";
   function trip(label,path,part=game) {
     if (label) {
       const heading=document.createElement("b");
@@ -488,7 +509,25 @@ function showResult() {
     details.append(list);
   }
   if (state.previous) trip("1970",state.previous.path,base);
-  trip(state.previous?"1990":extra?"O teu percurso":"",state.path);
+  if (game.diary) {
+    const route=document.createElement("p");
+    route.textContent=state.path.map(nameOf).join(" → ");
+    const diary=document.createElement("ol");
+    diary.className="diary";
+    for (const {date,title,story,url} of game.diary) {
+      const item=document.createElement("li");
+      const day=document.createElement("strong");
+      day.textContent=date;
+      const heading=sourceLink([title,url]);
+      const text=document.createElement("p");
+      text.textContent=story;
+      item.append(day,heading,text);
+      diary.append(item);
+    }
+    const credit=document.createElement("p");
+    credit.textContent="As datas correspondem a julho de 1927. As ligaçons abrem a reconstruçom de Afonso Mato para o Consello da Cultura Galega. A linha a pontos une as paragens documentadas.";
+    details.append(route,diary,credit);
+  } else trip(state.previous?"1990":extra?"O teu percurso":"",state.path);
   if (extra) trip("Um caminho mais curto",best);
   if (game.stops) for (const m of marks(game,state.path)) {
     const text=document.createElement("p");

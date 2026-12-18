@@ -1,3 +1,5 @@
+import { pelerinaxes } from "./pelerinaxes.mjs";
+
 const bridge = ["Ponte de Rande · Enciclopedia Galega Universal", "https://egu.xunta.gal/gl/termo/175264/rande-ponte-de"];
 const drive = ["A ria antes da ponte · VigoÉ", "https://www.vigoe.es/vigo/mas-vigo/cuando-no-existia-el-puente-de-rande/"];
 const history = {
@@ -29,6 +31,9 @@ export const culture = [
     fact: "Afonso Daniel Rodríguez Castelao nasceu em 1886 em Rianjo, na beira norte da ria de Arouça. Para visitares a sua terra natal tiveste de entrar na Barbança, entre Muros-Noia e Compostela.",
     source: ["Castelao · Real Academia Galega","https://academia.gal/letras-galegas/1964/daniel-rodriguez-castelao"],
   },
+  // O terceiro lugar da série também coincide com 8 de julho de 2027,
+  // quinta-feira do centenário da peregrinaçom.
+  pelerinaxes,
   {
     id: "pambre", short: "O castelo de Pambre",
     title: "Da Corunha a Ourense polo castelo de Pambre.",

@@ -712,3 +712,18 @@ h1, h1.medium, h1.long { margin-bottom:0; text-wrap:balance }
 .wordmark { text-decoration:none }
 #retryBox { display:flex; align-items:center; gap:5px; font-size:.88rem }
 #forfeit .decide { display:flex; flex-wrap:wrap; gap:6px; justify-content:space-between }
+
+/* Diário da viagem. A data acompanha a pergunta mesmo ao retomar a partida. */
+#note[data-entry] { padding-left:12px; border-left:3px solid #ca954a; color:#344e5c }
+#note[data-entry] strong { color:#814608; font-size:.94em; font-weight:750; white-space:nowrap }
+#note[data-entry] strong::after { content:" ·" }
+#tripDetails .diary { list-style:none; margin:18px 0; padding:0 0 0 16px; border-left:2px solid #dfc7a6 }
+#tripDetails .diary li { position:relative; margin:0 0 17px }
+#tripDetails .diary li::before {
+  content:""; position:absolute; top:.4em; left:-21px; width:8px; height:8px;
+  border-radius:50%; background:#9a5d19; outline:3px solid var(--paper);
+}
+#tripDetails .diary strong { display:block; font-size:.78rem; color:#814608 }
+#tripDetails .diary a { font-weight:700; line-height:1.32; text-decoration:underline; text-underline-offset:3px }
+#tripDetails .diary p { margin:5px 0 0 }
+#tripDetails .diary + p { font-size:.84rem; color:var(--muted) }

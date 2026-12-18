@@ -47,8 +47,8 @@ test("O atlas usa as 51 comarcas da Logaliza e fronteiras recíprocas", async ()
   }
 });
 
-test("Os 75 desafios e as duas viagens de Rande admitem um percurso completo", () => {
-  assert.equal(challenges.length,75);
+test("Os 76 desafios e as duas viagens de Rande admitem um percurso completo", () => {
+  assert.equal(challenges.length,76);
   assert.equal(week.length,7);
   assert.equal(new Set(parts.map(g=>g.id)).size,parts.length);
   for (const g of parts) {
@@ -56,6 +56,48 @@ test("Os 75 desafios e as duas viagens de Rande admitem um percurso completo", (
     const path = shortest(g,[first(g)]);
     follow(g,path);
   }
+});
+
+test("Pelerinaxes reúne oito jornadas em sete comarcas e cinco respostas", async () => {
+  const game=find("pelerinaxes");
+  const route=["OUR","CHA","ULH","LUG","TCH","EUM","ORT"];
+  follow(game,route);
+  assert.deepEqual(game.route,route);
+  const {municipalitiesByComarcaCode:towns}=await import("../src/domain/comarcaMunicipalities.ts");
+  for (const [region,places] of Object.entries({
+    OUR:["Ourense"],CHA:["Carvalhedo","Chantada"],ULH:["Monterroso","Palas de Rei"],
+    LUG:["Lugo","Rábade"],TCH:["Vilalba"],EUM:["Pontes"],ORT:["Ortigueira","Cedeira"],
+  })) for (const name of places) assert.ok(towns[region].includes(name),name);
+  assert.equal(game.diary.length,8);
+  assert.equal(new Set(game.diary.map(d=>d.url)).size,8);
+  game.diary.forEach(({date,url},i)=>{
+    assert.equal(date,(4+i)+" de julho");
+    assert.equal(new URL(url).hostname,"consellodacultura.gal");
+  });
+  const state=fresh(game);
+  assert.deepEqual(revealed(game,state.path),[]);
+  for (const [i,k] of route.slice(1,-1).entries()) {
+    const clue=game.passages[state.path.length].clue;
+    assert.ok(clue && !clue.includes(nameOf(k)));
+    const before=revealed(game,state.path);
+    assert.notEqual(attempt(game,state,"VIA"),"ok");
+    assert.equal(game.passages[state.path.length].clue,clue);
+    assert.deepEqual(revealed(game,state.path),before);
+    assert.equal(attempt(game,state,k),"ok");
+    const legs=revealed(game,state.path);
+    assert.equal(legs.length,i===4 ? 6 : i+1);
+    for (let j=1; j<legs.length;j++) assert.deepEqual(legs[j-1].at(-1),legs[j][0]);
+  }
+  assert.equal(stepCount(game,state.path),5);
+  assert.ok(done(game,state.path));
+  assert.match(shareText(game,calendar(new Date("2027-07-08T12:00Z")),"url",{victory:"Feito",score:"5 passos"}),/Pelerinaxes.*Ben-Cho-Shey/);
+});
+
+test("Pelerinaxes estreia a 31 de dezembro e volta na quinta-feira do centenário",()=>{
+  for (const [when,expected] of [
+    ["2026-12-17","rande"],["2026-12-24","castelao"],["2026-12-31","pelerinaxes"],
+    ["2027-01-07","pambre"],["2027-07-08","pelerinaxes"],
+  ]) assert.equal(calendar(new Date(when+"T12:00Z")).id,expected);
 });
 
 test("A AP-9 conta Méis e permite cruzar a ponte de Rande, reservada às rotas que a usam", () => {

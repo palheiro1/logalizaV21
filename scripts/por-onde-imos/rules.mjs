@@ -1,6 +1,5 @@
 // Compile the same 51-comarca transitions used in the map. A stop mask records
 // the visits already made. No answer or score is accepted from a player.
-import { readFile } from "node:fs/promises";
 import {
   codes,
   first,
@@ -46,27 +45,22 @@ const seed = `-- BEGIN GENERATED RULES
 insert into rotas_private.rules(weekday,slot,slug,rule) values
 ${games.join(",\n")};
 -- END GENERATED RULES`;
-const file = new URL(
-  "../../supabase/migrations/20261215091151_por_onde_imos_monthly_championship.sql",
-  import.meta.url
-);
-const sql = await readFile(file, "utf8");
-const out = sql.replace(
-  /-- BEGIN GENERATED RULES[^]*?-- END GENERATED RULES/,
-  () => seed
-);
-if (!out.includes(seed)) throw Error("Missing SQL seed marker");
-if (process.argv.includes("--sql")) {
+// Compare with all migrations applied in the disposable database. Reading
+// the original seed alone would miss later additions to the weekly calendar.
+if (process.argv.includes("--verify")) {
+  process.stdout.write(`
+create temp table expected_rules (like rotas_private.rules including constraints);
+${seed.replace("insert into rotas_private.rules", "insert into expected_rules")}
+do $$
+begin
+  if exists (
+    select 1 from expected_rules e full join rotas_private.rules r using (slug)
+    where (e.weekday,e.slot,e.rule) is distinct from (r.weekday,r.slot,r.rule)
+  ) then raise exception 'The published rules and local catalogue differ'; end if;
+end $$;
+`);
+} else if (process.argv.includes("--sql")) {
   process.stdout.write(seed + "\n");
-  process.exit(0);
+} else {
+  console.log(games.length, "desafios,", codes.length, "comarcas,", seed.length, "bytes");
 }
-if (out !== sql)
-  throw Error("Publish a new migration for the changed calendar or rules");
-console.log(
-  games.length,
-  "desafios,",
-  codes.length,
-  "comarcas,",
-  seed.length,
-  "bytes"
-);
