@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://logaliza.vercel.app/por-onde-imos/",
+      "destination": "https://logaliza.vercel.app/desafio/",
       "permanent": false
     },
     {
       "source": "/index.html",
-      "destination": "https://logaliza.vercel.app/por-onde-imos/",
+      "destination": "https://logaliza.vercel.app/desafio/",
       "permanent": false
     },
     {

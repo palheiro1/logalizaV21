@@ -1,6 +1,6 @@
 # Desafio
 
-[Jogar hoje](https://logaliza.vercel.app/por-onde-imos/) · [As 76 viagens com ligaçons diretas](rotas-catalogo.md) · [Preparar umha versom](#preparar-umha-versom)
+[Jogar hoje](https://logaliza.vercel.app/desafio/) · [As 76 viagens com ligaçons diretas](rotas-catalogo.md) · [Preparar umha versom](#preparar-umha-versom)
 
 ## Sete dias, sete categorias
 
@@ -8,19 +8,19 @@ A categoria é fixa para cada dia da semana. A viagem seguinte dessa categoria c
 
 | Dia | Categoria | Viagens | Primeira da série |
 | --- | --- | ---: | --- |
-| Segunda-feira | À volta de umha comarca | 22 | [À volta de Lugo](https://por-onde-imos.vercel.app/?rota=volta-lug) |
-| Terça-feira | Rios, serras e mar | 12 | [Umha folha no Sil](https://por-onde-imos.vercel.app/?rota=folha) |
-| Quarta-feira | Caminhos e transportes | 10 | [As curvas da N-541](https://por-onde-imos.vercel.app/?rota=n541) |
-| Quinta-feira | História e cultura | 9 | [Antes e depois de Rande](https://por-onde-imos.vercel.app/?rota=rande) |
-| Sexta-feira | Sabores e ofícios | 6 | [Dous queijos de vaca](https://por-onde-imos.vercel.app/?rota=queijos) |
-| Sábado | As falas | 6 | [Umha voz da raia](https://por-onde-imos.vercel.app/?rota=sela) |
-| Domingo | Rumos e fronteiras | 11 | [A voo de ave](https://por-onde-imos.vercel.app/?rota=voo) |
+| Segunda-feira | À volta de umha comarca | 22 | [À volta de Lugo](https://logaliza.vercel.app/desafio/?rota=volta-lug) |
+| Terça-feira | Rios, serras e mar | 12 | [Umha folha no Sil](https://logaliza.vercel.app/desafio/?rota=folha) |
+| Quarta-feira | Caminhos e transportes | 10 | [As curvas da N-541](https://logaliza.vercel.app/desafio/?rota=n541) |
+| Quinta-feira | História e cultura | 9 | [Antes e depois de Rande](https://logaliza.vercel.app/desafio/?rota=rande) |
+| Sexta-feira | Sabores e ofícios | 6 | [Dous queijos de vaca](https://logaliza.vercel.app/desafio/?rota=queijos) |
+| Sábado | As falas | 6 | [Umha voz da raia](https://logaliza.vercel.app/desafio/?rota=sela) |
+| Domingo | Rumos e fronteiras | 11 | [A voo de ave](https://logaliza.vercel.app/desafio/?rota=voo) |
 
 Os sete ícones da semana abrem o catálogo da categoria sem interromper a partida. Durante os testes, **Viagens** permite jogar qualquer dia, mudar de categoria e repetir quantas viagens quiseres. As setas no fundo do catálogo mudam de página. **Desafio de hoje** recupera a partida do dia. Cada viagem de treino conserva o progresso no separador durante o dia, se `sessionStorage` estiver disponível. A conta da Logaliza permite retomar a partida do campeonato noutro dispositivo. Para repetir umha viagem acabada escolhe a sua fila, marcada com **Jogar de novo**. As rotas livres som adicionais e ficam fora do calendário.
 
 ## Pelerinaxes · Julho de 1927
 
-[Joga a viagem da geraçom Nós](https://logaliza.vercel.app/por-onde-imos/?rota=pelerinaxes). Em cada passo, lê a data e os lugares e escreve a comarca correspondente. Um erro mantém o texto e o troço anterior. Ao chegares, **Diário de viagem** abre as oito jornadas com ligaçons aos textos de Afonso Mato no [especial do Consello da Cultura Galega](https://consellodacultura.gal/especiais/nos/pelerinaxes.php).
+[Joga a viagem da geraçom Nós](https://logaliza.vercel.app/desafio/?rota=pelerinaxes). Em cada passo, lê a data e os lugares e escreve a comarca correspondente. Um erro mantém o texto e o troço anterior. Ao chegares, **Diário de viagem** abre as oito jornadas com ligaçons aos textos de Afonso Mato no [especial do Consello da Cultura Galega](https://consellodacultura.gal/especiais/nos/pelerinaxes.php).
 
 O desafio ocupa a terceira das nove quintas-feiras de História e cultura. Estreia no calendário a 31 de dezembro de 2026 e volta a 8 de julho de 2027, durante o centenário. A [migraçom do calendário](../supabase/migrations/20261218084929_por_onde_imos_pelerinaxes.sql) mantém os dous primeiros títulos e desloca os seis seguintes umha semana. O teste de PostgreSQL compara todas as regras migradas com o catálogo.
 
@@ -45,7 +45,7 @@ A linha a pontos é umha reconstruçom aproximada entre localidades. Emprega o [
 
 ## Conta e campeonato mensal
 
-A página [Desafio](https://logaliza.vercel.app/por-onde-imos/) partilha a sessom, o perfil e o avatar da Logaliza. A taça da cabeceira abre as classificaçons do mês corrente e do anterior. O endereço [por-onde-imos.vercel.app](https://por-onde-imos.vercel.app/) leva à mesma página, conservando a rota e a data. O progresso anónimo do antigo domínio fica nesse navegador e nom se incorpora à conta.
+A página [Desafio](https://logaliza.vercel.app/desafio/) partilha a sessom, o perfil e o avatar da Logaliza. A taça da cabeceira abre as classificaçons do mês corrente e do anterior. As ligaçons antigas com `/por-onde-imos/` e as do domínio [por-onde-imos.vercel.app](https://por-onde-imos.vercel.app/) levam à mesma página, conservando a rota e a data. O progresso anónimo do antigo domínio fica nesse navegador e nom se incorpora à conta.
 
 - Entra antes de jogar e abre **Desafio de hoje**. Cada conta tem umha partida de campeonato por dia. As viagens do catálogo, as rotas livres e as repetiçons ficam disponíveis para treino.
 - A partida vale 100 pontos. Cada erro distinto no mesmo passo desconta 25 até ao mínimo de zero. Umha viagem sem erros e com o mínimo de passos ganha 20 de bónus. Em Rande contam as duas etapas da mesma partida.
@@ -71,7 +71,7 @@ Para atualizar o catálogo, gera as regras com `node scripts/por-onde-imos/rules
 
 ## Preparar umha versom
 
-O jogo está em `por-onde-imos/`. Na raiz de Logaliza, com Node 24 e as dependências do projeto, executa as provas e gera a cópia autónoma.
+A página está em `desafio/index.html` e a lógica do jogo em `por-onde-imos/`. Na raiz de Logaliza, com Node 24 e as dependências do projeto, executa as provas e gera a cópia autónoma.
 
 ```sh
 node --test scripts/test-rotas.mjs
@@ -80,7 +80,7 @@ node scripts/empacotar-rotas.mjs
 npm run build
 ```
 
-O teste SQL cria umha instáncia privada e descartável de PostgreSQL, sem rede e com contas fictícias. Usa `pg_config` e precisa das ferramentas do servidor. Para testar também a interface, serve a compilaçom local e executa `ROTAS_SITE=http://127.0.0.1:3000/por-onde-imos/ scripts/por-onde-imos/test-postgres.sh` com Playwright e Chromium disponíveis. O teste interceta as chamadas a Supabase e usa unicamente essa instáncia temporária.
+O teste SQL cria umha instáncia privada e descartável de PostgreSQL, sem rede e com contas fictícias. Usa `pg_config` e precisa das ferramentas do servidor. Para testar também a interface, serve a compilaçom local e executa `ROTAS_SITE=http://127.0.0.1:3000/desafio/ scripts/por-onde-imos/test-postgres.sh` com Playwright e Chromium disponíveis. O teste interceta as chamadas a Supabase e usa unicamente essa instáncia temporária.
 
 A publicaçom principal usa a compilaçom completa da Logaliza. O [redirecionamento](../deploy/por-onde-imos/vercel.json) pertence ao projeto Vercel separado `por-onde-imos`. Publica primeiro a Logaliza e verifica os três jogos. O ficheiro `output/por-onde-imos.html` inclui o mapa, os dous áudios e os conteúdos para treinar sem internet. O empacotador também pode gerar um diretório autónomo de treino, sem contas nem campeonato.
 
@@ -105,15 +105,15 @@ Para repetir a prova de ecráns, gera o HTML autónomo e executa `node scripts/t
 ## Como representar o território por comarcas
 
 - As 22 voltas percorrem anéis completos de quatro ou mais vizinhas da comarca central no atlas. Passa-se umha vez por cada vizinha, contando a partida e a meta.
-- No [Minho](https://por-onde-imos.vercel.app/?rota=minho) e na [viagem do Sil ao mar](https://por-onde-imos.vercel.app/?rota=folha) conta a margem direita segundo o sentido da corrente. Só se incluem treitos de polo menos 1 km. Na subida do Minho essa margem fica à esquerda de quem sobe.
-- Em [As águas do Minho](https://por-onde-imos.vercel.app/?rota=bacia) conta o ponto de referência de cada comarca dentro da bacia hidrográfica, incluídos os afluentes. Em [Umha só travessia](https://por-onde-imos.vercel.app/?rota=passo) há duas ligaçons abertas entre margens, de Lugo a Sárria por Porto Marim e de Chantada à Terra de Lemos por Belesar.
-- No [Cando](https://por-onde-imos.vercel.app/?rota=cando) o bloqueio aplica-se a comarcas inteiras, segundo os [concelhos que abrangem a serra](https://gaia.xunta.gal/es/legislacion/decreto-722004-de-2-de-abril-por-el-que-se-declaran-determinados-espacios-como-zonas-de). A serra só aparece ao chegar a Ordes.
-- No [Tambre](https://por-onde-imos.vercel.app/?rota=tambre) é possível entrar nas comarcas ribeirinhas. Para representar o rio à escala do jogo, seis ligaçons entre margens ficam fechadas nos dous sentidos, incluindo a passagem polo esteiro. O cálculo da rota mais curta aplica a mesma regra. Só ao chegar a Compostela se revela o curso do rio.
-- No [desvio dos Ancares](https://por-onde-imos.vercel.app/?rota=ancares) evita-se a comarca inteira. Na chegada vê-se o perímetro da zona de proteçom das aves, que só ocupa parte da comarca.
+- No [Minho](https://logaliza.vercel.app/desafio/?rota=minho) e na [viagem do Sil ao mar](https://logaliza.vercel.app/desafio/?rota=folha) conta a margem direita segundo o sentido da corrente. Só se incluem treitos de polo menos 1 km. Na subida do Minho essa margem fica à esquerda de quem sobe.
+- Em [As águas do Minho](https://logaliza.vercel.app/desafio/?rota=bacia) conta o ponto de referência de cada comarca dentro da bacia hidrográfica, incluídos os afluentes. Em [Umha só travessia](https://logaliza.vercel.app/desafio/?rota=passo) há duas ligaçons abertas entre margens, de Lugo a Sárria por Porto Marim e de Chantada à Terra de Lemos por Belesar.
+- No [Cando](https://logaliza.vercel.app/desafio/?rota=cando) o bloqueio aplica-se a comarcas inteiras, segundo os [concelhos que abrangem a serra](https://gaia.xunta.gal/es/legislacion/decreto-722004-de-2-de-abril-por-el-que-se-declaran-determinados-espacios-como-zonas-de). A serra só aparece ao chegar a Ordes.
+- No [Tambre](https://logaliza.vercel.app/desafio/?rota=tambre) é possível entrar nas comarcas ribeirinhas. Para representar o rio à escala do jogo, seis ligaçons entre margens ficam fechadas nos dous sentidos, incluindo a passagem polo esteiro. O cálculo da rota mais curta aplica a mesma regra. Só ao chegar a Compostela se revela o curso do rio.
+- No [desvio dos Ancares](https://logaliza.vercel.app/desafio/?rota=ancares) evita-se a comarca inteira. Na chegada vê-se o perímetro da zona de proteçom das aves, que só ocupa parte da comarca.
 - Na costa contam as rias e o esteiro do Ulha até à ponte de Padrom a Ponte Cesures. Nas estradas, vias férreas e Caminhos contam também as reentradas que se verificam nos limites municipais.
-- [Antes e depois de Rande](https://por-onde-imos.vercel.app/?rota=rande) tem duas viagens. A de 1970 representa a volta polo fundo da ria, à altura de Ponte Sampaio, com umha linha esquemática. Na de 1990 destaca-se o troço da AP-9 sobre a ponte.
+- [Antes e depois de Rande](https://logaliza.vercel.app/desafio/?rota=rande) tem duas viagens. A de 1970 representa a volta polo fundo da ria, à altura de Ponte Sampaio, com umha linha esquemática. Na de 1990 destaca-se o troço da AP-9 sobre a ponte.
 - Nas falas usam-se exemplos locais e os [mapas de variedades do ILG](https://ilg.usc.gal/sites/default/files/publicacions_investigadores/dubert_lingua_galega.pdf#page=24). As fronteiras de comarca só orientam o jogo. Dentro de umha mesma comarca convivem formas diferentes.
-- Em [Sela](https://por-onde-imos.vercel.app/?rota=sela) procura-se o lugar onde gravárom Antonio Lorenzo ([FRONTESPO](https://www.frontespo.org/es/grabaciones/arbo-01-sela-sesion-04-animales), CC BY-SA 4.0). Na [Cernada](https://por-onde-imos.vercel.app/?rota=cernada) conta a procedência de Ana Corredoira ([Fálase 35](https://praza.gal/acontece/falase-or-sen-cartos-para-o-agro-ecoloxico-e-o-asalto-a-fama-de-feijoo), CC BY-SA 3.0). Os tempos, a autoria e as adaptaçons estám em `falas.mjs` e `public/audio/credits.json`.
+- Em [Sela](https://logaliza.vercel.app/desafio/?rota=sela) procura-se o lugar onde gravárom Antonio Lorenzo ([FRONTESPO](https://www.frontespo.org/es/grabaciones/arbo-01-sela-sesion-04-animales), CC BY-SA 4.0). Na [Cernada](https://logaliza.vercel.app/desafio/?rota=cernada) conta a procedência de Ana Corredoira ([Fálase 35](https://praza.gal/acontece/falase-or-sen-cartos-para-o-agro-ecoloxico-e-o-asalto-a-fama-de-feijoo), CC BY-SA 3.0). Os tempos, a autoria e as adaptaçons estám em `falas.mjs` e `public/audio/credits.json`.
 
 ## Cartografia e fontes
 

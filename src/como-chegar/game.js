@@ -85,7 +85,7 @@ function direction(code) {
 const keyOf = (a, b, c) => [a, b, c].filter(Boolean).join("-").toLowerCase();
 const urlFor = (a, b, c) =>
   APP_URL +
-  "/como-chegar/?rota=" +
+  "/liga/?rota=" +
   keyOf(a, b, c) +
   (followingDay && day ? "&dia=" + day.day : "");
 const sessions = new Map(),

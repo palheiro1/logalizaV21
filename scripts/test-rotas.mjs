@@ -285,7 +285,7 @@ test("O Tambre impede cruzar entre margens e só se vê ao chegar a Compostela",
 
 test("Só se partilha um resultado final, com o enunciado, a data e a ligaçom fixa", () => {
   const g=find("cando"), day=calendar(new Date("2027-01-12T08:00:00Z"));
-  const link="https://por-onde-imos.vercel.app/?rota=cando";
+  const link="https://logaliza.vercel.app/desafio/?rota=cando";
   assert.equal(shareText(g,day,link),"");
   const score={victory:"Chegaste à meta!",score:"6 passos · 1 erro",easy:true};
   const result=shareText(g,day,link,score);
@@ -300,7 +300,7 @@ test("Só se partilha um resultado final, com o enunciado, a data e a ligaçom f
 });
 
 test("Os controlos de partilha pertencem só ao resultado e a partida nom tem ajudas nem reinício", async () => {
-  const html = await readFile(new URL("../por-onde-imos/index.html",import.meta.url), "utf8");
+  const html = await readFile(new URL("../desafio/index.html",import.meta.url), "utf8");
   assert.doesNotMatch(html, /(?:id|class)="(?:ends|progress|rule|rules|hint|undo|restart|reset|confirm)"/);
   assert.doesNotMatch(html,/<select|<datalist/);
   assert.equal((html.match(/role="listbox"/g)||[]).length,4);

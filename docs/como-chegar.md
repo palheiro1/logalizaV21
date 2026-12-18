@@ -1,6 +1,7 @@
 # Liga! · LoGaliZa
 
-O jogo abre em [logaliza.vercel.app/como-chegar/](https://logaliza.vercel.app/como-chegar/).
+O jogo abre em [logaliza.vercel.app/liga/](https://logaliza.vercel.app/liga/).
+As ligações antigas com `/como-chegar/` redirecionam para `/liga/` e mantêm a rota e a data da partida.
 O Vite compila a Logaliza, «Liga!» e «Desafio» no mesmo domínio. Os três jogos usam o cliente de
 `src/lib/supabase.ts`, o perfil e o login da Logaliza. O símbolo da Logaliza
 volta ao jogo original. O regresso da autenticação aceita apenas o percurso

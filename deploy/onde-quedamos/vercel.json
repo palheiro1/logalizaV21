@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://logaliza.vercel.app/como-chegar/",
+      "destination": "https://logaliza.vercel.app/liga/",
       "permanent": false
     },
     {
       "source": "/index.html",
-      "destination": "https://logaliza.vercel.app/como-chegar/",
+      "destination": "https://logaliza.vercel.app/liga/",
       "permanent": false
     },
     {

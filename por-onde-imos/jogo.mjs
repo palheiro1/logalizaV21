@@ -206,8 +206,8 @@ function gameFromLocation() {
   return byId.get(id) || byId.get(today.id);
 }
 
-function link(id,asDaily=false,dayKey=today.key) {
-  const url = new URL(location.href);
+function link(id,asDaily=false,dayKey=today.key,baseUrl=location.href) {
+  const url = new URL(baseUrl);
   url.hash = "";
   url.search = "";
   url.searchParams.set("rota",id);
@@ -563,8 +563,7 @@ function readDiscovery() {
 }
 async function share(copyOnly = false) {
   if (!done(game, state.path)) return;
-  const url = location.protocol.startsWith("http") ? link(base.id,daily && !!service,day.key)
-    : "https://logaliza.vercel.app/por-onde-imos/?rota=" + encodeURIComponent(base.id);
+  const url = link(base.id,daily && !!service,day.key,"https://logaliza.vercel.app/desafio/");
   const payload = shareText(base, service && !daily ? {...day,id:null} : day, url, {
     victory: el("victory").textContent,
     score: totals().score+(ranked() && remote?.points!=null ? " · "+remote.points+" pontos" : ""),

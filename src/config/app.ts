@@ -12,6 +12,22 @@ export const APP_URL = normalizeUrl(
 
 const gameReturnKey = "logaliza.oauth.return";
 
+// Accept the old names for sign-ins started before the URL change.
+function gameSlug(value: unknown) {
+  switch (value) {
+    case "como-chegar":
+    case "liga":
+      return "liga";
+    case "por-onde-imos":
+    case "desafio":
+      return "desafio";
+    case "fim-2026":
+      return "fim-2026";
+    default:
+      return null;
+  }
+}
+
 function routeSearch(search: string, game: string) {
   const request = new URLSearchParams(search);
   if (game === "fim-2026") return request.get("jogar") === "1" ? "jogar=1" : "";
@@ -19,7 +35,7 @@ function routeSearch(search: string, game: string) {
   const route = request.get("rota") || "";
   const day = request.get("dia") || "";
   const pattern =
-    game === "por-onde-imos"
+    game === "desafio"
       ? /^[a-z0-9][a-z0-9-]{0,47}$/i
       : /^[a-z]{3}-[a-z]{3}(-[a-z]{3})?$/i;
   if (pattern.test(route)) known.set("rota", route);
@@ -37,9 +53,8 @@ export function consumeGameReturn(): string | null {
     const saved = JSON.parse(raw);
     if (!Number.isFinite(saved.expires) || saved.expires < Date.now())
       return null;
-    const game = saved.game;
-    if (!["como-chegar", "por-onde-imos", "fim-2026"].includes(game))
-      return null;
+    const game = gameSlug(saved.game);
+    if (!game) return null;
     const hash =
       game === "fim-2026" && /^#reto=[a-zA-Z0-9_-]{18,104}$/.test(saved.hash)
         ? saved.hash
@@ -54,9 +69,7 @@ export function consumeGameReturn(): string | null {
 export function getAuthRedirectUrl(): string {
   if (typeof window !== "undefined" && window.location.origin) {
     try {
-      const game = /^\/(como-chegar|por-onde-imos|fim-2026)\/?$/.exec(
-        location.pathname
-      )?.[1];
+      const game = gameSlug(/^\/([^/]+)\/?$/.exec(location.pathname)?.[1]);
       if (game) {
         sessionStorage.setItem(
           gameReturnKey,

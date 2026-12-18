@@ -1,6 +1,6 @@
 import { expect, vi } from "vitest";
 import { waitFor } from "@testing-library/react";
-import html from "../../como-chegar/index.html?raw";
+import html from "../../liga/index.html?raw";
 import schema from "../../supabase/migrations/20261215085740_como_chegar_monthly_championship.sql?raw";
 import atlas from "./atlas.json";
 import { connect } from "./connections";
@@ -44,7 +44,7 @@ beforeAll(async () => {
   ({ setPlayer } = await import("./game"));
 });
 beforeEach(() => {
-  history.replaceState(null, "", "/como-chegar/");
+  history.replaceState(null, "", "/liga/");
   vi.mocked(challenge).mockReset().mockResolvedValue(daily);
   vi.mocked(play)
     .mockReset()
@@ -65,7 +65,7 @@ test("The 51 map shapes and all their neighbours match the server atlas", () => 
 
 test("Guests can play through an outage without exposing distances or claiming points", async () => {
   vi.mocked(challenge).mockRejectedValueOnce(new Error("offline"));
-  history.replaceState(null, "", "/como-chegar/?rota=cor-vig");
+  history.replaceState(null, "", "/liga/?rota=cor-vig");
   setPlayer(null);
   await ready();
   expect(get("standingMode")).toHaveTextContent("Treino local");
@@ -126,7 +126,7 @@ test("all 120 orders of the Arçua to Límia chain arrive with six crossings", (
 
 async function practice(rota: string) {
   setPlayer(undefined);
-  history.replaceState(null, "", "/como-chegar/?rota=" + rota);
+  history.replaceState(null, "", "/liga/?rota=" + rota);
   setPlayer(null);
   await ready();
 }
@@ -158,6 +158,7 @@ test("accepts a longer route, reconnects islands and shares the real length", as
   get("share").click();
   const text = (get("copy") as HTMLTextAreaElement).value;
   expect(text).toContain("Liga! · LoGaliZa");
+  expect(text).toContain("/liga/?rota=arc-lim");
   expect(text).toContain("Cheguei em 6 passos");
   expect(text).toContain("menos passos");
   expect(text).not.toMatch(/perfeita|Chantada|Arnoia/);
@@ -233,7 +234,7 @@ test("A new account clears old steps and ignores a late reply from the previous 
 });
 
 test("A previous day's link never submits moves to the championship", async () => {
-  history.replaceState(null, "", "/como-chegar/?rota=cor-vig&dia=2026-12-13");
+  history.replaceState(null, "", "/liga/?rota=cor-vig&dia=2026-12-13");
   setPlayer("C");
   await ready();
   get("easy").click();

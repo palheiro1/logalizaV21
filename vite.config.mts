@@ -1,4 +1,6 @@
 import { defineConfig } from "vitest/config";
+import type { Connect } from "vite";
+import routing from "./vercel.json" with { type: "json" };
 import react from "@vitejs/plugin-react";
 import { cpSync } from "node:fs";
 import { relative, resolve } from "node:path";
@@ -12,9 +14,35 @@ const includeAnnual =
   process.env.VITE_FIM_2026_INVITE === "1" ||
   process.env.VITE_FIM_2026_RELEASE === "1";
 
+// Apply the same exact game paths in local development and preview as in production.
+const gamePaths: Connect.NextHandleFunction = (req, res, next) => {
+  const url = req.url || "/";
+  const [path] = url.split("?", 1);
+  const redirect = routing.redirects.find((rule) => rule.source === path);
+  if (redirect) {
+    res.writeHead(redirect.permanent ? 308 : 307, {
+      Location: redirect.destination + url.slice(path.length),
+    });
+    res.end();
+    return;
+  }
+  const rewrite = routing.rewrites.find((rule) => rule.source === path);
+  if (rewrite) req.url = rewrite.destination + url.slice(path.length);
+  next();
+};
+
 export default defineConfig({
   plugins: [
     react(),
+    !review && !staging && {
+      name: "game-paths",
+      configureServer(server) {
+        server.middlewares.use(gamePaths);
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use(gamePaths);
+      },
+    },
     {
       name: "public-audio-catalogue",
       enforce: "pre",
@@ -90,8 +118,8 @@ export default defineConfig({
         main: "index.html",
         ...(!review && !staging
           ? {
-              routes: "como-chegar/index.html",
-              journeys: "por-onde-imos/index.html",
+              routes: "liga/index.html",
+              journeys: "desafio/index.html",
             }
           : {}),
         ...(includeAnnual ? { yearEnd: "fim-2026/index.html" } : {}),

@@ -9,7 +9,7 @@ import { recordings } from "../por-onde-imos/falas.mjs";
 const src = new URL("../por-onde-imos/", import.meta.url);
 const out = new URL("../output/", import.meta.url);
 const [html, css] = await Promise.all([
-  readFile(new URL("index.html", src), "utf8"),
+  readFile(new URL("../desafio/index.html", import.meta.url), "utf8"),
   readFile(new URL("estilo.css", src), "utf8"),
 ]);
 const bundle = await build({

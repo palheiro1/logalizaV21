@@ -1,5 +1,47 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/por-onde-imos",
+      "destination": "/desafio/",
+      "permanent": true
+    },
+    {
+      "source": "/por-onde-imos/",
+      "destination": "/desafio/",
+      "permanent": true
+    },
+    {
+      "source": "/por-onde-imos/index.html",
+      "destination": "/desafio/",
+      "permanent": true
+    },
+    {
+      "source": "/como-chegar",
+      "destination": "/liga/",
+      "permanent": true
+    },
+    {
+      "source": "/como-chegar/",
+      "destination": "/liga/",
+      "permanent": true
+    },
+    {
+      "source": "/como-chegar/index.html",
+      "destination": "/liga/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/desafio",
+      "destination": "/desafio/index.html"
+    },
+    {
+      "source": "/liga",
+      "destination": "/liga/index.html"
+    }
+  ]
 }
