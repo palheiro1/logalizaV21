@@ -21,7 +21,7 @@ import { AuthButton } from "./components/auth/AuthButton";
 import { ProfilePanel } from "./components/ProfilePanel";
 import { AuthProvider } from "./contexts/AuthContext";
 import { useSettings } from "./hooks/useSettings";
-import { getDayString, useTodays } from "./hooks/useTodays";
+import { getDayString } from "./hooks/useTodays";
 import { galicianComarcas } from "./domain/comarcas.position";
 import { forcedCountries, randomNumber } from "./hooks/forcedLead";
 import seedrandom from 'seedrandom';
@@ -31,19 +31,13 @@ import { GaleguiaCredit } from "./components/GaleguiaCredit";
 import { dailyEntry } from "./fim-2026/rematch";
 import { AppInstallBanner } from "./components/AppInstallBanner";
 
-// Link de suporte para diferentes países
-const supportLink: Record<string, string> = {
-    UA: "https://donate.redcrossredcrescent.org/ua/donate/~my-donation?_cv=1",
-};
-
 export default function App() {
-    const { t, i18n } = useTranslation();
+    const { i18n } = useTranslation();
     const audioPilotMode = isAudioPilotMode();
     
     // Obtém a string do dia atual
     const dayString = useMemo(getDayString, []);
     init(dayString);
-    const [{ country }] = useTodays(dayString);
 
     // Estados para controlar a abertura dos painéis de informações, configurações e estatísticas
     const [infoOpen, setInfoOpen] = useState(false);
@@ -192,29 +186,7 @@ export default function App() {
                             )}
                             {!dailyEntry() && <AppInstallBanner />}
                             <footer className="mt-8 mb-4">
-                              <div className="flex justify-center items-center mb-3">
-                                <Twemoji text="❤️" className="flex items-center justify-center mr-1" /> Logaliza? -
-                                {country && supportLink[country.code] != null ? (
-                                    <a
-                                        className="underline pl-1"
-                                        href={supportLink[country.code]}
-                                        target="_blank"
-                                        rel="noopener noreferrer">
-                                        <div className="w-max">{t(`support.${country.code}`)}</div>
-                                    </a>
-                                ) : (
-                                    <a
-                                        className="underline pl-1"
-                                        href="https://www.ko-fi.com/estreleira"
-                                        target="_blank"
-                                        rel="noopener noreferrer">
-                                        <div className="w-max">
-                                            <Twemoji text={"Financia um colante!"} options={{ className: "inline-block" }} />
-                                        </div>
-                                    </a>
-                                )}
-                              </div>
-                              <GaleguiaCredit />
+                                <GaleguiaCredit />
                             </footer>
                         </div>
                     </div>
