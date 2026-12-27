@@ -98,16 +98,44 @@ test("the cover uses the illustrated map and has an accessible zoom control", ()
 
 test("credits Galeguia on the cover and result, outside questions and reviews", () => {
   saveProgress({ answers: correct.slice(0, 39) });
-  render(<Quiz hash="" />);
+  const events = vi.fn();
+  render(<Quiz hash="" onEvent={events} />);
+  const base =
+    "https://www.galeguia.app/agal/?utm_source=logaliza&utm_medium=referral&utm_campaign=as40&utm_content=";
+  const challenge = () =>
+    screen.queryByRole("link", { name: /Mais quatro perguntas/ });
   const credit = () => screen.queryByText("Galeguia");
-  expect(credit()?.closest("footer")).toHaveTextContent("Feito por Galeguia");
+  expect(credit()?.closest("a")).toHaveAttribute(
+    "href",
+    base + "assinatura_capa"
+  );
+  expect(challenge()).toBeNull();
   fireEvent.click(screen.getByRole("button", { name: "Continuar a partida" }));
   expect(credit()).toBeNull();
   choose(correct[39]);
   advance(true);
   expect(credit()?.closest("footer")).toHaveTextContent("Feito por Galeguia");
+  expect(credit()?.closest("a")).toHaveAttribute(
+    "href",
+    base + "assinatura_resultado"
+  );
+  expect(challenge()).toHaveAttribute("href", base + "resultado#reto");
+  expect(challenge()).toHaveAttribute("rel", "noopener");
+  expect(challenge()).toHaveAttribute("target", "_blank");
+  fireEvent.click(challenge()!);
+  expect(events).toHaveBeenLastCalledWith({
+    type: "fim_galeguia_click",
+    placement: "challenge",
+  });
+  fireEvent.click(credit()!);
+  expect(events).toHaveBeenLastCalledWith({
+    type: "fim_galeguia_click",
+    placement: "credit_result",
+  });
+  expect(readProgress().answers).toEqual(correct);
   fireEvent.click(screen.getByRole("button", { name: /^Pergunta 1,/ }));
   expect(credit()).toBeNull();
+  expect(challenge()).toBeNull();
 });
 
 function choose(i: number) {
@@ -288,6 +316,7 @@ test("friend challenges in the offline edition exchange codes instead of sending
   const copy = vi.fn().mockResolvedValue(undefined);
   vi.stubGlobal("navigator", { clipboard: { writeText: copy } });
   render(<Quiz hash="" offline />);
+  expect(screen.queryByRole("link", { name: /Galeguia/ })).toBeNull();
   fireEvent.click(screen.getByRole("button", { name: "Copiar código" }));
   await screen.findByText(/Código copiado/);
   expect(copy.mock.calls[0][0]).toBe("#reto=" + encodeDuel("", correct));

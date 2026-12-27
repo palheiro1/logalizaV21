@@ -11,6 +11,32 @@
   white-space: nowrap;
 }
 
+.galeguia-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
+  color: inherit;
+  padding: 6px 4px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.galeguia-credit a strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.galeguia-credit a:hover strong {
+  text-decoration-thickness: 2px;
+}
+
+.galeguia-credit a:focus-visible,
+.fim-galeguia:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 .galeguia-credit strong {
   display: inline-flex;
   align-items: center;
@@ -19,12 +45,12 @@
   font: 700 0.9375rem/1.2 "Source Serif 4", Georgia, serif;
 }
 
-.galeguia-credit strong::before {
+.galeguia-credit strong::before,
+.fim-galeguia::before {
   content: "";
   flex: none;
   width: 20px;
   height: 20px;
-  /* Same mark as the Galeguia header (landing/public/icons/apple-touch-icon.png). */
   background: url("../assets/brand/galeguia.png") center / contain no-repeat;
 }
 
@@ -36,10 +62,11 @@
   color: #f4f1ea;
 }
 
-.dark .galeguia-credit strong::before {
-  background-color: #f4f1ea;
+.dark .galeguia-credit strong::before,
+.dark .fim-galeguia::before {
+  background-color: white;
   border-radius: 5px;
-  box-shadow: 0 0 0 2px #f4f1ea;
+  box-shadow: 0 0 0 2px white;
 }
 
 #instructions .galeguia-credit,

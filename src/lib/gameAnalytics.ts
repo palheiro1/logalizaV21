@@ -202,6 +202,7 @@ export type AnnualEvent =
   | { type: "fim_complete"; score: number; duel: boolean }
   | { type: "fim_share" | "rematch_share"; method: "native" | "copy" }
   | { type: "fim_daily_click"; placement: "header" | "result" }
+  | { type: "fim_galeguia_click"; placement: "credit_intro" | "credit_result" | "challenge" }
   | { type: "fim_login_open" };
 
 export function recordAnnualEvent(event: AnnualEvent) {

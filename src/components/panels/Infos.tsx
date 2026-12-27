@@ -152,7 +152,7 @@ export function Infos({ isOpen, close, settingsData }: InfosProps) {
           </a>
           )
         </div>
-        <GaleguiaCredit />
+        <GaleguiaCredit placement="info" />
       </div>
     </Panel>
   );

@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { encodeDuel, nameLimit, nickname, Rival, score } from "./duel";
 import { questions } from "./questions";
+import { galeguiaUrl } from "../components/GaleguiaCredit";
 import { path, total } from "./storage";
 import type { AnnualEvent } from "../lib/gameAnalytics";
 import type { DuelOutcome } from "./rematch";
@@ -147,6 +148,25 @@ export function Result({
               onFocus={(e) => e.currentTarget.select()}
             />
           </label>
+        )}
+
+        {!offline && (
+          <a
+            className="fim-galeguia"
+            href={galeguiaUrl("reto")}
+            target="_blank"
+            rel="noopener"
+            referrerPolicy="origin"
+            onClick={() =>
+              onEvent?.({ type: "fim_galeguia_click", placement: "challenge" })
+            }
+          >
+            <span>
+              <strong>Mais quatro perguntas na Galeguia</strong>
+              <small>Joga sem conta, fora do marcador.</small>
+            </span>
+            <span aria-hidden="true">↗</span>
+          </a>
         )}
 
         {!offline &&

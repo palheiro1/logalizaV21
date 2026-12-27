@@ -549,6 +549,45 @@
   font-weight: 700;
   min-height: 50px;
 }
+.fim-galeguia {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  color: var(--sea);
+  text-align: left;
+  text-decoration: none;
+}
+.fim-galeguia::before {
+  width: 36px;
+  height: 36px;
+}
+.fim-galeguia strong {
+  display: block;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.fim-galeguia small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 14px;
+}
+.fim-galeguia span:last-child {
+  margin-left: auto;
+  font-size: 22px;
+}
+.fim-galeguia:hover {
+  border-color: var(--sea);
+}
+.fim-galeguia:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .fim-recap {
   border-top: 1px solid var(--line);
   margin-top: 22px;

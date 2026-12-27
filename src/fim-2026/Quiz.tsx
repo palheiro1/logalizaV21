@@ -195,7 +195,12 @@ export function Quiz({
       className="fim-cover fim-game"
       onClickCapture={(event) => {
         const link = (event.target as Element).closest("a");
-        if (link?.getAttribute("href")?.startsWith("/?de=fim-2026")) {
+        if (link?.closest(".galeguia-credit")) {
+          onEvent?.({
+            type: "fim_galeguia_click",
+            placement: screen === "intro" ? "credit_intro" : "credit_result",
+          });
+        } else if (link?.getAttribute("href")?.startsWith("/?de=fim-2026")) {
           onEvent?.({
             type: "fim_daily_click",
             placement: link.closest("header") ? "header" : "result",
@@ -340,7 +345,12 @@ export function Quiz({
         <footer className="fim-foot">
           Logaliza <span aria-hidden="true">✦</span> Fim de ano 2026
           <ImageCredits />
-          {(screen === "intro" || screen === "result") && <GaleguiaCredit />}
+          {(screen === "intro" || screen === "result") && (
+            <GaleguiaCredit
+              placement={screen === "intro" ? "capa" : "resultado"}
+              offline={offline}
+            />
+          )}
         </footer>
         {preferences}
       </div>

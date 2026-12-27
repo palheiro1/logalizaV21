@@ -123,3 +123,19 @@ test("a guest can start offline, resume with an account and review without count
   ]);
   expect(JSON.stringify(request.mock.calls)).not.toContain("private-account");
 });
+
+test("Galeguia referrals need consent and do not send the duel or count a game", () => {
+  const event = { type: "fim_galeguia_click", placement: "challenge" } as const;
+  recordQuizEvent(event);
+  expect(track).not.toHaveBeenCalled();
+  saveConsent("granted");
+  recordQuizEvent(event);
+  expect(track).toHaveBeenCalledWith(event.type, { placement: "challenge" });
+  expect(JSON.stringify(vi.mocked(window.gtag!).mock.calls)).not.toContain(
+    "private"
+  );
+  saveConsent("denied");
+  recordQuizEvent(event);
+  expect(track).toHaveBeenCalledOnce();
+  expect(request).not.toHaveBeenCalled();
+});
