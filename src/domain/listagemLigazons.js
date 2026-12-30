@@ -170,7 +170,8 @@ const listagemLigazons = {
     },
     lugo: {
       1: "https://estreleira.gal/lugo",
-      2: "http://historiadegalicia.gal/2021/02/as-escavacions-do-castro-de-viladonga-cumpren-medio-seculo-estreando-nova-imaxe/",
+      // Foto de Adnñzo8, domínio público. https://commons.wikimedia.org/wiki/File:Muralla_Catedral_Lugo.jpg
+      2: "https://mapas.lugo.gal/gl/lugo-romano/resource/muralla-romana-de-lugo",
       3: "https://gl.m.wikipedia.org/wiki/Fuxan_os_Ventos",
       4: "https://museos-xunta-gal.translate.goog/gl/san-paio-narla?_x_tr_sl=es&_x_tr_tl=gl&_x_tr_hl=gl&_x_tr_pto=sc",
       5: "https://gl.wikipedia.org/wiki/Gunt%C3%ADn",
@@ -310,7 +311,7 @@ const listagemLigazons = {
       3: "https://www.crecenteasociados.com/gl/o-carballo-de-luxis-homenaxea-ao-dia-da-arbore",
       4: "https://gl.wikipedia.org/wiki/Castelo_de_Vilalba",
       5: "https://gl.wikipedia.org/wiki/Guitiriz",
-      6: "https://www.contraminaccion.org/category/conflitos-mineria-galicia/conflitos-terra-cha/"
+      6: "https://museos.xunta.gal/gl/museos/museo-do-castro-viladonga"
     },
     terradecaldelas: {
       1: "https://estreleira.gal/terradecaldelas",
