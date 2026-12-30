@@ -112,6 +112,23 @@ test("keeps the result and resource links on the page even when confetti finishe
   view.unmount();
 });
 
+test.each([
+  ["2026-12-26", "Lugo", "lug/lugo2.jpg", "muralla-romana-de-lugo"],
+  ["2026-04-15", "Terra Chá", "tch/terracha6.jpg", "museo-do-castro-viladonga"],
+])("pairs the %s photograph with the correct comarca and landmark", (date, comarca, file, landmark) => {
+  useGameClock(`${date}T12:00:00Z`);
+  setAccount(null);
+  renderDailyGame();
+  const photo = `/images/comarcas/${file}`;
+  expect(screen.getByAltText("country to guess")).toHaveAttribute("src", photo);
+
+  submitGuess(comarca);
+  expect(screen.getByRole("heading", { name: `Acertaste à 1.ª tentativa! ${comarca}` })).toBeVisible();
+  const link = screen.getByRole("link", { name: "Saber mais sobre a imagem" });
+  expect(link).toHaveAttribute("href", expect.stringContaining(landmark));
+  expect(within(link).getByAltText("")).toHaveAttribute("src", photo);
+});
+
 test("shows recording and map after four misses without opening a dialog", async () => {
   useGameClock("2026-10-24T12:00:00Z");
   setAccount(null);
