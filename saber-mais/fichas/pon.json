@@ -1,0 +1,85 @@
+{
+  "2": {
+    "title": "Os moinhos da Barosa",
+    "category": "Rios",
+    "place": "Barro",
+    "alt": "Vários moinhos ao lado de umha fervença que desce em degraus por umha grande laje.",
+    "heading": "A mesma água podia moer muitas vezes",
+    "text": "Na Barosa os moinhos repartem-se polas duas margens da fervença. A água saía de mover o rodízio de um e ainda tinha força para fazer andar a mó do seguinte.",
+    "detail": "Para dar a cada moinho o seu caudal, os vizinhos abrírom canais na pedra e construírom pequenos açudes. Parte desse trabalho vê-se bem ao subir desde a poça de baixo.",
+    "credit": {
+      "author": "Juan Mejuto",
+      "page": "https://commons.wikimedia.org/wiki/File:Barro-Rio_Barosa,_Galicia_(Spain).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "reading": {
+      "title": "Parque da Natureza do Río Barosa",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Parque_da_Natureza_do_R%C3%ADo_Barosa"
+    }
+  },
+  "3": {
+    "title": "O carvalho de Santa Margarida",
+    "category": "Árvores",
+    "place": "Mourente, Ponte Vedra",
+    "alt": "Tronco muito grosso de um carvalho junto à capela, com casas ao fundo.",
+    "heading": "A idade de um velho vizinho",
+    "text": "Há quem lhe ponha mil anos. Os especialistas calculam bastante menos, perto de meio milénio. Mesmo assim, o carvalho de Santa Margarida é um dos mais velhos que se conservam na Galiza.",
+    "detail": "Em Mourente, a sombra da árvore e o adro da capela servírom de ponto de encontro a geraçons de romeiros. Hoje os ramos mais frágeis precisam de cuidados para nom cederem com o peso.",
+    "reading": {
+      "title": "As medidas do carvalho de Mourente",
+      "publisher": "Deputación de Pontevedra",
+      "url": "https://www.depo.gal/-/especie-vexetal-senlleira-carballo-de-santa-margarida"
+    }
+  },
+  "4": {
+    "title": "As passagens de Combarro",
+    "category": "Arquitetura",
+    "place": "Combarro, Poio",
+    "alt": "Entre duas paredes de pedra vê-se um bote na ria de Ponte Vedra.",
+    "heading": "Para que serviam estas passagens?",
+    "text": "A quem vinha do mar com a pesca convinha-lhe ter o barco perto da casa. Em Combarro, desde a rua que corre paralela à ribeira, abrem-se a cada pouco passagens estreitas que levam diretamente à água.",
+    "detail": "A foto está tirada de umha delas. Do lado de cá, escadas e varandas de pedra. Do outro, o lugar de amarrar o bote.",
+    "reading": {
+      "title": "Como se foi fazendo Combarro",
+      "publisher": "Universidade de Vigo",
+      "url": "https://www.uvigo.gal/universidade/comunicacion/duvi/guia-afonda-orixes-combarro-seu-descubrimento-patrimonio-cultural-galicia"
+    }
+  },
+  "5": {
+    "title": "Combarro desde o mar",
+    "category": "Lugares",
+    "place": "Poio",
+    "alt": "Casas e espigueiros alinhados sobre a pedra na beira da ria, vistos desde a água.",
+    "heading": "Guardar o milho à beira do mar",
+    "text": "As casas chegam quase até à água e, diante delas, há umha fileira de hórreos. Os pés de pedra levantam o celeiro do chao e as fendas das paredes deixam correr o ar entre as espigas.",
+    "detail": "Em Combarro, muitas famílias repartiam o trabalho entre a leira e a ria. Os barcos e os hórreos cabem por isso na mesma fotografia.",
+    "reading": {
+      "title": "Combarro, Poio",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Combarro,_Poio"
+    }
+  },
+  "6": {
+    "title": "As mariscadoras dos Praceres",
+    "category": "Memória social",
+    "place": "Louriçám, Ponte Vedra",
+    "alt": "As chaminés da fábrica de celulose de Louriçám na margem da ria.",
+    "heading": "O banco de marisco que a fábrica ocupou",
+    "text": "Em fevereiro de 1959, as mariscadoras dos Praceres vírom as obras da futura fábrica de celulose avançar sobre a praia onde trabalhavam. Depois de reclamarem junto das autoridades, tentárom parar a dragagem com as próprias maos.",
+    "detail": "Um dia deitárom ao mar a tubagem das obras. Desde a outra margem da ria, em Lourido, pode ver-se quanto espaço da beira-mar acabou por ocupar a fábrica.",
+    "caption": "A fábrica de Louriçám vista desde Lourido, em Poio.",
+    "credit": {
+      "author": "Juan Mejuto",
+      "page": "https://commons.wikimedia.org/wiki/File:Ence_desde_Lourido._Louriz%C3%A1n,_Pontevedra,_Galiza.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "reading": {
+      "title": "A resistência das mariscadoras",
+      "publisher": "Memorias Vivas",
+      "url": "https://memoriasvivas.es/archivos/pri_memoria/resistencia-a-explotacion-da-praia-de-placeres-2"
+    }
+  }
+}

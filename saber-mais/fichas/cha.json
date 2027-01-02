@@ -1,0 +1,84 @@
+{
+  "2": {
+    "title": "O Asma",
+    "category": "Rios",
+    "place": "Chantada",
+    "alt": "Árvores com o pé dentro de água durante umha cheia do rio.",
+    "heading": "O rio que se lê nas placas",
+    "text": "Sam Salvador de Asma, Sam Fiz de Asma… Quem chega a Chantada por estrada pode ler o nome do rio em várias placas antes de ver a água.",
+    "detail": "O Asma nasce em Furco, no concelho de Carvalhedo. Atravessa Chantada e desagua pola margem direita do Minho.",
+    "credit": {
+      "author": "Loischantada",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Asma_cheo_o_seu_paso_por_Chantada_2.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Río Asma",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Asma"
+    }
+  },
+  "3": {
+    "title": "O Foliom de Carros",
+    "category": "Festas",
+    "place": "Chantada",
+    "alt": "Vizinhos representam umha cena de hospedaria sobre um carro iluminado de noite.",
+    "heading": "Umha pensom sobre rodas",
+    "text": "A fachada, as cortinas, o letreiro do hostal e até os hóspedes viajam juntos neste carro. Durante semanas, cada quadrilha de Chantada prepara em segredo umha cena para a noite do Foliom.",
+    "detail": "Quando chega a festa, as juntas de bois ou de vacas puxam das plataformas polas ruas. Em cima delas trabalha-se, discute-se e representa-se a vida de outros tempos.",
+    "reading": {
+      "title": "Os carros e os ofícios de Chantada",
+      "publisher": "Concello de Chantada",
+      "url": "https://www.concellodechantada.org/turismo/descubre/fiestas-ferias-y-eventos/folion-de-carros/?lang=es"
+    }
+  },
+  "4": {
+    "title": "Sam Salvador de Asma",
+    "category": "Románico",
+    "place": "Chantada",
+    "alt": "Edifícios do antigo mosteiro com telhados de telha e um campo em primeiro plano.",
+    "heading": "O Convento de Chantada",
+    "text": "Em Chantada, quando alguém fala do Convento pode estar a indicar o caminho de Sam Salvador de Asma. A poucos passos da vila, o comprido muro da foto esconde as dependências de um antigo mosteiro beneditino.",
+    "detail": "A igreja continua a servir a paróquia. Da obra románica conserva, entre outras peças, a cabeceira e as pequenas figuras de pedra que sustentam o beiral.",
+    "credit": {
+      "author": "Jose Antonio Gil Martínez (FREECAT)",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_San_Salvador_de_Asma.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "A igreja do mosteiro de Asma",
+      "publisher": "Diocese de Lugo",
+      "url": "https://www.diocesisdelugo.org/asma-san-salvador/"
+    }
+  },
+  "5": {
+    "title": "Tabuada",
+    "category": "Lugares",
+    "place": "Chantada",
+    "alt": "Umha rua da vila, com passadeira, casas baixas e varandas viradas para a estrada.",
+    "heading": "Do Faro ao Minho",
+    "text": "A estrada de Lugo para Chantada atravessa a vila de Tabuada. Deixando a rua principal, em poucos quilómetros a paisagem muda muito segundo se tome umha direçom ou outra.",
+    "detail": "Para poente sobe-se às terras altas da serra do Faro. Para nascente descem os caminhos das vinhas até ao Minho, represado aqui polo encoro de Belesar.",
+    "reading": {
+      "title": "Taboada",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Taboada"
+    }
+  },
+  "6": {
+    "title": "O Piloto",
+    "category": "Memória social",
+    "place": "Sam Fiz de Asma, Chantada",
+    "alt": "Pedra com umha dedicatória ao guerrilheiro e a data de 9 de março de 1986.",
+    "heading": "A data da pedra",
+    "text": "A inscriçom é de 1986. Quando os companheiros e amigos colocárom esta lembrança já tinham passado vinte e um anos desde a morte de José Castro Veiga, o Piloto.",
+    "detail": "A Guarda Civil matou-no em março de 1965, perto do encoro de Belesar. Está enterrado em Sam Fiz de Asma. A rede de casas que lhe deu ajuda permitiu-lhe resistir durante anos na clandestinidade.",
+    "reading": {
+      "title": "As casas que acolhiam a guerrilha",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/movementos-sociais/a-guerrilla-galega-reuniase-nas-casas-non-no-monte"
+    }
+  }
+}

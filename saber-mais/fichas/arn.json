@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "À beira do Arnoia",
+    "category": "Rios",
+    "place": "Alhariz",
+    "alt": "Casas de pedra com galerias abertas sobre o rio e árvores refletidas na água.",
+    "heading": "Um rio de moinhos e curtumes",
+    "text": "Na margem do Arnoia, em Alhariz, muitas das casas que hoje se veem entre as árvores fôrom lugares de trabalho. A água movia as pedras dos moinhos e fazia falta em abundáncia para curtir as peles.",
+    "detail": "Na antiga fábrica dos Nogueiras ainda se podem ver os pios onde os couros ficavam de molho. O edifício acolhe o Museu do Couro.",
+    "reading": {
+      "title": "Um passeio polo rio de Alhariz",
+      "publisher": "Concello de Allariz",
+      "url": "https://www.allariz.gal/turismo/visita-allariz/rio-arnoia/"
+    }
+  },
+  "3": {
+    "title": "Os Felos de Maceda",
+    "category": "Entrudo",
+    "place": "Maceda",
+    "alt": "Dous Felos com um pau na mao. Sobre as caretas há um animal num fundo dourado e outro à luz da lua.",
+    "heading": "Que levam os Felos por cima do sorriso?",
+    "text": "Repara na parte pintada de cada máscara. À esquerda há um animal à luz do dia. À direita, outro ergue o focinho cara à lua. Essa parte chama-se <em>mitra</em>.",
+    "detail": "Em Maceda, a mitra é de metal e assenta sobre umha careta de madeira. Nela costumam pintar animais da serra de Sam Mamede. Assim, até no Entrudo se pode reconhecer a serra.",
+    "reading": {
+      "title": "Como se fai a máscara",
+      "publisher": "Felos de Maceda",
+      "url": "https://felosdemaceda.com/mascara/"
+    }
+  },
+  "4": {
+    "title": "Os Banhos de Molga",
+    "category": "Águas termais",
+    "place": "Banhos de Molga",
+    "alt": "Tanque de pedra coberto junto ao rio, com o arco de umha ponte por trás.",
+    "heading": "Água quente à beira do rio",
+    "text": "Em poucos passos passa-se da água fria do Arnoia à que brota quente junto à ponte. Na margem há umha fonte pública e, muito perto, o balneário.",
+    "detail": "Os banhos dérom nome à vila. A chegada dos aquistas, como se chamava a quem vinha tomar as águas, animava as fondas e as casas que alugavam quartos durante a temporada.",
+    "reading": {
+      "title": "A história do balneário",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/25594/2012/09/balneario-de-banos-de-molgas/"
+    }
+  },
+  "5": {
+    "title": "Ninho de Águia",
+    "category": "Olaria",
+    "place": "Junqueira de Espadaneda",
+    "alt": "Telhados de telha vermelha e campos no fundo de um vale arborizado.",
+    "heading": "A cor do barro",
+    "text": "Nos arredores de Ninho de Águia, os oleiros iam buscar o barro com que faziam olas, jarros e caçolas. As peças de cor clara, com um vidrado que lembra o mel, reconhecem-se bem nas feiras.",
+    "detail": "Na aldeia conservam-se os fornos tradicionais. O museu da olaria permite seguir o trabalho desde a preparaçom da argila até à fornada.",
+    "reading": {
+      "title": "Niñodaguia, Xunqueira de Espadanedo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Ni%C3%B1odaguia,_Xunqueira_de_Espadanedo"
+    }
+  },
+  "6": {
+    "title": "A revolta de Alhariz",
+    "category": "Memória social",
+    "place": "Alhariz",
+    "alt": "Fotografia a preto e branco de um cordom de vizinhos diante de um edifício com faixas nas varandas.",
+    "heading": "Começou polo rio",
+    "text": "A 11 de agosto de 1989, um grupo de vizinhos fechou-se na casa do concelho de Alhariz. Queriam acabar com as verteduras que sujavam as águas do Arnoia.",
+    "detail": "O protesto foi crescendo. Houvo assembleias, manifestaçons e umha longa disputa polo governo municipal. Três meses depois mudou a alcaldia. A recuperaçom das margens do rio seria um dos trabalhos dos anos seguintes.",
+    "reading": {
+      "title": "Vozes da revolta de 1989",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/movementos-sociais/25-anos-da-revolta-de-allariz"
+    }
+  }
+}

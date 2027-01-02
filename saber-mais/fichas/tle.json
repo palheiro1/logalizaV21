@@ -1,0 +1,85 @@
+{
+  "2": {
+    "title": "O alto da Veneira",
+    "category": "Serra",
+    "place": "Póvoa de Brolhom",
+    "alt": "Lombas arredondadas cobertas de pasto e mato baixo, com a sombra das nuvens no monte.",
+    "heading": "O teto da Póvoa de Brolhom",
+    "text": "O alto da Veneira ergue-se no limite da Póvoa de Brolhom com o Íncio. Com 1.164 metros, é o ponto mais elevado do concelho. Desde a lomba custa imaginar o fundo plano do vale de Lemos.",
+    "detail": "O nome que se repete nestes montes tem que ver com as veias de mineral. Na Veneira de Roques trabalhou-se durante séculos na extraçom de ferro.",
+    "reading": {
+      "title": "Alto da Veneira",
+      "publisher": "Wikipédia em português",
+      "url": "https://pt.wikipedia.org/wiki/Alto_da_Veneira"
+    }
+  },
+  "3": {
+    "title": "As vinhas da Ribeira Sacra",
+    "category": "Vinha",
+    "place": "Amandi, Sóber",
+    "alt": "Fileiras de videiras acompanhando as curvas dos socalcos numha encosta muito inclinada.",
+    "heading": "O trabalho começa por fazer chao",
+    "text": "Para plantar umha vinha nestas costas do Sil primeiro há que levantar um muro de pedra. Atrás dele junta-se a terra e, conforme a largura do socalco, cabem umha ou várias fileiras de cepas.",
+    "detail": "Na vindima, as caixas cheias têm de subir ou baixar até ao caminho. Em parte das vinhas de Amandi ajudam pequenos carros que correm sobre um carril.",
+    "caption": "Socalcos da Ribeira Sacra.",
+    "reading": {
+      "title": "Um dia de vindima na Ribeira Sacra",
+      "publisher": "G24",
+      "url": "https://www.g24.gal/-/adegas-da-ribeira-sacra-xa-comezaron-a-vendima-estes-dias"
+    }
+  },
+  "4": {
+    "title": "A Ponte Velha de Monforte",
+    "category": "Património",
+    "place": "Monforte de Lemos",
+    "alt": "Arcos da ponte e casas da margem refletidos nas águas calmas do Cabe.",
+    "heading": "Quantos arcos tem a ponte?",
+    "text": "Nos dias em que o Cabe vem manso, o reflexo completa os círculos e parece que se pode passar polo meio deles. A Ponte Velha tem seis arcos, de tamanhos diferentes.",
+    "detail": "Muita gente em Monforte chama-lhe também ponte romana. A obra que hoje vemos deve boa parte da sua forma à reconstruçom de finais do século XVI.",
+    "credit": {
+      "author": "Cándido Correa",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Cabe_DSC_0781.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Ponte Vella de Monforte de Lemos",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Ponte_Vella_de_Monforte_de_Lemos"
+    }
+  },
+  "5": {
+    "title": "As duas margens de Belesar",
+    "category": "Lugares",
+    "place": "Savinhao e Chantada",
+    "alt": "Casas de Belesar nas duas beiras do Minho, com umha ponte no meio e folhas de vinha à frente.",
+    "heading": "Umha aldeia em duas comarcas",
+    "text": "Em Belesar chega-se a casa de alguns vizinhos atravessando a ponte. De um lado do Minho fica Chantada. Do outro, o Savinhao, que no mapa do Logaliza pertence à Terra de Lemos.",
+    "detail": "A resposta do jogo corresponde à margem do Savinhao. Quem pensou em Chantada também reconheceu bem a aldeia. Os socalcos das vinhas continuam de um lado e do outro do rio.",
+    "reading": {
+      "title": "Um passeio por Belesar",
+      "publisher": "Turismo Ribeira Sacra",
+      "url": "https://turismo.ribeirasacra.org/aldea-de-belesar"
+    }
+  },
+  "6": {
+    "title": "A revolta do centeio",
+    "category": "Memória social",
+    "place": "Escairóm, Savinhao",
+    "alt": "Cruzeiro à sombra das árvores junto à igreja de Escairóm.",
+    "heading": "O pam que nom podia sair da vila",
+    "text": "A 2 de maio de 1946, perto de cento e cinquenta mulheres impedírom a saída de mais de quarenta toneladas de centeio armazenado em Escairóm. Pediam que o grám ficasse para abastecer a populaçom do Savinhao.",
+    "detail": "À tarde chegárom mulheres de outras paróquias. Em plena ditadura, centenas de vizinhas saírom à rua para reclamar pam. Na foto vê-se o adro de Escairóm.",
+    "credit": {
+      "author": "Estevoaei",
+      "page": "https://commons.wikimedia.org/wiki/File:Cruceiro_xunto_%C3%A1_igrexa_de_Escair%C3%B3n_(Vilasante,_O_Savi%C3%B1ao)_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "As mulheres do Savinhao em 1946",
+      "publisher": "Memorias Vivas",
+      "url": "https://memoriasvivas.es/archivos/pri_memoria/revolta-contra-a-saida-do-centeo-no-savinao-2"
+    }
+  }
+}

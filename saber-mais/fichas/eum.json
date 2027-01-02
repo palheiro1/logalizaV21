@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "As fragas do Eume",
+    "category": "Paisagem",
+    "place": "Vale do Eume",
+    "alt": "Vista aérea das voltas do encoro entre encostas cobertas de árvores.",
+    "heading": "O rio por cima das copas",
+    "text": "O azul que se alarga entre os montes corresponde ao encoro do Eume. A água represada entrou polas valgadas laterais e foi desenhando esses braços estreitos que se veem desde o ar.",
+    "detail": "Águas abaixo da presa, o rio corre no fundo de um canhom. Nas ladeiras húmidas das fragas crescem carvalhos, castinheiros e fetos que precisam da sombra do bosque.",
+    "reading": {
+      "title": "Fragas do Eume",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Fragas_do_Eume"
+    }
+  },
+  "3": {
+    "title": "A saramaganta",
+    "category": "Anfíbios",
+    "place": "Fragas do Eume",
+    "alt": "Pequeno anfíbio escuro com duas riscas acobreadas e umha cauda comprida enrolada.",
+    "heading": "Mais cauda que corpo",
+    "text": "Na saramaganta, a cauda pode chegar a medir o dobro da cabeça e do tronco juntos. Se um predador a agarra por aí, pode soltar um pedaço e escapar. Com o tempo volta a crescer.",
+    "detail": "Nos regatos das fragas do Eume encontra água fresca e muita humidade. Durante o dia esconde-se entre o musgo, sob pedras ou troncos caídos.",
+    "reading": {
+      "title": "A vida da saramaganta",
+      "publisher": "Sociedade Galega de Historia Natural · PDF",
+      "url": "https://sghn.org/wp-content/uploads/2018/07/Paspallas-59.pdf#page=21"
+    }
+  },
+  "4": {
+    "title": "Santa Maria de Monfero",
+    "category": "Património",
+    "place": "Monfero",
+    "alt": "Igreja de fachada aos quadrados com quatro grandes colunas e umha torre.",
+    "heading": "Um tabuleiro na fachada",
+    "text": "O desenho que se vê por trás das colunas consegue-se alternando duas pedras. Aos blocos claros de granito os canteiros juntárom outros escuros, de lousa. De longe, a frente da igreja de Monfero parece um tabuleiro de xadrez.",
+    "detail": "A comunidade cisterciense instalou-se aqui na Idade Média. A fachada barroca veio muito depois, no século XVII.",
+    "reading": {
+      "title": "Um passeio polo mosteiro",
+      "publisher": "Turismo de Galicia",
+      "url": "https://www.turismo.gal/recurso/-/detalle/19958/santa-maria-de-monfero?langId=gl_ES&ctre=33&tp=8"
+    }
+  },
+  "5": {
+    "title": "O lago das Pontes",
+    "category": "Lugares",
+    "place": "As Pontes de Garcia Rodríguez",
+    "alt": "Um grande lago de contorno irregular entre a vila, estradas e terrenos recuperados.",
+    "heading": "Onde agora se vai à praia",
+    "text": "Durante décadas, as escavadoras tirárom daqui o lignito que alimentava a central térmica das Pontes. Ao acabar a extraçom ficou umha imensa mina a céu aberto junto da vila.",
+    "detail": "O buraco encheu-se pouco a pouco com água da chuva, dos regatos e do próprio Eume. Na margem mais próxima das casas há hoje umha praia de areia.",
+    "reading": {
+      "title": "As Pontes de García Rodríguez",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/As_Pontes_de_Garc%C3%ADa_Rodr%C3%ADguez"
+    }
+  },
+  "6": {
+    "title": "Pancho",
+    "category": "Memória social",
+    "place": "Ombre, Pontedeume",
+    "alt": "Retrato a preto e branco de Francisco Martínez Leira com camisa branca e gravata.",
+    "heading": "Do estaleiro ao monte",
+    "text": "Francisco Martínez Leira, Pancho, nasceu na Bufarda, em Ombre. Trabalhava nos estaleiros de Bazán, em Ferrol, quando participou na greve do azeite e do açúcar. Em 1948 passou à guerrilha antifranquista.",
+    "detail": "Chegou a dirigir a IV Agrupaçom do Exército Guerrilheiro da Galiza. Morreu no último dia de 1954 na Medinha, na mesma paróquia onde nascera.",
+    "reading": {
+      "title": "Francisco Martínez Leira",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_Leira"
+    }
+  }
+}

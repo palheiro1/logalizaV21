@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Poço do Inferno",
+    "category": "Rios",
+    "place": "A Caniça e Crescente",
+    "alt": "Umha ponte pequena de pedra entre as árvores, com o rio a passar por baixo de um único arco.",
+    "heading": "O Ribadil debaixo das folhas",
+    "text": "O caminho cruza o rio por umha ponte de pedra tam coberta de musgo que custa distinguir o arco entre os troncos. Por aqui o Ribadil passa encaixado no fundo de umha fraga.",
+    "detail": "Perto da ponte, a água cai de um degrau na rocha e junta-se numha poça funda. É o Poço do Inferno. O rio ainda há de descer até ao Minho.",
+    "reading": {
+      "title": "A passagem sobre o Ribadil",
+      "publisher": "Concello de Crecente",
+      "url": "https://www.concellocrecente.es/detalle-turismo/pozo-do-inferno-e-ponte-peonil-sobre-o-rio-ribadil.htm"
+    }
+  },
+  "3": {
+    "title": "A lampreia do Minho",
+    "category": "Pesca",
+    "place": "Arvo",
+    "alt": "Vista debaixo da água de umha rede de pesca junto de um pescador.",
+    "heading": "Um peixe que sobe contra a corrente",
+    "text": "A lampreia passa parte da vida no mar e volta ao rio para desovar. Na subida do Minho, aproveita a boca em forma de ventosa para se prender às pedras e descansar da força da água.",
+    "detail": "Em Arvo, os pescadores colocam as redes entre os muros das pesqueiras. As passagens estreitas por onde entra a lampreia chamam-se boqueiras.",
+    "reading": {
+      "title": "Lamprea",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Lamprea"
+    }
+  },
+  "4": {
+    "title": "Santa Maria da Franqueira",
+    "category": "Património",
+    "place": "A Caniça",
+    "alt": "Pequenas figuras de pedra talhadas nos capitéis da portada da igreja.",
+    "heading": "Quando as paróquias se visitam",
+    "text": "À Franqueira, no alto da Paradanta, sobem nas Pascuilhas as imagens das paróquias vizinhas. Ao encontrarem-se polo caminho, os portadores inclinam as andas para que os santos se saúdem.",
+    "detail": "Na chegada ao santuário, vale a pena olhar para os lados da porta. À altura das primeiras pedras do arco aparecem as pequenas figuras da foto.",
+    "reading": {
+      "title": "O santuário da Franqueira",
+      "publisher": "Turismo de Galicia",
+      "url": "https://www.turismo.gal/recurso/-/detalle/4717/igrexa-monacal-de-santa-maria-da-franqueira?langId=gl_ES&ctre=31&tp=8"
+    }
+  },
+  "5": {
+    "title": "A Caniça",
+    "category": "Lugares",
+    "place": "Paradanta",
+    "alt": "Vista de umha vila estendida ao longo da estrada entre campos e montes baixos.",
+    "heading": "Um alto no caminho para Vigo",
+    "text": "Durante geraçons, quem viajava de Ourense a Vigo conhecia bem a subida à Caniça. Na vila paravam os carros, os autocarros e depois os automobilistas. À beira da estrada multiplicárom-se as casas de comidas.",
+    "detail": "Daquelas paragens ficou umha associaçom que ainda se fai fora da comarca. Para muita gente, dizer a Caniça é lembrar umha sande de presunto.",
+    "reading": {
+      "title": "A Caniza",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/A_Ca%C3%B1iza"
+    }
+  },
+  "6": {
+    "title": "O salto de Sela",
+    "category": "Memória social",
+    "place": "Sela, Arvo",
+    "alt": "Projeçom de umha fotografia com umha faixa de oposiçom à barragem de Sela.",
+    "heading": "Duas margens contra a mesma barragem",
+    "text": "O projeto de represar o Minho em Sela punha debaixo de água terras de Arvo, Crescente e as Neves. Na outra margem também se perderiam campos e pesqueiras de Melgaço e Monçom.",
+    "detail": "As populaçons organizárom-se dos dous lados da raia. A faixa que aparece na imagem está escrita em português. A barragem nunca chegou a levantar-se.",
+    "reading": {
+      "title": "O documentário «O Salto»",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/acontece/o-salto-cando-a-mobilizacion-social-de-galicia-e-portugal-paralizou-o-encoro-de-sela"
+    }
+  }
+}

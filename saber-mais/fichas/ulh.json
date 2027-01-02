@@ -1,0 +1,75 @@
+{
+  "2": {
+    "title": "O monte Farelo",
+    "category": "Serra",
+    "place": "Antas de Ulha",
+    "alt": "Um caminho entre penedos e tojos em flor domina umha extensa paisagem de leiras.",
+    "heading": "De que lado do Farelo estamos?",
+    "text": "Se subires ao Farelo desde Sam Martinho de Amarante, em Antas de Ulha, chegas ao cume pola banda da Ulhoa. Se o figeres desde Ventosa, em Agolada, vens do Deça.",
+    "detail": "Os vizinhos de um lado e do outro sabem o que costuma passar quando as nuvens tapam o alto dos seus 951 metros. Há vários ditos na comarca que anunciam assim a chuva.",
+    "credit": {
+      "author": "Rocío Bulnes"
+    },
+    "reading": {
+      "title": "Monte Farelo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Monte_Farelo"
+    }
+  },
+  "3": {
+    "title": "A santolina de Melide",
+    "category": "Flora",
+    "place": "Serra do Careom, Palas de Rei",
+    "alt": "Pequenas cabeças amarelas e redondas ao alto de talos finos.",
+    "heading": "Melide ou Palas de Rei?",
+    "text": "As duas respostas têm fundamento. A planta chama-se Santolina melidensis e a sua área conhecida reparte-se entre Sam Tisso, na Terra de Melide, e Palas de Rei, na Ulhoa.",
+    "detail": "O que a prende a este lugar é o solo formado sobre serpentinitas. Poucas plantas se dam bem nestas rochas. A santolina das bolinhas amarelas é umha delas.",
+    "reading": {
+      "title": "As plantas do Careom",
+      "publisher": "Sociedade Galega de Historia Natural · PDF",
+      "url": "https://sghn.org/wp-content/uploads/2018/07/Paspallas-59.pdf#page=12"
+    }
+  },
+  "4": {
+    "title": "O castelo de Pambre",
+    "category": "Património",
+    "place": "Palas de Rei",
+    "alt": "Umha grande torre quadrada cercada por outras mais baixas, no meio das árvores.",
+    "heading": "A torre do meio",
+    "text": "Do alto da torre de menagem vigiava-se a passagem do rio Pambre. À sua volta há um recinto com quatro torres menores, umha em cada esquina, e ainda outra muralha por fora.",
+    "detail": "A fortaleza dos Ulhoa conservou quase inteira a silhueta medieval. Dentro dos muros havia lugar até para a igreja de Sam Pedro, que serviu a paróquia de Pambre.",
+    "reading": {
+      "title": "Castelo de Pambre",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_de_Pambre"
+    }
+  },
+  "5": {
+    "title": "Monterroso",
+    "category": "Lugares",
+    "place": "A Ulhoa",
+    "alt": "Vista aérea da vila, com umha avenida larga e um edifício de cobertura curva ao fundo.",
+    "heading": "O dia em que a vila fica pequena",
+    "text": "O primeiro de novembro em Monterroso é dia de feira. Desde muito cedo há quem venha com gado, com queijos ou com sacos de castanhas. Outros chegam para fechar negócio ou para jantar o polvo.",
+    "detail": "A Feira de Santos ocupa boa parte das ruas da vila. Numha comarca de exploraçons de leite, o trato do gado segue a ser um dos motivos para acudir.",
+    "reading": {
+      "title": "Monterroso",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Monterroso"
+    }
+  },
+  "6": {
+    "title": "A manifestaçom de Palas de Rei",
+    "category": "Território",
+    "place": "Palas de Rei",
+    "alt": "Umha pessoa com umha grande caveira diante das faixas de umha manifestaçom.",
+    "heading": "Por que se falava da ria em Palas?",
+    "text": "Em maio de 2024, as ruas de Palas de Rei enchêrom-se de gente contrária ao projeto de umha fábrica de celulose de Altri. Entre as faixas da foto há umha que fala da ria.",
+    "detail": "É a de Arouça. O projeto previa captar água do Ulha e devolver ao rio os efluentes depurados. A preocupaçom polo efeito dessas descargas juntou gente da costa e do interior.",
+    "reading": {
+      "title": "A marcha contra a fábrica de celulose",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/manifestacion-historica-palas-rei-macrocelulosa-altri/20240526130132198701.html"
+    }
+  }
+}

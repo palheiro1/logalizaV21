@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "Os areais da Costa da Vela",
+    "category": "Costa",
+    "place": "Cangas",
+    "alt": "Um arco de areia branca e água azul com dunas e monte até à ponta da península.",
+    "heading": "Dous lados do mesmo cabo",
+    "text": "Na ponta do Morraço, as praias de Barra, Vinho e Nerga olham para a ria de Vigo. Desde o ar vê-se bem como a areia continua terra dentro entre as árvores.",
+    "detail": "Basta passar cabo Home para a costa mudar de feitio. Na banda que enfrenta o mar aberto há umha sucessom de altos cantis, com o monte do Facho por cima.",
+    "reading": {
+      "title": "Costa da Vela",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Costa_da_Vela"
+    }
+  },
+  "3": {
+    "title": "Madamas e galáns de Cobres",
+    "category": "Entrudo",
+    "place": "Vila Boa",
+    "alt": "Dançantes com chapéus cobertos de flores e fitas ao lado de um músico com saxofone.",
+    "heading": "Dançar com o chapéu direito",
+    "text": "Olhando para os chapéus das madamas de Cobres, percebe-se logo onde vai boa parte do trabalho de preparar o Entrudo. Sobre a base prendem-se flores, pequenas figuras e fitas de todas as cores.",
+    "detail": "Com esse peso na cabeça, as madamas e os galáns percorrem as aldeias de Santa Cristina e Santo Adram. Param diante das casas para dançar ao som da música.",
+    "reading": {
+      "title": "As personagens do Entrudo",
+      "publisher": "Entroido de Cobres",
+      "url": "https://entroidodecobres.com/"
+    }
+  },
+  "4": {
+    "title": "As salinas do Ulhó",
+    "category": "Ofícios",
+    "place": "Vila Boa",
+    "alt": "Duas figuras caminham polo longo muro que atravessa a água da enseada.",
+    "heading": "Um muro para prender a maré",
+    "text": "Na enchente deixava-se entrar a água da ria de Vigo. Depois fechavam-se as comportas e o sol e o vento iam evaporando a água. A salmoira passava para tanques menores até o sal começar a cristalizar.",
+    "detail": "O caminho que as duas pessoas seguem na foto é o dique das antigas salinas. No Ulhó chegou a aproveitar-se também a força da maré para moer.",
+    "reading": {
+      "title": "Um roteiro polas salinas",
+      "publisher": "Concello de Vilaboa",
+      "url": "https://vilaboa.gal/as-salinas-do-ullo/"
+    }
+  },
+  "5": {
+    "title": "Bueu",
+    "category": "Lugares",
+    "place": "Ria de Ponte Vedra",
+    "alt": "Vista aérea da frente marítima de Bueu, com barcos fundeados e casas pola encosta acima.",
+    "heading": "Umha ilha também fai parte da vila",
+    "text": "Da frente marítima de Bueu saem os barcos para a ilha de Ons. Mesmo depois de atravessar boa parte da ria de Ponte Vedra, quem desembarca no Curro continua no concelho de Bueu.",
+    "detail": "No cais da vila, a antiga fábrica de conservas Massó acolhe hoje um museu. Guarda desde utensílios das trabalhadoras da conserva até livros antigos de navegaçom.",
+    "reading": {
+      "title": "Bueu",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Bueu"
+    }
+  },
+  "6": {
+    "title": "A empacadora de Vila Boa",
+    "category": "Memória social",
+    "place": "Vila Boa",
+    "alt": "Vizinhos e agentes da Guarda Civil frente a frente durante umha mobilizaçom.",
+    "heading": "Que se ia fazer com o lixo?",
+    "text": "Em 1997, a decisom de instalar em Vila Boa umha planta para compactar resíduos antes do transporte encontrou a oposiçom de boa parte da vizinhança. As imagens dos confrontos com a Guarda Civil chegárom aos telejornais.",
+    "detail": "Vinte anos depois, umha equipa voltou à vila para gravar um documentário. Desta vez contárom a história as pessoas que participárom na protesta.",
+    "reading": {
+      "title": "A mobilizaçom da vizinhança em documentário",
+      "publisher": "Pontevedra Viva",
+      "url": "https://www.pontevedraviva.com/es/general/la-lucha-contra-la-empacadora-vuelve-a-vilaboa-en-forma-de-documental_287464_102_amp.html"
+    }
+  }
+}

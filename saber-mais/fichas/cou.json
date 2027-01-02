@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O Lor",
+    "category": "Rios",
+    "place": "Serra do Courel",
+    "alt": "O rio corre à sombra de árvores entre duas encostas muito inclinadas.",
+    "heading": "O caminho da água no Courel",
+    "text": "Para ir de Seoane a Folgoso, a estrada segue de perto o vale do Lor. Às vezes o rio vê-se mesmo ali abaixo. Noutras voltas desaparece debaixo das copas dos amieiros.",
+    "detail": "No seu caminho para o sul vai recebendo a água das devesas e dos soutos do Courel. Encontra o Sil perto de Augas Mestas, um nome que conta o que ali acontece.",
+    "reading": {
+      "title": "Río Lor",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Lor"
+    }
+  },
+  "3": {
+    "title": "As orquídeas do Courel",
+    "category": "Flora",
+    "place": "Serra do Courel",
+    "alt": "Espigas de flores cor de púrpura num prado de montanha.",
+    "heading": "Há que se agachar para ver a flor",
+    "text": "O que de longe parece umha só espiga roxa som dezenas de pequenas flores. Em cada umha, umha pétala maior, o labelo, oferece um lugar onde os insetos podem pousar.",
+    "detail": "No Courel, os afloramentos de pedra calcária favorecem a presença de várias espécies de orquídeas. Para as encontrar vale a pena olhar também para os prados de sega.",
+    "reading": {
+      "title": "Guia das orquídeas do Courel",
+      "publisher": "IBADER · PDF",
+      "url": "https://vivindocourel.es/wp-content/uploads/2025/09/2018_MonogIBADER_orqu-1354.pdf#page=14"
+    }
+  },
+  "4": {
+    "title": "O túnel de Montefurado",
+    "category": "Engenharia",
+    "place": "Quiroga",
+    "alt": "Um rio de água escura atravessa umha abertura cavada no penedo.",
+    "heading": "Por que se meteu o Sil por um túnel?",
+    "text": "O rio dava umha volta comprida à montanha. Os romanos furárom a rocha polo ponto mais estreito e desviárom a água por ali. Assim pudérom procurar ouro nas areias e nos cascalhos do leito antigo.",
+    "detail": "O Sil continua a passar polo atalho. Visto de cima, o grande meandro abandonado permite medir o tamanho da obra.",
+    "reading": {
+      "title": "Como se desviou o curso do Sil",
+      "publisher": "GCiencia",
+      "url": "https://www.gciencia.com/destinos/montefurado-tunel-rio-sil/"
+    }
+  },
+  "5": {
+    "title": "Quiroga",
+    "category": "Lugares",
+    "place": "Vale do Sil",
+    "alt": "Casario da vila de Quiroga, com campos e vinhas a subirem pola encosta.",
+    "heading": "A oliveira também é galega",
+    "text": "No fundo deste vale do Sil, abrigado polos montes, maduram uvas e também azeitonas. Durante geraçons, as famílias de Quiroga levavam a colheita aos lagares para tirar o azeite.",
+    "detail": "Na aldeia de Bendilhó conserva-se um moinho de azeite. Ali pode ver-se como a grande mó de pedra esmaga a azeitona antes de a pasta ir à prensa.",
+    "reading": {
+      "title": "Quiroga",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Quiroga"
+    }
+  },
+  "6": {
+    "title": "Uxío Novoneyra",
+    "category": "Literatura",
+    "place": "Parada do Courel",
+    "alt": "Caldeiros de ferro pendurados de cadeias por cima da lareira.",
+    "heading": "À beira da lareira",
+    "text": "A cadeia de ferro que segura o caldeiro sobre o lume chama-se gramalheira. Esta pendura na cozinha da Casa da Fonte, em Parada do Courel, onde nasceu Uxío Novoneyra em 1930.",
+    "detail": "Para seguir os poemas de «Os eidos» quase se pode sair da casa com o livro na mao. O poeta vai chamando polo nome os montes, os regatos e as aldeias que se veem desde Parada.",
+    "credit": {
+      "author": "Estevoaei",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_Museo_de_Ux%C3%ADo_Novoneyra_-_lareira_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Vida e obra de Uxío Novoneyra",
+      "publisher": "Real Academia Galega",
+      "url": "https://academia.gal/letras-galegas/2010/uxio-novoneyra"
+    }
+  }
+}

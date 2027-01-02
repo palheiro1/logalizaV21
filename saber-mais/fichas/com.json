@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O Pico Sacro",
+    "category": "Montanha",
+    "place": "Boqueixom",
+    "alt": "Um pico de perfil triangular emerge de um mar de nuvens em branco e preto.",
+    "heading": "O monte que se vê antes de chegar",
+    "text": "Quem se aproxima de Compostela polo vale do Ulha reconhece de longe este bico. Um filom de quartzo, mais resistente à erosom que as rochas da contorna, ajudou a dar-lhe a forma que se vê na foto.",
+    "detail": "Por dentro, o Pico Sacro tem covas. À entrada de umha delas situou a tradiçom o palácio da rainha Lupa.",
+    "reading": {
+      "title": "As lendas do Pico Sacro",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/leyendas-e-historias-del-pico-sacro/"
+    }
+  },
+  "3": {
+    "title": "Os Generais do Ulha",
+    "category": "Entrudo",
+    "place": "Vale do Ulha",
+    "alt": "Dous generais frente a frente, com chapéus de plumas de muitas cores e galons dourados.",
+    "heading": "A batalha fai-se em verso",
+    "text": "Um general corta o passo ao outro. Começam a discutir e, de resposta em resposta, repassam os assuntos mais falados do ano. A estes encontros do Entrudo do Ulha chama-se altos ou atranques.",
+    "detail": "Em Vedra, Boqueixom e noutras terras das duas margens, os generais percorrem as paróquias a cavalo. Para além das plumas, faz-lhes falta umha boa memória.",
+    "reading": {
+      "title": "Por onde andam os Generais do Ulha?",
+      "publisher": "Xenerais da Ulla",
+      "url": "https://xeneraisdaulla.gal/localizacion/"
+    }
+  },
+  "4": {
+    "title": "A ponte de Gundiám",
+    "category": "Engenharia",
+    "place": "Vedra e A Estrada",
+    "alt": "A névoa enquadra o grande arco central de um viaduto ferroviário.",
+    "heading": "O comboio por cima do Ulha",
+    "text": "No passo de Sam Joám da Cova, o Ulha abre caminho entre duas paredes de quartzo. Para levar o comboio de Ourense a Compostela levantou-se de umha beira à outra o grande arco da foto.",
+    "detail": "Hoje há dous viadutos em Gundiám. Do lado de Vedra fica a comarca de Compostela e, passando para a Estrada, entra-se em Taveirós.",
+    "reading": {
+      "title": "Duas pontes para o caminho de ferro",
+      "publisher": "GCiencia",
+      "url": "https://www.gciencia.com/destinos/as-pontes-sobre-o-ulla-en-gundian-arte-por-duplicado-para-salvar-unha-xeoloxia-singular/"
+    }
+  },
+  "5": {
+    "title": "A Ponte Maceira",
+    "category": "Lugares",
+    "place": "Ames e Negreira",
+    "alt": "Ponte de pedra sobre o Tambre, com as casas da aldeia na outra margem.",
+    "heading": "Que muda ao atravessares a ponte?",
+    "text": "De um lado do Tambre estás em Ames. Do outro, em Negreira. Mudas de concelho, mas no mapa do Logaliza continuas na mesma comarca, a de Compostela.",
+    "detail": "Repara em como a calçada sobe até ao meio do rio. Além dos cinco arcos principais, a ponte tem outros dous mais pequenos para deixar passar a água nas enchentes.",
+    "reading": {
+      "title": "Os arcos e o Caminho de Fisterra",
+      "publisher": "Concello de Ames",
+      "url": "https://www.concellodeames.gal/gl/ames/patrimonio-popular-e-artistico/aquitectura-civil/ponte-maceira-parroquia-de-agron"
+    }
+  },
+  "6": {
+    "title": "O banquete de Conjo",
+    "category": "História",
+    "place": "Santiago de Compostela",
+    "alt": "Pintura de um grupo de homens à volta de umha mesa comprida debaixo das árvores.",
+    "heading": "Quem serviu o jantar?",
+    "text": "A 2 de março de 1856, estudantes de Compostela convidárom a gente dos ofícios a comer na carvalheira de Conjo. Os próprios estudantes servírom a mesa. Numha sociedade em que cada um tinha o seu lugar bem marcado, a troca de papéis levantou alvoroço.",
+    "detail": "Aos brindes, os jovens Eduardo Pondal e Aurélio Aguirre lérom versos em defesa da liberdade e da igualdade.",
+    "credit": {
+      "author": "Jorjum",
+      "page": "https://commons.wikimedia.org/wiki/File:Banquete_de_Conxo_-_Mural.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Banquete de Conxo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Banquete_de_Conxo"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O rio Íbias",
+    "category": "Rios",
+    "place": "Vale do Íbias",
+    "alt": "Umha ponte estreita atravessa as águas verdes de um vale fundo, com casas na outra margem.",
+    "heading": "Onde se juntam o Íbias e o Návia",
+    "text": "O Íbias nasce nas montanhas do ocidente asturiano. Depois de passar por Santo Antolim, vai à procura do Návia entre encostas onde mal há espaço para um caminho.",
+    "detail": "No trecho final nota-se já o efeito da barragem de Salime. A água entra nos vales laterais e alarga o encontro dos dous rios, junto ao concelho de Negueira de Moniz.",
+    "reading": {
+      "title": "Río Ibias",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Ibias"
+    }
+  },
+  "3": {
+    "title": "As vinhas de Íbias",
+    "category": "Vinha",
+    "place": "Vale do Íbias",
+    "alt": "Cepas baixas sem folha numha encosta de pedra, com névoa entre os montes.",
+    "heading": "Vinho nos montes asturianos",
+    "text": "Há encostas de Íbias com tantas horas de sol e tam abrigadas do vento que nelas a uva amadurece bem. Na fotografia, tirada com as cepas em repouso, vê-se a inclinaçom da leira e a pouca terra que cobre a pedra.",
+    "detail": "Umha das castes brancas que se conservam no vale é o verdim. Ainda se fai vinho com ela em Íbias.",
+    "reading": {
+      "title": "As castes de uva do vale",
+      "publisher": "Bodega Viña Cuedo",
+      "url": "https://www.bodegavc.es/gl/a-vina-en-ibias/"
+    }
+  },
+  "4": {
+    "title": "Umha palhoça em Santo Antolim",
+    "category": "Arquitetura",
+    "place": "Santo Antolim de Íbias",
+    "alt": "Construçom circular de pedra com um telhado cónico de palha que desce até à porta.",
+    "heading": "Como se fecha um telhado redondo?",
+    "text": "As camadas de palha sobem em círculos cada vez mais pequenos. No cimo ficam apertadas e rematadas de maneira que a chuva escorra pola parte de fora.",
+    "detail": "A palhoça de Santo Antolim é umha reconstruçom aberta a visitas. Permite ver por dentro como se repartia o espaço entre a lareira, o lugar de dormir e a corte. Também há palhoças nos Ancares.",
+    "reading": {
+      "title": "O centro de interpretaçom da palhoça",
+      "publisher": "Museos de Asturias",
+      "url": "https://www.museosasturias.com/museos/c/2/i/41151463/centro-de-interpretacion-de-la-palloza-de-ibias"
+    }
+  },
+  "5": {
+    "title": "Santo Antolim de Íbias",
+    "category": "Lugares",
+    "place": "Íbias",
+    "alt": "Vista de um pequeno núcleo de casas de lousa entre leiras, caminhos e montes.",
+    "heading": "A vila no fundo do vale",
+    "text": "Nalguns pontos da estrada para Santo Antolim, vêem-se ao mesmo tempo o destino e as muitas curvas que faltam para lá chegar. A capital do concelho de Íbias assenta numha aberta do vale, ao pé do rio.",
+    "detail": "Perto das casas ficam as hortas. Mais acima, nos terrenos soalheiros, ainda se reconhecem os socalcos onde se plantava a vinha.",
+    "reading": {
+      "title": "Santo Antolín de Ibias, Ibias",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Santo_Antol%C3%ADn_de_Ibias,_Ibias"
+    }
+  },
+  "6": {
+    "title": "Sabela Labranha Barrero",
+    "category": "Pessoas",
+    "place": "Raízes familiares em Íbias",
+    "alt": "Sabela Labranha sorri, apoiada num tronco entre as folhas das árvores.",
+    "heading": "De onde vinha o galego de Sabela?",
+    "text": "A família materna de Sabela Labranha tinha raízes em Íbias e em Návia de Suarna, de um lado e do outro dos montes que separam as Astúrias da Galiza.",
+    "detail": "Foi em Barcelona que a filóloga desenvolveu boa parte da sua vida profissional. Deu aulas de galego na universidade e investigou os sons da língua, em particular as consoantes fricativas.",
+    "reading": {
+      "title": "O trabalho de Sabela Labranha",
+      "publisher": "Álbum de Galicia",
+      "url": "https://consellodacultura.gal/album-de-galicia/detalle.php?persoa=29805"
+    }
+  }
+}

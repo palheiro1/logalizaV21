@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "A praia dos Cristais",
+    "category": "Costa",
+    "place": "Laje",
+    "alt": "Pequenos fragmentos de vidro verde, branco e castanho cobrem a beira de umha cala.",
+    "heading": "O que fica de umha garrafa",
+    "text": "As pedrinhas de cores que cobrem esta praia de Laje som pedaços de vidro. Vinham de umha lixeira próxima. O mar foi batendo com eles nas rochas até lhes gastar as arestas e dar ao vidro esse aspeto baço.",
+    "detail": "Cada pessoa que leva um punhado para a casa deixa a praia um pouco mais vazia. A lixeira já fechou.",
+    "reading": {
+      "title": "Por que há cada vez menos vidros?",
+      "publisher": "GCiencia",
+      "url": "https://www.gciencia.com/perspectivas/rouban-vidrios-na-praia-dos-cristais-cando-se-acaben-non-se-poderan-reponer/"
+    }
+  },
+  "3": {
+    "title": "A procissom do mar",
+    "category": "Festas",
+    "place": "Malpica",
+    "alt": "Barcos engalanados e pequenas embarcaçons atravessam o mar lado a lado.",
+    "heading": "Quando a procissom sai do porto",
+    "text": "Em Malpica, nas Festas do Mar, a Virgem do Carmo embarca. Acompanhada pola frota de pesca, fai por mar um percurso que a gente em terra segue desde a costa.",
+    "detail": "Um dos momentos mais sentidos da viagem é a homenagem aos marinheiros que nom voltárom. Sobre a água ficam as flores que levavam as famílias a bordo.",
+    "reading": {
+      "title": "As Festas do Mar em Malpica",
+      "publisher": "Concello de Malpica",
+      "url": "https://www.concellomalpica.com/turismo/gl/festas/festas-do-mar/"
+    }
+  },
+  "4": {
+    "title": "O porto de Malpica",
+    "category": "Pesca",
+    "place": "Malpica",
+    "alt": "Pequenos pesqueiros junto do edifício da lota, refletidos em águas abrigadas.",
+    "heading": "A que horas chega o peixe?",
+    "text": "Para ver a lota com movimento há que saber a que hora voltam os barcos. Em Malpica boa parte da frota é de baixura. Sai trabalhar perto da costa e traz o peixe fresco para vender em terra.",
+    "detail": "A distância entre o cais e a sala de venda mede-se em poucos passos. Ali as caixas mudam de maos na poxa.",
+    "reading": {
+      "title": "O porto e os ofícios da ribeira",
+      "publisher": "Concello de Malpica",
+      "url": "https://www.concellomalpica.com/turismo/gl/a-vila/porto/"
+    }
+  },
+  "5": {
+    "title": "Bunho",
+    "category": "Olaria",
+    "place": "Malpica",
+    "alt": "Estrada por entre casas de fachadas vermelhas, amarelas e brancas.",
+    "heading": "Umha rua de oleiros",
+    "text": "A pouca distância do porto de Malpica está Bunho. Havia casas onde a roda, o barro e as peças a secar ocupavam boa parte do espaço da família. A louça para cozinhar e guardar alimentos saía daqui para as feiras da contorna.",
+    "detail": "No Forno do Forte conservam-se a casa, o obradoiro e o forno que partilhavam vários oleiros.",
+    "reading": {
+      "title": "Buño, Malpica de Bergantiños",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Bu%C3%B1o,_Malpica_de_Berganti%C3%B1os"
+    }
+  },
+  "6": {
+    "title": "A luita por Baldaio",
+    "category": "Memória social",
+    "place": "Carvalho",
+    "alt": "Multidom com bandeiras e faixas espremida entre as casas de umha rua.",
+    "heading": "De quem era a areia?",
+    "text": "Umha concessom para criar peixe e marisco acabou por deixar a vizinhança de Baldaio sem livre acesso a umha parte da marisma. Durante anos saírom da praia camions carregados de areia.",
+    "detail": "Em 1977, a reclamaçom chegou com força às ruas de Carvalho. Reclamava-se o uso público do areal e o direito das mariscadoras a voltar a trabalhar ali.",
+    "reading": {
+      "title": "A recuperaçom do areal",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/baldaio-loita-moi-custosa-mais-mereceu-pena/20200507230147097177.html"
+    }
+  }
+}

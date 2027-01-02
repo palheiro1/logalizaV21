@@ -1,3 +1,4 @@
+import { AVAILABLE_IMAGE_NUMBERS } from "../domain/photoClues";
 import { DateTime } from "luxon";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import seedrandom from "seedrandom";
@@ -142,11 +143,6 @@ export function getImageRotation(dayString: string) {
   const imageScale = 1 / (Math.cos(radianAngle) * Math.sqrt(2));
   return { randomAngle, imageScale };
 }
-
-// Removed old seeded random image selector (now using global pool)
-
-// Image numbers available for primary game
-const AVAILABLE_IMAGE_NUMBERS = [2, 3, 4, 5, 6];
 
 function shuffleArray<T>(arr: T[], seed: string): T[] {
   const a = [...arr];

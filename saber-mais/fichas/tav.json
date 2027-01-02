@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Ulha em Taveirós",
+    "category": "Rios",
+    "place": "A Estrada",
+    "alt": "Umha pessoa sentada na margem olha para umha corrente de água entre árvores.",
+    "heading": "A outra margem já é Compostela",
+    "text": "No norte do concelho da Estrada, durante muitos quilómetros basta cruzar o Ulha para mudar de comarca. Do outro lado ficam, entre outras, terras de Vedra e de Teio.",
+    "detail": "Os caminhos principais procuravam um sítio bom para passar a água. Junto às pontes medrárom núcleos como Pontevea, onde a velha ponte de pedra ainda serve a quem atravessa a pé.",
+    "reading": {
+      "title": "Río Ulla",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Ulla"
+    }
+  },
+  "3": {
+    "title": "A Rapa das Bestas",
+    "category": "Tradiçons",
+    "place": "Sabucedo, A Estrada",
+    "alt": "Vista vertical do curro, com as bestas na arena e as bancadas cheias.",
+    "heading": "O que se passa no meio do curro?",
+    "text": "No monte de Sabucedo, as bestas andam soltas grande parte do ano. Quando chega a Rapa, a gente da aldeia sobe a juntá-las e acompanha a baixada da greia até ao curro.",
+    "detail": "Ali entram os aloitadores e aloitadoras. Entre várias pessoas sujeitam cada animal com as maos para lhe cortar as crinas e a cauda e verificar como está de saúde.",
+    "reading": {
+      "title": "A rapa em Sabucedo",
+      "publisher": "Rapa das Bestas",
+      "url": "https://rapadasbestas.gal/"
+    }
+  },
+  "4": {
+    "title": "O observatório de Forcarei",
+    "category": "Ciência",
+    "place": "Forcarei",
+    "alt": "Umha cúpula branca e o arco da Via Láctea sobre um horizonte escuro.",
+    "heading": "Por onde olha o telescópio?",
+    "text": "A cúpula que se vê à esquerda pode abrir umha fenda e rodar até deixar o céu livre na direçom para onde aponta o telescópio. Assim o resto do equipamento fica abrigado.",
+    "detail": "A pouca luz das redondezas é umha vantagem para o observatório de Forcarei. Numha noite limpa, a faixa clara da Via Láctea distingue-se mesmo a olho nu.",
+    "reading": {
+      "title": "O céu de Forcarei",
+      "publisher": "Concello de Forcarei",
+      "url": "https://forcarei.gal/observatorio-astronomico/"
+    }
+  },
+  "5": {
+    "title": "A Estrada",
+    "category": "Lugares",
+    "place": "Taveirós",
+    "alt": "Postal antigo com pessoas a pé num cruzamento de ruas largas e casas com galerias.",
+    "heading": "Umha vila à volta de um cruzamento",
+    "text": "No lugar onde se cruzavam os caminhos que iam de Santiago para a Terra de Montes e de Ponte Vedra para o Deça foi medrando um núcleo de feiras e comércio. O nome da Estrada ficou.",
+    "detail": "A rua larga da fotografia ainda deixa ver bem essa funçom de passagem. Nas casas dos lados, os baixos abriam diretamente para o caminho.",
+    "reading": {
+      "title": "A Estrada",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/A_Estrada"
+    }
+  },
+  "6": {
+    "title": "Manuel García Barros",
+    "category": "Literatura",
+    "place": "Berres, A Estrada",
+    "alt": "Retrato de Manuel García Barros de chapeu escuro na capa de um livro verde.",
+    "heading": "Quem assinava Ken Keirades?",
+    "text": "«Quem queirades», se o lermos em voz alta. Com esse nome assinava Manuel García Barros as «Rexoubas» no jornal estradense El Emigrado. Nas colunas tomava de mira os caciques da contorna.",
+    "detail": "Foi mestre na paróquia de Rubim. Das lembranças da infância em Berres tirou boa parte do material do seu romance «As aventuras de Alberte Quiñoi».",
+    "reading": {
+      "title": "O autor que assinava Ken Keirades",
+      "publisher": "Biblioteca Virtual Galega",
+      "url": "https://bvg.udc.es/ficha_autor.jsp?id=ManGarc%ED&alias=Ken+Keirades&solapa=biografia"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "2": {
+    "title": "Monte Louro",
+    "category": "Paisagem",
+    "place": "Muros",
+    "alt": "Os dous cumes de um monte erguem-se à beira do mar por cima de umha camada de névoa.",
+    "heading": "A silhueta da entrada da ria",
+    "text": "O Monte Louro tem dous altos separados por umha pequena depressom. Desde a outra banda da ria de Muros e Noia, essa linha dupla permite reconhecê-lo mesmo quando a névoa tapa a praia.",
+    "detail": "Pola parte de terra fica a lagoa de Xalfas. Umha barreira de dunas separa a sua água do mar de Area Maior.",
+    "credit": {
+      "author": "Gonzalo Quian Moreno",
+      "page": "https://commons.wikimedia.org/wiki/File:Monte_Louro_e_praia_de_Area_Maior.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "Monte Louro, Louro, Muros",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Monte_Louro,_Louro,_Muros"
+    }
+  },
+  "3": {
+    "title": "A buceta Mar de Muros",
+    "category": "Embarcaçons",
+    "place": "Muros",
+    "alt": "Barco branco de madeira com umha vela quadrangular, tripulado por um homem diante do cais.",
+    "heading": "Proa ou popa?",
+    "text": "A buceta tem as duas pontas muito parecidas. É umha embarcaçom estreita e ligeira, fácil de mover a remos. Aqui o tripulante aproveita o vento com umha vela de relinga.",
+    "detail": "Se ampliares a foto podes ler o nome pintado no casco. A Mar de Muros foi construída em 2009, por ocasiom do encontro de embarcaçons tradicionais celebrado na vila.",
+    "reading": {
+      "title": "Três barcos de Muros e as suas histórias",
+      "publisher": "Que Pasa na Costa",
+      "url": "https://www.quepasanacosta.gal/concellos/muros/barcos-muradans-inscritos-fin-censo-embarcacions-tradicionais-barcos-historicos-galicia/20221025094404140449.html"
+    }
+  },
+  "4": {
+    "title": "As papeleiras do Vilacova",
+    "category": "Património industrial",
+    "place": "Lousame",
+    "alt": "Sucessom de arcos de pedra entre árvores e muros de umha fábrica abandonada.",
+    "heading": "Papel feito de trapos",
+    "text": "Na ribeira do Vilacova havia fábricas onde se fazia papel a partir de trapos velhos. A água servia para lavar as fibras e para mover os maços que as desfaziam até ficarem reduzidas a pasta.",
+    "detail": "Entre as árvores ainda se encontram canais, grandes salas sem telhado e arcadas como as da fotografia.",
+    "credit": {
+      "author": "Teto de Dios"
+    },
+    "reading": {
+      "title": "As fábricas de papel do vale",
+      "publisher": "Historia de Galicia",
+      "url": "https://historiadegalicia.gal/2022/07/vilacoba-o-val-no-que-se-esconden-antigas-fabricas-de-papel/"
+    }
+  },
+  "5": {
+    "title": "A Serra de Outes",
+    "category": "Lugares",
+    "place": "Outes",
+    "alt": "Casas brancas no fundo de um vale, com prados e um grande edifício comprido na frente.",
+    "heading": "Onde acaba o rio e começa a ria",
+    "text": "O Tins passa pola Serra, a capital do concelho de Outes, antes de chegar à enseada do Engano. A pouca distância dali desemboca também o Tambre.",
+    "detail": "Nos lugares da beira da ria houvo umha concentraçom extraordinária de carpintarias de ribeira. Nas rampas de madeira de Outes construírom-se muitos dos barcos que trabalhavam nas rias galegas.",
+    "credit": {
+      "author": "Ostiudo",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Serra_de_Outes,_Outes.png",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "Outes",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Outes"
+    }
+  },
+  "6": {
+    "title": "A coluna de Sam Fins",
+    "category": "Memória social",
+    "place": "Lousame",
+    "alt": "Retrato a preto e branco de um numeroso grupo de trabalhadores mineiros.",
+    "heading": "Os camions dos mineiros",
+    "text": "Em julho de 1936, ao chegar a notícia do golpe militar, perto de duzentos mineiros de Sam Fins organizárom umha coluna para defender a República. Reforçárom camions e autocarros e carregárom neles explosivos da mina.",
+    "detail": "Saírom de Lousame em direçom à Corunha. Ao longo do caminho fôrom-se juntando outros trabalhadores para fazer frente aos militares sublevados.",
+    "reading": {
+      "title": "A memória dos mineiros de Sam Fins",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/recuperar-memoria-200-mineiros-da-columna-sanfins/20161027143443052329.html"
+    }
+  }
+}

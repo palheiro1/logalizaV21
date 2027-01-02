@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O esteiro do Minho",
+    "category": "Paisagem",
+    "place": "A Guarda",
+    "alt": "O Minho alarga-se entre bancos de areia e ilhas antes de sair ao Atlântico.",
+    "heading": "O mar também sobe polo rio",
+    "text": "Desde o monte de Santa Tegra vê-se bem como o Minho se abre ao chegar à Guarda. Defronte fica Caminha. No meio aparecem ilhas de areia que mudam de tamanho ao longo do dia.",
+    "detail": "Com a maré cheia, a água salgada avança polo leito do rio. Quando baixa, ficam à vista os bancos de lama onde as aves procuram comida.",
+    "reading": {
+      "title": "As duas margens do esteiro",
+      "publisher": "Faia",
+      "url": "https://faia.gl/o-esteiro-do-mino-a-rede-natura-galego-portuguesa-3/"
+    }
+  },
+  "3": {
+    "title": "As Festas do Monte",
+    "category": "Festas",
+    "place": "A Guarda",
+    "alt": "Multidom reunida na encosta de Santa Tegra, entre bandeiras e fumo de cores.",
+    "heading": "A subida a Santa Tegra",
+    "text": "Na Guarda, basta dizer «o Monte». Em agosto, as bandas marinheiras sobem a Santa Tegra ao som dos bombos e das caixas. Cada grupo leva as suas cores e os seus estandartes.",
+    "detail": "A gente reparte-se pola encosta para o jantar de festa. À tarde há que descer outra vez à vila, agora com a música e a dança da grande foliada.",
+    "reading": {
+      "title": "As festas e as bandas marinheiras",
+      "publisher": "Concello da Guarda",
+      "url": "https://www.aguarda.es/events/festas-do-monte-de-interese-turistico/"
+    }
+  },
+  "4": {
+    "title": "O mosteiro de Oia",
+    "category": "Património",
+    "place": "Oia",
+    "alt": "Arcos e nervuras da abóbada de pedra sobre a passagem para a igreja.",
+    "heading": "O mar atrás da parede",
+    "text": "À vista deste interior de pedra, custa adivinhar o que há do outro lado dos muros. Em Oia, o Atlântico bate a poucos metros do mosteiro.",
+    "detail": "Os monges cistercienses aproveitárom também a maré. Na enseada conserva-se a camboa, um muro baixo de pedras que deixava entrar o peixe com a enchente e dificultava a saída quando vazava o mar.",
+    "reading": {
+      "title": "Por dentro do mosteiro",
+      "publisher": "Real Mosteiro de Oia",
+      "url": "https://www.mosteirodeoia.com/gl/"
+    }
+  },
+  "5": {
+    "title": "O Arrabal de Oia",
+    "category": "Lugares",
+    "place": "Oia",
+    "alt": "Dous peregrinos de mochila caminham entre muros em direçom ao casario e ao mosteiro.",
+    "heading": "A rua entre o monte e o mar",
+    "text": "No Arrabal, as casas apertam-se entre a serra da Groba e o oceano. À frente dos caminhantes já se vê o mosteiro à volta do qual cresceu este núcleo, hoje capital do concelho de Oia.",
+    "detail": "Por aqui passa o Caminho Português da Costa. Quem vem desde a Guarda tem o mar à esquerda durante boa parte da etapa para Baiona.",
+    "reading": {
+      "title": "Oia",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Oia"
+    }
+  },
+  "6": {
+    "title": "Os mártires de Sobredo",
+    "category": "Memória social",
+    "place": "Guilharei, Tui",
+    "alt": "Monumento de pedra com coroas de flores ao pé.",
+    "heading": "O preço de deixar de pagar o foro",
+    "text": "Um foro obrigava a entregar cada ano umha parte do que dava a terra. Em Sobredo, quando as autoridades fôrom embargar os bens de um vizinho que se negara a pagar, acudírom lavradores de toda a contorna.",
+    "detail": "Era 28 de novembro de 1922. A Guarda Civil disparou e matou três pessoas. O monumento recorda Cándida Rodríguez, Joaquín Besada e Venancio González.",
+    "reading": {
+      "title": "Mártires de Sobredo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/M%C3%A1rtires_de_Sobredo"
+    }
+  }
+}

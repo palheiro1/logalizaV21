@@ -1,0 +1,73 @@
+{
+  "2": {
+    "title": "As Médulas",
+    "category": "Paisagem",
+    "place": "Carucedo",
+    "alt": "Agulhas e paredes de terra vermelha entre castinheiros verdes.",
+    "heading": "A montanha que falta",
+    "text": "Entre um pináculo vermelho e o seguinte havia montanha. Os romanos desfizérom boa parte dela para tirar o ouro que vinha misturado com as terras e os seixos.",
+    "detail": "Para o conseguir, levárom água até aqui por canais abertos ao longo de dezenas de quilómetros. Hoje as galerias da mina abrem-se por cima das copas dos castinheiros.",
+    "reading": {
+      "title": "As Médulas",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/As_M%C3%A9dulas"
+    }
+  },
+  "3": {
+    "title": "O botelo do Berzo",
+    "category": "Cozinha",
+    "place": "Berzo",
+    "alt": "Embutido grosso e irregular, de cor avermelhada, com um selo preso ao atilho.",
+    "heading": "Um enchido com osso",
+    "text": "Ao cortar umha rodela de chouriço, a faca vai direita. No botelo é fácil dar com umha costela. Na matança reservam-se pedaços de carne com osso, adubam-se com sal, alho e pemento e metem-se na tripa grossa do porco.",
+    "detail": "Depois do fumeiro, toca cozê-lo devagar. As batatas e a berça tomam o sabor do caldo.",
+    "reading": {
+      "title": "Botelo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Botelo"
+    }
+  },
+  "4": {
+    "title": "As palhoças de Campo da Água",
+    "category": "Arquitetura",
+    "place": "Vila Franca do Berzo",
+    "alt": "Conjunto de palhoças com telhados muito inclinados atrás de umha cerca de madeira.",
+    "heading": "Casas para subir com o gado",
+    "text": "As famílias de Airada Pedra subiam com os animais aos pastos de Campo da Água durante a boa estaçom. Lá em cima precisavam de casa, de corte e de sítio para guardar a erva seca.",
+    "detail": "Ainda hoje há cobertas de colmo nesta parte dos Ancares bercianos. A palha chega quase ao chao e protege da chuva a parte alta dos muros.",
+    "reading": {
+      "title": "A perda das palhoças no Berzo",
+      "publisher": "Historia de Galicia",
+      "url": "https://historiadegalicia.gal/2020/03/a-fronteira-entre-galicia-e-bierzo-perde-outra-palloza-nun-dos-conxuntos-mais-excepcionais-dos-ancares/"
+    }
+  },
+  "5": {
+    "title": "A Veiga de Valcarce",
+    "category": "Lugares",
+    "place": "Berzo",
+    "alt": "Casas de telhado escuro encaixadas no fundo de um vale estreito e verde.",
+    "heading": "Antes da subida ao Zebreiro",
+    "text": "Para quem vem de Vila Franca polo Caminho Francês, a Veiga de Valcarce é umha das últimas paragens no fundo do vale. A estrada, o caminho e as casas disputam o pouco espaço plano que deixa o rio.",
+    "detail": "No alto, o castelo de Sarracim permite ver por onde se entrava e saía deste corredor entre montanhas.",
+    "reading": {
+      "title": "A Veiga de Valcarce",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/A_Veiga_de_Valcarce"
+    }
+  },
+  "6": {
+    "title": "As mulheres da mina",
+    "category": "Ofícios",
+    "place": "Almagarinhos, Igüenha",
+    "alt": "Quatro trabalhadoras em volta de um balde de transporte de carvom, numha fotografia antiga.",
+    "heading": "O carvom viajava polo ar",
+    "text": "Em Almagarinhos, os baldes carregados de carvom penduravam de um cabo que os levava até ao caminho de ferro de Branhelas. O trajeto media uns seis quilómetros.",
+    "detail": "Libertad Aurora Suárez entrou a trabalhar na linha antes de cumprir dezasseis anos. Muitos anos depois, Libertad lembrava que trabalhavam de sol a sol e que só lhes davam meia hora para jantar.",
+    "caption": "Mulheres da linha de baldes de carvom.",
+    "reading": {
+      "title": "O testemunho de Libertad Aurora",
+      "publisher": "Luzes",
+      "url": "https://luzes.gal/05/07/2022/seccions-da-revista-luzes/reportaxes/libertad-aurora-e-as-mulleres-da-mina/"
+    }
+  }
+}

@@ -1,3 +1,5 @@
+// Historical destinations, retained for source and photo comparisons only.
+// The daily game uses photoClues.ts and the readings in saber-mais/fichas/.
 /** @type {Record<string, Record<number, string>>} */
 const listagemLigazons = {
   ancares: {

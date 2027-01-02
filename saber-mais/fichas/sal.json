@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Areoso",
+    "category": "Ilhas",
+    "place": "Ilha de Arouça",
+    "alt": "Vista aérea de um ilhote com umha língua de areia branca e água pouco funda.",
+    "heading": "A areia que tapa e destapa a história",
+    "text": "No Areoso, os temporais deslocam tanta areia que às vezes deixam à vista pedras colocadas por maos humanas há milhares de anos. No ilhote conservam-se restos de mámoas e de ocupaçons pré-históricas.",
+    "detail": "A duna é também lugar de cria de aves. Por isso, em parte do ano, o número de pessoas que pode desembarcar está limitado.",
+    "reading": {
+      "title": "A arqueologia do ilhote",
+      "publisher": "Cultura de Galicia",
+      "url": "https://www.cultura.gal/gl/nova/34991"
+    }
+  },
+  "3": {
+    "title": "O Carmo em Cambados",
+    "category": "Festas",
+    "place": "Ria de Arouça",
+    "alt": "Barcos de pesca engalanados e pequenas lanchas acompanham umha procissom no mar.",
+    "heading": "O porto sai à ria",
+    "text": "As bandeiras penduradas dos mastros ajudam a distinguir um dia de festa de umha saída à pesca. No bairro marinheiro de Sam Tomé, em Cambados, a gente prepara os barcos para acompanhar a Virgem do Carmo.",
+    "detail": "A imagem deixa o andor para seguir viagem a bordo. À volta do pesqueiro que a leva juntam-se lanchas, barcos de bateia e outras embarcaçons da Arouça.",
+    "reading": {
+      "title": "A procissom do Carmo por terra e por mar",
+      "publisher": "Diario de Arousa",
+      "url": "https://diariodearousa.elidealgallego.com/o-salnes/2026-07-19/cambados-acompana-a-la-patrona-de-los-marineros-por-tierra-y-mar-en-una-procesion-multitudinaria-868934.html"
+    }
+  },
+  "4": {
+    "title": "A telheira de Seixinhos",
+    "category": "Ofícios",
+    "place": "Dena, Meanho",
+    "alt": "Umha chaminé de tijolo ergue-se junto de um caminho à beira da água.",
+    "heading": "Por que se faziam telhas no litoral?",
+    "text": "Nas terras da beira da ria havia barro para moldar as peças e um caminho barato para as fazer chegar longe. As telhas e os tijolos podiam embarcar quase à saída do forno.",
+    "detail": "Em Seixinhos, na paróquia de Dena, ficou de pé o forno da antiga telheira. A chaminé de tijolo vê-se desde o passeio que acompanha a margem.",
+    "reading": {
+      "title": "Dos barreiros ao forno",
+      "publisher": "Mancomunidade do Salnés",
+      "url": "https://osalnes.com/gl/recurso/telleira-de-seixinos"
+    }
+  },
+  "5": {
+    "title": "Ribadúmia",
+    "category": "Lugares",
+    "place": "Salnês",
+    "alt": "Vista aérea de umha igreja com campanário, o cemitério junto à nave e vinhas em redor.",
+    "heading": "Há vinho tinto na terra do alvarinho",
+    "text": "Polo vale baixo do Úmia, as vinhas entram até ao pé das casas e dos adros. O Salnês é conhecido polo vinho branco, mas em Barrantes, no concelho de Ribadúmia, há outra tradiçom.",
+    "detail": "O tinto de Barrantes é tam escuro que deixa a sua marca na cunca branca. A vila dedica-lhe umha festa própria no mês de junho.",
+    "reading": {
+      "title": "Ribadumia",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Ribadumia"
+    }
+  },
+  "6": {
+    "title": "Nieves Fariza",
+    "category": "Pessoas",
+    "place": "Cambados",
+    "alt": "Fotografia antiga de Nieves Fariza Alonso de casaco escuro diante das casas e do mar.",
+    "heading": "Por que lhe chamavam a Desenterramortos?",
+    "text": "Nieves Fariza Alonso nasceu em Cambados em 1911. Foi mestra e sindicalista. Defendeu as viúvas dos trabalhadores que morriam de silicose depois de abrir os túneis do caminho de ferro.",
+    "detail": "Para conseguirem a pensom havia que provar a causa da morte. A insistência de Nieves em que se figessem as exumaçons necessárias valeu-lhe aquele alcume.",
+    "reading": {
+      "title": "A vida de Nieves Fariza Alonso",
+      "publisher": "Álbum de Galicia",
+      "url": "https://consellodacultura.gal/album-de-galicia/detalle.php?persoa=1319"
+    }
+  }
+}

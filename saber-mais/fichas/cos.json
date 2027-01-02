@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O cabo Tourinham",
+    "category": "Costa",
+    "place": "Mogia",
+    "alt": "Dous edifícios brancos com faróis de alturas diferentes sobre um cabo rochoso ao solpor.",
+    "heading": "Ainda um pouco mais a oeste",
+    "text": "Se procurares no mapa o ponto mais ocidental da Galiza, o dedo terá de subir de Fisterra até ao concelho de Mogia. Tourinham entra um pouco mais no Atlântico.",
+    "detail": "No cabo ainda se veem os dous faróis. A torre baixa, pegada à casa dos faroleiros, é a mais antiga. Ao lado ergue-se a torre cilíndrica que tomou o seu lugar.",
+    "reading": {
+      "title": "Cabo Touriñán",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Cabo_Touri%C3%B1%C3%A1n"
+    }
+  },
+  "3": {
+    "title": "A embiguinha das dunas",
+    "category": "Flora",
+    "place": "Costa da Morte",
+    "alt": "Umha planta rasteira de flores brancas diminutas cresce diretamente na areia.",
+    "heading": "Flores à altura dos sapatos",
+    "text": "É fácil passar sobre ela sem a ver. A embiguinha galega medra rente à areia e abre na primavera umhas flores brancas de poucos milímetros. Completa o seu ciclo de vida num só ano.",
+    "detail": "Conhecem-se poucas populaçons desta planta, todas no litoral corunhês. Um dos lugares onde se pode encontrar é o sistema de dunas de Treze, em Camarinhas.",
+    "reading": {
+      "title": "Como reconhecer a planta nas dunas",
+      "publisher": "O Camiño dos Faros",
+      "url": "https://www.caminodosfaros.com/medioambiente/flora/omphalodes-littoralis-subsp-gallaecica/"
+    }
+  },
+  "4": {
+    "title": "A casa do concelho de Sas",
+    "category": "Arquitetura",
+    "place": "Sas",
+    "alt": "Edifício simétrico com três arcos de entrada e um corpo mais alto em cada extremo.",
+    "heading": "Onde vimos já esta fachada?",
+    "text": "Um corpo comprido, três arcos no rés do chao e duas torres a fechar as pontas. Na casa do concelho de Sas repete-se o desenho de um dos paços mais conhecidos da Costa da Morte.",
+    "detail": "O modelo fica no próprio concelho. Som as Torres do Alho, perto de Baio. Ali o que hoje se vê como umha só fachada foi-se construindo em várias etapas.",
+    "reading": {
+      "title": "A história do edifício municipal",
+      "publisher": "Concello de Zas · PDF",
+      "url": "https://concellodezas.gal/wp-content/uploads/2022/11/historia_oficial_do_concello_de_Zas_IV_parte.pdf#page=8"
+    }
+  },
+  "5": {
+    "title": "Santa Comba",
+    "category": "Lugares",
+    "place": "Terras do Jalhas",
+    "alt": "Vista de umha rua comprida com varandas, prédios altos e carros estacionados.",
+    "heading": "Umha vila no alto da chaira",
+    "text": "À saída de Santa Comba, as ruas de prédios dam passo a umha sucessom de prados, campos de milho e exploraçons de gado de leite. A vila é o lugar de feira e de compras de boa parte da contorna.",
+    "detail": "O rio que dá nome às terras do Jalhas atravessa o concelho. Muito mais abaixo acabará por cair ao mar na fervença do Éçaro.",
+    "reading": {
+      "title": "Santa Comba",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Santa_Comba"
+    }
+  },
+  "6": {
+    "title": "A revolta de Bainhas",
+    "category": "Memória social",
+    "place": "Vimianço",
+    "alt": "Fachada da igreja de Bainhas com umha pequena janela sobre a porta.",
+    "heading": "O que sabemos de julho de 1873?",
+    "text": "A igreja da fotografia é a de Bainhas, em Vimianço. Para saber o que se passou nesta paróquia em julho de 1873 temos, entre outras fontes, os relatos que os jornais publicárom nos dias seguintes.",
+    "detail": "O motivo da revolta era o cobro dos impostos. Juntara-se gente de várias paróquias. A Guarda Civil disparou e as crónicas daqueles dias falárom de doze mortos.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Igrexa_de_Santo_Anto%C3%AD%C3%B1o_de_Ba%C3%AD%C3%B1as,_Vimianzo.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "A repressom de julho de 1873",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/revolta-popular-esquecida-que-rematou-12-asasinatos-vimianzo/20220705082044147025.html"
+    }
+  }
+}

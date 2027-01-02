@@ -1,0 +1,83 @@
+{
+  "2": {
+    "title": "O Tera ao pé da Póvoa",
+    "category": "Rios",
+    "place": "Póvoa de Seabra",
+    "alt": "Um açude atravessa o Tera. Na outra margem, umha fileira de árvores e casas pola encosta acima.",
+    "heading": "Umha praia longe do mar",
+    "text": "Ao pé da Póvoa de Seabra, a gente estende a toalha junto do Tera. O açude abranda a corrente e, no verao, este trecho de rio transforma-se em praia.",
+    "detail": "Antes de passar pola vila, o Tera já entrou e saiu do lago de Seabra. Depois ainda tem um longo caminho até se juntar ao Esla e, por ele, ao Douro.",
+    "credit": {
+      "author": "M.Peinado",
+      "page": "https://commons.wikimedia.org/wiki/File:007388_-_Puebla_de_Sanabria_(8720539197).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "As praias fluviais do Tera",
+      "publisher": "Turismo de Zamora · PDF",
+      "url": "https://turismoenzamora.es/wp-content/uploads/2024/05/catalogo-playas-zamora-1.pdf#page=21"
+    }
+  },
+  "3": {
+    "title": "A gaita de Seabra",
+    "category": "Música",
+    "place": "Seabra",
+    "alt": "Gaita de fole castanho, com um longo ronco claro e um cordom de borlas vermelhas.",
+    "heading": "As notas que nom há no piano",
+    "text": "Há gaitas que se distinguem de longe polo tamanho ou polo número de roncos. Para reconhecer a de Seabra convém ouvi-la. Algumas notas ficam entre as alturas a que o piano nos habituou.",
+    "detail": "É umha gaita de som aberto, capaz de acompanhar o canto ao ar livre. Os gaiteiros da comarca conservárom também um jeito próprio de afinar o ponteiro.",
+    "reading": {
+      "title": "A gaita do acervo do Museu de Lugo",
+      "publisher": "Deputación de Lugo",
+      "url": "https://cultura.deputacionlugo.gal/es/centrad/coleccion_instrumentos/formacion/gaita_sabranesa"
+    }
+  },
+  "4": {
+    "title": "O castelo dos condes de Benavente",
+    "category": "Património",
+    "place": "Póvoa de Seabra",
+    "alt": "Dous cubelos redondos ladeiam a entrada da fortaleza de pedra.",
+    "heading": "Umha torre dentro de outra muralha",
+    "text": "Na entrada do castelo, os cubelos redondos quase escondem a porta. Por cima deles assoma umha torre quadrada muito mais alta, a de menagem, conhecida na Póvoa como o Macho.",
+    "detail": "A fortaleza dos condes de Benavente domina o encontro dos rios Tera e Castro. Lá de cima veem-se os telhados de lousa da vila e boa parte do vale.",
+    "reading": {
+      "title": "Castelo dos Condes de Benavente",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_dos_Condes_de_Benavente"
+    }
+  },
+  "5": {
+    "title": "Porto de Seabra",
+    "category": "Lugares",
+    "place": "Alto Bibei",
+    "alt": "Casas de cobertura escura agrupadas no fundo de um vale entre montanhas quase sem árvores.",
+    "heading": "Um Porto a mais de mil metros",
+    "text": "Para chegar a Porto desde a Galiza a estrada sobe desde a Veiga e atravessa a serra. A aldeia fica na cabeceira do Bibei, rodeada de montanhas que no inverno podem ficar dias cobertas de neve.",
+    "detail": "Apesar de pertencer à província de Samora, Porto conserva umha fala galega própria. A gente da terra chama-lhe portexo.",
+    "credit": {
+      "author": "Atribuída a Portodesanabria",
+      "page": "https://commons.wikimedia.org/wiki/File:Porto_desde_el_otro_lao.JPG",
+      "license": "Domínio público"
+    },
+    "reading": {
+      "title": "Porto, Zamora",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Porto,_Zamora"
+    }
+  },
+  "6": {
+    "title": "Os carrilanos",
+    "category": "Ofícios",
+    "place": "Luviám e o Padornelo",
+    "alt": "Operários ao lado de vagons e travessas durante a construçom da linha do caminho de ferro.",
+    "heading": "Um túnel aberto a pulso",
+    "text": "Aos homens que abrírom os túneis da linha entre a Póvoa de Seabra e Ourense chamárom-lhes carrilanos. No Padornelo a obra atravessou quase seis quilómetros de montanha.",
+    "detail": "O pó que levantavam as perfuradoras entrou nos pulmons de muitos trabalhadores. A silicose continuou a fazer vítimas muito depois de os primeiros comboios passarem pola linha, inaugurada em 1957.",
+    "reading": {
+      "title": "Os trabalhadores da linha de Seabra",
+      "publisher": "Turismo de Sanabria",
+      "url": "https://www.turismosanabria.es/reportajes/carrilanos"
+    }
+  }
+}

@@ -1,0 +1,371 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #152f31;
+  --green: #006451;
+  --line: #d5ded8;
+  --soft: #516961;
+  --paper: #fcfcf8;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 16px/1.53 system-ui, sans-serif;
+  background: var(--paper);
+}
+main,
+header {
+  width: min(1090px, 92%);
+  margin: auto;
+}
+header,
+header div,
+.loc,
+.source {
+  display: flex;
+  align-items: center;
+}
+header {
+  justify-content: space-between;
+  padding: 21px 0;
+  border-bottom: 1px solid var(--line);
+  gap: 10px;
+}
+header div {
+  gap: 16px;
+}
+.logo {
+  font-size: clamp(1.13rem, 2.4vw, 1.58rem);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  font-weight: 900;
+  color: #142c2c;
+}
+.logo b {
+  color: #ef4444;
+  font-weight: inherit;
+}
+.section {
+  border-left: 1px solid #becbc5;
+  padding-left: 16px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.light {
+  font-size: 0.84rem;
+  color: var(--soft);
+}
+button,
+a {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button {
+  border: none;
+  background: none;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #227fbc;
+  outline-offset: 3px;
+}
+
+article {
+  display: grid;
+  grid-template-columns: 1.13fr 1fr;
+  grid-template-areas: "picture head" "picture copy";
+  column-gap: clamp(26px, 4.2vw, 62px);
+  align-items: start;
+  grid-template-rows: auto 1fr;
+  padding: clamp(28px, 4vw, 50px) 0;
+}
+figure {
+  margin: 0;
+  grid-area: picture;
+  align-self: center;
+}
+.zoom {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: auto;
+  position: relative;
+  cursor: zoom-in;
+}
+#photograph {
+  display: block;
+  max-height: min(76vh, 660px);
+  max-width: 100%;
+  margin: auto;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px #19322512;
+}
+.zoom span,
+.close {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #102827c9;
+  color: white;
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+}
+.zoom:hover span,
+.close:hover {
+  background: #063c35;
+}
+figcaption {
+  font-size: 0.78rem;
+  color: var(--soft);
+  margin-top: 8px;
+}
+.loc {
+  grid-area: head;
+  justify-content: space-between;
+  gap: 12px;
+}
+#geo {
+  flex: none;
+  width: clamp(74px, 8.5vw, 110px);
+  height: auto;
+  overflow: visible;
+}
+#geo path {
+  fill: #c4d6ce;
+  stroke: var(--paper);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+#geo .current {
+  fill: #c3322f;
+  stroke: #8e2522;
+  stroke-width: 5px;
+}
+#cat {
+  color: var(--green);
+  font-size: 0.73rem;
+  font-weight: 750;
+  line-height: 1.4;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(1.94rem, 3.55vw, 2.88rem);
+  font-weight: 780;
+  line-height: 1.06;
+  letter-spacing: -0.044em;
+  margin: 7px 0 11px;
+  text-wrap: balance;
+}
+.place {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 7px;
+  line-height: 1.35;
+  font-size: 0.95rem;
+  color: var(--soft);
+  font-weight: 500;
+  align-items: center;
+}
+.place strong {
+  color: var(--green);
+  font-weight: 700;
+}
+.copy {
+  grid-area: copy;
+}
+h2 {
+  font-size: clamp(1.13rem, 1.7vw, 1.39rem);
+  letter-spacing: -0.026em;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 26px 0 9px;
+  text-wrap: balance;
+}
+p {
+  margin: 0 0 0.72em;
+  font-size: clamp(1rem, 1.25vw, 1.07rem);
+  line-height: 1.58;
+  text-wrap: pretty;
+}
+.source {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  padding: 14px 0 0;
+  gap: 12px;
+  color: var(--green);
+  font-size: 0.98rem;
+  justify-content: space-between;
+}
+.source small {
+  display: block;
+  color: var(--soft);
+  font-size: 0.82rem;
+  margin-top: 1px;
+}
+.source svg {
+  flex: none;
+}
+.source:hover b {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+dialog {
+  background: transparent;
+  color: white;
+  padding: 0;
+  border: 0;
+  max-width: 100vw;
+  max-height: 100dvh;
+}
+dialog::backdrop {
+  background: #071d1df5;
+}
+dialog img {
+  max-width: 98vw;
+  max-height: 96vh;
+  max-height: 96dvh;
+  display: block;
+  margin: auto;
+  cursor: zoom-out;
+}
+.close {
+  font-size: 1.55rem;
+  line-height: 1;
+  position: fixed;
+  right: 14px;
+  top: 14px;
+  border: 1px solid #ffffff99;
+}
+@media (min-width: 761px) and (max-width: 940px) {
+  article {
+    grid-template-columns: 1fr 1.12fr;
+  }
+  h1 {
+    font-size: 1.95rem;
+  }
+  #geo {
+    width: 80px;
+  }
+}
+@media (max-width: 760px) {
+  header,
+  main {
+    width: min(93%, 535px);
+  }
+  header {
+    padding: 15px 0;
+  }
+  article {
+    display: block;
+    padding: 22px 0 27px;
+  }
+  .loc {
+    margin-bottom: 16px;
+  }
+  #geo {
+    width: 85px;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 6.6vw, 2.35rem);
+  }
+  h2 {
+    margin-top: 20px;
+  }
+  #photograph {
+    border-radius: 12px;
+  }
+  .light {
+    font-size: 0.79rem;
+  }
+  .place {
+    font-size: 0.89rem;
+  }
+  .section {
+    font-size: 0.94rem;
+  }
+}
+@media (max-width: 429px) {
+  header,
+  main {
+    width: calc(100% - 34px);
+  }
+  header div {
+    gap: 10px;
+  }
+  .section {
+    padding-left: 10px;
+    font-size: 0.88rem;
+  }
+  .light {
+    font-size: 0.77rem;
+  }
+  #geo {
+    width: 72px;
+  }
+  .place {
+    display: block;
+  }
+  .place span {
+    display: block;
+  }
+  #point {
+    display: none;
+  }
+  .zoom span {
+    bottom: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+  }
+  .loc {
+    gap: 7px;
+  }
+  article {
+    padding-top: 17px;
+  }
+}
+
+.light:hover,
+figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+figcaption a {
+  color: var(--green);
+}
+.loc > div,
+.copy,
+figure {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 359px) {
+  #geo {
+    width: 65px;
+  }
+  header div {
+    gap: 7px;
+  }
+  .section {
+    padding-left: 7px;
+  }
+  .light {
+    max-width: 65px;
+    text-align: right;
+  }
+}

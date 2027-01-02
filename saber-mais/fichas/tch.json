@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Pedregal de Irímia",
+    "category": "Paisagem",
+    "place": "Meira",
+    "alt": "Entre as pedras e a erva da serra de Meira assoma um pequeno fio de água.",
+    "heading": "Onde se esconde o Minho?",
+    "text": "Procura a água na parte de baixo da foto. Na serra de Meira, antes de o veres, já podes ouvir o Minho. A água corre por entre os grandes blocos de pedra que cobrem a ladeira.",
+    "detail": "Ao pé do Pedregal, as pedras deixam ver um regato. Daqui à foz, o Minho vai recebendo a água de muitos outros rios. Quando chega ao Atlântico, já separa a Guarda de Caminha.",
+    "reading": {
+      "title": "O nascimento e as lendas do Minho",
+      "publisher": "Concello de Meira",
+      "url": "https://concellodemeira.com/pedregal-de-irimia/"
+    }
+  },
+  "3": {
+    "title": "O carvalho de Luxís",
+    "category": "Árvores",
+    "place": "Paços, Castro do Rei",
+    "alt": "Um tronco muito largo divide-se num leque de pernadas sobre um muro baixo.",
+    "heading": "Um teto de ramos",
+    "text": "A pouca altura do chao, o tronco reparte-se num feixe de pernadas. Vistas de baixo, cada umha delas parece ter grossura para fazer umha árvore inteira.",
+    "detail": "Este carvalho cresce ao pé da casa de Luxís, na paróquia de Sam Salvador de Paços, em Castro do Rei. Polo seu porte entrou no catálogo galego de árvores senlheiras.",
+    "reading": {
+      "title": "O carvalho da casa de Luxís",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/109834/2021/05/carballo-de-luxis/"
+    }
+  },
+  "4": {
+    "title": "A torre dos Andrade",
+    "category": "Património",
+    "place": "Vilalba",
+    "alt": "Torre alta coroada por ameias, com um cruzeiro à frente.",
+    "heading": "Quantos lados tem a torre?",
+    "text": "À primeira vista pode parecer redonda. Se seguires com os olhos a linha das ameias verás as esquinas. A torre de menagem de Vilalba tem oito lados.",
+    "detail": "É o que ficou do castelo dos Andrade, reconstruído no século XV depois da revolta irmandinha. A torre acabou integrada no parador e continua a marcar o centro da vila.",
+    "reading": {
+      "title": "Castelo de Vilalba",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_de_Vilalba"
+    }
+  },
+  "5": {
+    "title": "Guitiriz",
+    "category": "Lugares",
+    "place": "Terra Chá",
+    "alt": "Cena antiga de umha rua arborizada com gente às portas dos comércios.",
+    "heading": "A temporada das águas",
+    "text": "No verao, à gente que se vê nesta rua de Guitiriz juntavam-se visitantes que vinham passar várias semanas. O comboio facilitava a viagem desde Lugo e a Corunha.",
+    "detail": "A fama termal do concelho reparte-se entre vários lugares. Além do balneário de Guitiriz, também se ia tomar as águas a Parga e a Pardinhas.",
+    "reading": {
+      "title": "Guitiriz",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Guitiriz"
+    }
+  },
+  "6": {
+    "title": "O Castro de Viladonga",
+    "category": "Arqueologia",
+    "place": "Castro do Rei",
+    "alt": "Vista aérea das muralhas do castro e dos muros das casas, agrupadas no recinto central.",
+    "heading": "Consegues seguir as ruas do castro?",
+    "text": "Segue com os olhos a muralha que rodeia o povoado. O recinto que fica dentro chama-se <em>croa</em>. Em Viladonga, duas ruas principais separavam grupos de casas, currais e armazéns.",
+    "detail": "Há ainda um caminho que dá a volta à croa por dentro, junto à muralha. O povoado tivo umha etapa de grande atividade entre os séculos II e V, já em época romana.",
+    "reading": {
+      "title": "A vida dentro das muralhas",
+      "publisher": "Museo do Castro de Viladonga",
+      "url": "https://viladonga.xunta.gal/gl/castro"
+    }
+  }
+}

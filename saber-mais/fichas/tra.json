@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "A fervença do Castro",
+    "category": "Rios",
+    "place": "Naraio, Sam Sadurninho",
+    "alt": "Vários jatos de água branca desprendem-se de umha parede de pedra no meio da fraga.",
+    "heading": "Primeiro o castelo, depois a queda",
+    "text": "O rio Castro dá umha volta ao pé do penedo onde se ergue o castelo de Naraio. Um pouco mais abaixo, o leito estreita-se e a água salta por entre as pedras para umha poça rodeada de árvores.",
+    "detail": "O caminho que acompanha o rio liga os dous lugares. Depois da fervença, o Castro continua por Sam Sadurninho até se juntar ao Júvia.",
+    "reading": {
+      "title": "O salto de água do Castro",
+      "publisher": "Fálame de San Sadurniño",
+      "url": "https://www.falamedesansadurnino.org/imaxe/fervenza-do-rio-castro/"
+    }
+  },
+  "3": {
+    "title": "O polvo à mugardesa",
+    "category": "Cozinha",
+    "place": "Mugardos",
+    "alt": "Prato de polvo em rodelas com cebola, pimentos vermelhos e verdes e molho.",
+    "heading": "A pista está no molho.",
+    "text": "Entre as rodelas de polvo, procura as tiras de pimento verde e vermelho e os anacos de cebola. Em Mugardos, estes ingredientes dam sabor ao molho que acompanha o polvo cozido.",
+    "detail": "No século XVIII, a pesca do polvo já dava trabalho a boa parte da vila. Hoje, na Festa do Polvo, a vizinhança serve este prato no passeio marítimo.",
+    "credit": {
+      "author": "juantiagues",
+      "page": "https://commons.wikimedia.org/wiki/File:Polbo_%C3%A1_mugardesa.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "reading": {
+      "title": "A festa e a tradiçom do porto",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/festa-do-polbo-en-mugardos/"
+    }
+  },
+  "4": {
+    "title": "O castelo de Moeche",
+    "category": "História",
+    "place": "Sam Jorge de Moeche",
+    "alt": "Pátio interior do castelo, com umha torre e umha cortina de ameias de pedra.",
+    "heading": "Um castelo no fundo do vale",
+    "text": "Para chegar a muitas fortalezas há que subir um outeiro. A de Moeche encontra-se abaixo, entre os campos do vale. De perto vê-se o fosso escavado na rocha à volta dos muros.",
+    "detail": "A história do castelo está ligada às revoltas irmandinhas contra os senhores. Em agosto, o Festival Irmandinho recorda-as com um assalto noturno à fortaleza.",
+    "reading": {
+      "title": "Castelo de Moeche",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_de_Moeche"
+    }
+  },
+  "5": {
+    "title": "O paço da Marquesa",
+    "category": "Lugares",
+    "place": "Sam Sadurninho",
+    "alt": "Edifício branco com umha torre ameada na entrada e a inscriçom Casa do Concelho.",
+    "heading": "Onde está a casa do concelho?",
+    "text": "A inscriçom na parede dá a pista. Hoje é aqui que funciona a casa do concelho de Sam Sadurninho. O edifício tinha pertencido à família dos duques da Conquista e na vila ficou conhecido como paço da Marquesa.",
+    "detail": "Depois da cessom ao concelho, em 2008, adaptárom-se as antigas dependências à administraçom municipal. Por trás ficam os jardins do paço.",
+    "reading": {
+      "title": "O paço e as suas dependências",
+      "publisher": "Concello de San Sadurniño",
+      "url": "https://sansadurnino.gal/directorio-e-equipamentos/"
+    }
+  },
+  "6": {
+    "title": "As revoltas do pam",
+    "category": "Memória social",
+    "place": "Júvia, Narom",
+    "alt": "Operárias entre as máquinas de umha fábrica têxtil numha fotografia a preto e branco.",
+    "heading": "Que se podia comprar com um jornal?",
+    "text": "Em março de 1918, cada vez custava mais encher a cesta da compra. Na feira de Júvia, as mulheres enfrentárom-se a quem levava os alimentos para vender fora. O protesto estendeu-se por Narom, Neda e Ferrol.",
+    "detail": "A fotografia é do ano seguinte. Mostra as trabalhadoras da fábrica têxtil de Júvia entre as máquinas com que ganhavam aquele jornal.",
+    "reading": {
+      "title": "As mulheres nas revoltas de Narom",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/revoltas-do-pan-naron/20180208132056065874.html"
+    }
+  }
+}

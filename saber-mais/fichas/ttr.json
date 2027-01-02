@@ -1,0 +1,76 @@
+{
+  "2": {
+    "title": "A serra de Queixa",
+    "category": "Montanha",
+    "place": "Terra de Trives",
+    "alt": "Matogueira baixa e pedras num alto de horizontes amplos com nuvens sobre os vales.",
+    "heading": "Umha serra de cumes arredondados",
+    "text": "Nesta parte do Maciço Central ourensám há lombas que parecem quase planas até se olhar para as nuvens, lá em baixo. A Cabeça Grande de Mançaneda chega aos 1.781 metros.",
+    "detail": "Em cima, o vento deixa pouco espaço às árvores. Em volta das pedras medram sobretudo matos baixos. As manchas de bosque aparecem mais abaixo, ao abrigo das valgadas.",
+    "reading": {
+      "title": "Serra da Queixa",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Serra_da_Queixa"
+    }
+  },
+  "3": {
+    "title": "A bica de Trives",
+    "category": "Doçaria",
+    "place": "Póvoa de Trives",
+    "alt": "Três talhadas grossas de bica amarela com umha côdea fina de açúcar.",
+    "heading": "A primeira fatia leva dous cantos",
+    "text": "Há quem escolha a parte do meio, mais tenra. E há quem prefira as esquinas, onde a côdea de açúcar estala. A bica de Trives leva manteiga de vaca e, na receita tradicional, massa de pam.",
+    "detail": "Desde 1972 a vizinhança sobe à Cabeça de Mançaneda para a Festa da Bica. O doce viaja em tabuleiros para se repartir no monte.",
+    "reading": {
+      "title": "A festa da bica",
+      "publisher": "Cultura de Galicia",
+      "url": "https://www.cultura.gal/gl/evento/93592/549/116682"
+    }
+  },
+  "4": {
+    "title": "A torre do Relógio",
+    "category": "Património",
+    "place": "Póvoa de Trives",
+    "alt": "Torre estreita com um relógio e sinos suspensos de umha armaçom metálica.",
+    "heading": "As doze badaladas antes de tempo",
+    "text": "A torre que marca as horas na praça da Póvoa de Trives tem umha segunda tarefa ao acabar o ano. A vizinhança junta-se debaixo dela para tomar as uvas uns dias antes da noite de passagem do ano.",
+    "detail": "Vê-se na fotografia como os sinos ficam ao ar, por cima da esfera do relógio. O som chega assim às ruas vizinhas.",
+    "credit": {
+      "author": "Galipedia"
+    },
+    "reading": {
+      "title": "O mecanismo do relógio de Trives",
+      "publisher": "Ribeira Sacra Xa",
+      "url": "https://ribeirasacraxa.com/news/o-historico-reloxo-da-torre-de-trives-volvera-a-funcionar-despois-de-dez-anos/87631/"
+    }
+  },
+  "5": {
+    "title": "Sam Joám de Rio",
+    "category": "Lugares",
+    "place": "Terra de Trives",
+    "alt": "Vista da povoaçom com umha torre de igreja por cima dos telhados e um campo de jogos à frente.",
+    "heading": "Por onde se ia a Astorga?",
+    "text": "Para seguir de Braga a Astorga pola Via Nova, os romanos atravessavam as terras do atual concelho de Sam Joám de Rio. Um dos obstáculos era a profunda fenda aberta polo rio Návea.",
+    "detail": "A ponte que hoje liga esta margem à Póvoa de Trives ocupa o lugar da antiga passagem. Atravessando-a a pé percebe-se quanto havia que descer para voltar a subir do outro lado.",
+    "reading": {
+      "title": "A ponte sobre o Návea",
+      "publisher": "Turismo Ribeira Sacra",
+      "url": "https://turismo.ribeirasacra.org/navea-pont"
+    }
+  },
+  "6": {
+    "title": "A defesa do Maciço Central",
+    "category": "Território",
+    "place": "Serra de Queixa",
+    "alt": "Desenho a preto sobre amarelo em que várias pessoas puxam de um aerogerador com umha corda.",
+    "heading": "Umha corda contra um moinho",
+    "text": "Na imagem da plataforma Salvemos o Maciço, um grupo de pessoas tenta deitar abaixo um aerogerador. O cartaz nasceu da oposiçom aos projetos de parques eólicos nas serras do Maciço Central ourensám.",
+    "detail": "Na Terra de Trives, umha das preocupaçons apontadas polo coletivo é o efeito de abrir pistas e instalar linhas elétricas nas zonas altas de Queixa.",
+    "caption": "Salvemos o Macizo.",
+    "reading": {
+      "title": "Os motivos da plataforma",
+      "publisher": "Salvemos o Macizo",
+      "url": "https://salvemosomacizo.wordpress.com/"
+    }
+  }
+}

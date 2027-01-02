@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "A fervença de Segade",
+    "category": "Rios",
+    "place": "Caldas de Reis",
+    "alt": "O Umia baixa entre grandes lajes inclinadas e árvores de ribeira.",
+    "heading": "A fábrica da luz",
+    "text": "Quem remonta o Umia desde a alameda de Caldas de Reis chega a um trecho em que o rio salta de penedo em penedo. As poças de Segade som bem conhecidas na vila.",
+    "detail": "Era precisamente a força desta descida que se aproveitava para produzir eletricidade. Entre a vegetaçom ainda se distinguem os restos da velha fábrica da luz.",
+    "reading": {
+      "title": "Seguindo o curso do Úmia",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/recorriendo-el-rio-umia/"
+    }
+  },
+  "3": {
+    "title": "As burgas de Cúntis",
+    "category": "Águas termais",
+    "place": "Cúntis",
+    "alt": "Uns degraus descem até ao cano de umha fonte termal de pedra.",
+    "heading": "Moedas para as ninfas",
+    "text": "A água quente de Cúntis já tinha os seus devotos em época romana. Entre os achados das burgas contam-se moedas e umha pedra em que um homem de nome Caio António Floro deixou escrita umha dedicatória às ninfas.",
+    "detail": "O hábito de ir à fonte continuou por outros motivos. À volta destas nascentes foi crescendo a vila dos banhos.",
+    "reading": {
+      "title": "Um roteiro polas águas termais",
+      "publisher": "Turismo de Cuntis",
+      "url": "https://turismodecuntis.gal/gl-es/lugares/termalismo"
+    }
+  },
+  "4": {
+    "title": "Sam Martinho de Gargantáns",
+    "category": "Románico",
+    "place": "Moranha",
+    "alt": "Na cabeceira da igreja, umha janela estreita e um óculo em forma de flor entre colunas.",
+    "heading": "Umha flor aberta no granito",
+    "text": "É pola parte de trás que melhor se reconhece a igreja de Gargantáns. O muro vai fazendo umha curva, repartida por colunas, e o canteiro abriu na pedra umha pequena rosa para deixar passar a luz.",
+    "detail": "Justo por baixo do telhado há mais trabalho de escultura. Cada umha das pedras que sustentam a cornija é um cachorro.",
+    "reading": {
+      "title": "Pormenores da igreja de Gargantáns",
+      "publisher": "Galicia Máxica",
+      "url": "https://www.galiciamaxica.eu/galicia/pontevedra/comarca-de-caldas/morana/sanmartino/"
+    }
+  },
+  "5": {
+    "title": "Cúntis",
+    "category": "Lugares",
+    "place": "Vale do Galo",
+    "alt": "Vista aérea da vila entre jardins, piscinas, telhados de telha e um rio.",
+    "heading": "A vila das águas, vista de cima",
+    "text": "As piscinas azuis, os jardins e os edifícios do balneário ocupam umha boa parte do centro de Cúntis. Por ali passa também o Galo, que vai desaguar no Umia.",
+    "detail": "Muito antes de haver hotéis termais já se ia à vila tomar os banhos. A água brota quente em vários pontos, alguns deles em plena rua.",
+    "reading": {
+      "title": "Cuntis",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Cuntis"
+    }
+  },
+  "6": {
+    "title": "Xoán Xesús González",
+    "category": "Pessoas",
+    "place": "Sebil, Cúntis",
+    "alt": "Retrato a preto e branco de um homem novo de óculos, sentado junto a umha mesa.",
+    "heading": "O canteiro de Sebil",
+    "text": "Ainda rapaz, Xoán Xesús González trabalhou a pedra. Mais tarde foi mestre, advogado e jornalista. Nos jornais em que escrevia e na atividade política defendeu um socialismo galeguista.",
+    "detail": "Em julho de 1936 organizou o Terço de Calo para defender a República em Compostela. Prendêrom-no e, a 12 de setembro, fuzilárom-no no cemitério de Boisaca.",
+    "reading": {
+      "title": "Um mestre de Sebil em Compostela",
+      "publisher": "Compostela Literaria",
+      "url": "https://compostelaliteraria.gal/xoan-xesus-gonzalez/"
+    }
+  }
+}

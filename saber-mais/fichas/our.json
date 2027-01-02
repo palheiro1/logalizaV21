@@ -1,0 +1,90 @@
+{
+  "2": {
+    "title": "Os Peares",
+    "category": "Rios",
+    "place": "A Peroja e Nogueira de Ramuim",
+    "alt": "Ponte metálica sobre o rio, com casas nas duas margens de um vale encaixado.",
+    "heading": "Quantos concelhos cabem nos Peares?",
+    "text": "Aqui juntam-se o Sil e o Minho. Também chega o Búbal, bem mais pequeno. Para repartir as casas da povoaçom fam falta quatro concelhos e duas províncias.",
+    "detail": "Do lado ourensám ficam a Peroja e Nogueira de Ramuim. Do lado lucense, Carvalhedo e Pantom. Assim, um passeio de poucos minutos pode acabar em três comarcas diferentes do mapa do Logaliza.",
+    "reading": {
+      "title": "Os Peares",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Os_Peares"
+    }
+  },
+  "3": {
+    "title": "Os maios de Ourense",
+    "category": "Festas",
+    "place": "Ourense",
+    "alt": "Maio de forma cónica coberto de vegetaçom com desenhos feitos de fios de flores e frutos.",
+    "heading": "Quem canta lá dentro?",
+    "text": "Debaixo da armaçom de um maio tradicional de Ourense cabe umha pessoa agachada. De dentro sai a voz que canta a copla e, por fora, a roda de companheiros responde batendo os paus.",
+    "detail": "O musgo e as flores dam cor à festa. A letra das coplas pom o resto, com as notícias do ano e as contas que ficárom por ajustar com as autoridades.",
+    "credit": {
+      "author": "Lameiro",
+      "page": "https://commons.wikimedia.org/wiki/File:Maios,_Ourense_01-10.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "reading": {
+      "title": "Festa dos maios",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Festa_dos_maios"
+    }
+  },
+  "4": {
+    "title": "O castelo da Peroja",
+    "category": "Património",
+    "place": "Graíces, A Peroja",
+    "alt": "Muros baixos e torreons arredondados de pedra sobre um outeiro.",
+    "heading": "Um castelo que se vendeu à pedra",
+    "text": "A fortaleza da Peroja defendia-se bem pola própria forma do outeiro. Na maior parte da volta, a encosta cai a pique sobre o vale do regato Rial.",
+    "detail": "Já no século XX, o castelo serviu de pedreira. Parte da cantaria aproveitou-se na construçom da igreja paroquial da Peroja. Ficárom os arranques dos muros e das torres que se veem na foto.",
+    "credit": {
+      "author": "AlmaGz",
+      "page": "https://commons.wikimedia.org/wiki/File:Castelo_da_Peroxa.JPG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "reading": {
+      "title": "Castelo da Peroxa",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_da_Peroxa"
+    }
+  },
+  "5": {
+    "title": "Sam Cibrao das Vinhas",
+    "category": "Lugares",
+    "place": "Ourense",
+    "alt": "Estrada junto de casas com jardins e umha pequena ponte no meio da povoaçom.",
+    "heading": "Os dous tamanhos de Sam Cibrao",
+    "text": "Quem sai de Ourense para sul encontra em Sam Cibrao das Vinhas um dos maiores polígonos industriais da Galiza. Entre as naves e os acessos à cidade é fácil passar de largo as velhas aldeias.",
+    "detail": "A imagem ensina essa outra escala do concelho. Os caminhos entre casas, hortas e pequenos núcleos de populaçom ainda atravessam o vale do Barbanha.",
+    "reading": {
+      "title": "San Cibrao das Viñas",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/San_Cibrao_das_Vi%C3%B1as"
+    }
+  },
+  "6": {
+    "title": "A greve do caminho de ferro",
+    "category": "História",
+    "place": "Ourense, junho de 1931",
+    "alt": "A Praça Maior de Ourense em 1900, com os suportais e um pequeno torreom sobre os telhados.",
+    "heading": "Umha república por umas horas",
+    "text": "Trinta e um anos depois desta fotografia, a notícia de que se iam suspender as obras do caminho de ferro entre Samora e a Corunha deixou em perigo o jornal de milhares de trabalhadores. Em Ourense, o protesto chegou até ao Governo Civil.",
+    "detail": "Em junho de 1931 os manifestantes içárom ali a bandeira galega. Na crónica daqueles dias, a defesa dos postos de trabalho aparece misturada com a proclamaçom da República Galega.",
+    "caption": "Praça Maior de Ourense, 1900.",
+    "credit": {
+      "author": "Autoria desconhecida",
+      "page": "https://commons.wikimedia.org/wiki/File:Praza_Maior,_Ourense,_1900.jpg",
+      "license": "Domínio público"
+    },
+    "reading": {
+      "title": "Os acontecimentos de junho de 1931",
+      "publisher": "Galiza Livre",
+      "url": "https://www.galizalivre.com/2019/06/27/27-de-junho-de-1931-proclama-se-a-republica-galega/"
+    }
+  }
+}
