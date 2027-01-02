@@ -39,14 +39,14 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-test("every archive date matches the exact photograph of a real visual round", () => {
+test("every 2026 archive date matches the original photograph of a real visual round", () => {
   expect(Object.keys(archive)).toHaveLength(28);
   for (const [n, [code, ...dates]] of Object.entries(archive)) {
     for (const date of dates) {
       const selection = getGlobalContentForDay("2026-" + date);
       expect(selection.audioSample).toBeUndefined();
       expect(selection.country.code).toBe(code);
-      expect(dailyImagePath(selection.country, selection.imageNumber)).toBe(
+      expect(dailyImagePath(selection.country, selection.imageNumber, "archive")).toBe(
         images[Number(n) - 1].src
       );
     }

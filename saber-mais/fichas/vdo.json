@@ -1,0 +1,85 @@
+{
+  "2": {
+    "title": "Pena Trevinca",
+    "category": "Montanha",
+    "place": "A Veiga",
+    "alt": "Dous altos de rocha e pasto por cima de um vale aberto, com nuvens a roçar a crista.",
+    "heading": "O ponto mais alto da Galiza",
+    "text": "Pena Trevinca alcança os 2.127 metros sobre o nível do mar. A linha que passa polo cume separa a Veiga, em Valdeorras, das terras de Samora.",
+    "detail": "Os grandes vales de fundo largo e as lagoas que se encontram nestas alturas guardam a marca do gelo. Na última glaciaçom havia aqui línguas de gelo com vários quilómetros de comprimento.",
+    "credit": {
+      "author": "Iván Cernadas",
+      "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Trevinca,_a_monta%C3%B1a_m%C3%A1is_alta_de_Galicia_con_2.157_metros.JPG",
+      "license": "CC BY-SA 3.0 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+    },
+    "reading": {
+      "title": "Pena Trevinca",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Pena_Trevinca"
+    }
+  },
+  "3": {
+    "title": "As vinhas de Valdeorras",
+    "category": "Vinha",
+    "place": "Vale do Sil",
+    "alt": "Carreira de cepas conduzidas em espaldeira, com pequenas flores vermelhas no meio.",
+    "heading": "O que há debaixo das cepas?",
+    "text": "Em Valdeorras a vinha sobe das veigas do Sil para as encostas. De umha leira a outra, as raízes podem encontrar os seixos rolados que o rio deixou ou os pedaços de lousa que se soltam da montanha.",
+    "detail": "Em Larouco, entre as vinhas, encontrárom-se dous lagares escavados na rocha. As uvas podiam esmagar-se ali mesmo, ao pé das cepas, sem ter de carregar com elas até à aldeia.",
+    "reading": {
+      "title": "A história do vinho na comarca",
+      "publisher": "Campo Galego",
+      "url": "https://www.campogalego.gal/cando-comezou-facerse-vino-en-valdeorras/"
+    }
+  },
+  "4": {
+    "title": "A ponte de Sam Fernando",
+    "category": "Memória local",
+    "place": "O Barco de Valdeorras",
+    "alt": "Fotografia a preto e branco de um piar no meio do Sil, com as casas da vila atrás.",
+    "heading": "A noite em que o Sil levou a ponte",
+    "text": "O que se vê no meio da corrente é o que ficou de um dos apoios da ponte de Sam Fernando. A 27 de dezembro de 1959, umha cheia do Sil derrubou a passagem que ligava o Barco à outra margem.",
+    "detail": "Na ribeira da vila ficou um miradouro no arranque da antiga ponte. Dali pode-se comparar a paisagem de hoje com a da fotografia.",
+    "reading": {
+      "title": "A ponte que atravessa o Sil",
+      "publisher": "Queda en Valdeorras",
+      "url": "https://quedaenvaldeorras.com/es/experiencias/puente-de-san-fernando/"
+    }
+  },
+  "5": {
+    "title": "Ruviá",
+    "category": "Lugares",
+    "place": "Valdeorras",
+    "alt": "Um núcleo de casas entre vinhas, campos e encostas de pedra clara.",
+    "heading": "Um bosque de azinheiras na Galiza",
+    "text": "Em Ruviá, seguindo o Sil para montante, chega-se à serra da Enzinha da Lastra. As paredes claras que se erguem sobre o rio som de pedra calcária. Nas encostas soalheiras medram azinheiras, sobreiras e oliveiras.",
+    "detail": "Por dentro, a água foi abrindo galerias na rocha. Na comarca chamam-lhes palas. Muitas servem de refúgio a colónias de morcegos.",
+    "reading": {
+      "title": "Rubiá",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Rubi%C3%A1"
+    }
+  },
+  "6": {
+    "title": "A guerrilha de Casaio",
+    "category": "Memória social",
+    "place": "Carvalheda de Valdeorras",
+    "alt": "Casas de Somoça agrupadas a meia altura entre os bosques de Casaio.",
+    "heading": "Umha cidade sem ruas",
+    "text": "Nos montes de Casaio, a guerrilha antifranquista levantou umha rede de choços conhecida como a Cidade da Selva. Ali se reuniam os grupos que atuavam entre a Galiza e Leom.",
+    "detail": "A vida no monte dependia também das casas das aldeias. Muitas mulheres levavam comida e avisos, ocultavam gente perseguida e mantinham o contacto entre os grupos. Outras incorporárom-se à própria guerrilha.",
+    "caption": "Somoça, na paróquia de Casaio.",
+    "credit": {
+      "author": "Estevoaei",
+      "page": "https://commons.wikimedia.org/wiki/File:Somoza_(Casaio,_Carballeda_de_Valdeorras).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "As mulheres que sustentárom a guerrilha",
+      "publisher": "O Salto",
+      "url": "https://www.elsaltodiario.com/feminismos/mulleres-base-resistencia-guerrilleira-valdeorras"
+    }
+  }
+}

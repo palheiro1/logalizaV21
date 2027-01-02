@@ -4,6 +4,7 @@ import routing from "./vercel.json" with { type: "json" };
 import react from "@vitejs/plugin-react";
 import { cpSync } from "node:fs";
 import { relative, resolve } from "node:path";
+import { saberMais } from "./scripts/saberMais.mts";
 import { publicAudio } from "./scripts/publicAudio.mts";
 
 const review = process.env.VITE_FIM_2026_REVIEW === "1";
@@ -34,6 +35,7 @@ const gamePaths: Connect.NextHandleFunction = (req, res, next) => {
 export default defineConfig({
   plugins: [
     react(),
+    !review && !staging && saberMais(),
     !review && !staging && {
       name: "game-paths",
       configureServer(server) {

@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "Círculos na pedra",
+    "category": "Arte rupestre",
+    "place": "Cotobade",
+    "alt": "Conjuntos de círculos concêntricos gravados na rocha, com sulcos que os unem.",
+    "heading": "A melhor hora para ver um petróglifo",
+    "text": "Com o sol bem alto, umha pedra destas pode parecer lisa. À primeira hora ou ao entardecer a luz chega de lado, cada sulco projeta umha sombra e os círculos voltam a aparecer.",
+    "detail": "Nas terras de Cotobade e Campo Lameiro há muitas lajes gravadas. Entre os motivos abstratos repetem-se estes anéis, às vezes ligados por linhas que saem do centro.",
+    "reading": {
+      "title": "O património de Cotobade",
+      "publisher": "Pontevedra Viva",
+      "url": "https://www.pontevedraviva.com/gl/xeral/unha-viaxe-polo-interior-de-terras-de-pontevedra-que-visitar-en-cerdedo-cotobade_303848_102.html"
+    }
+  },
+  "3": {
+    "title": "A carvalheira de Sam Justo",
+    "category": "Bosques",
+    "place": "Sam Jorge de Sacos, Cotobade",
+    "alt": "Muro de pedras com musgo debaixo de umha copa espessa de carvalhos.",
+    "heading": "Umha romaria à sombra",
+    "text": "Na parte alta da margem do Lérez, os carvalhos de Sam Justo dam abrigo à capela e ao campo da festa. Entre eles ainda se encontram castinheiros e sobreiras.",
+    "detail": "Desde a carvalheira baixa um velho caminho para os banhos de Sam Justo. Junto ao rio, em plena fraga, brotam águas termais. A pé fazia-se a viagem entre o santo e os banhos.",
+    "reading": {
+      "title": "Carballeira de San Xusto",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Carballeira_de_San_Xusto"
+    }
+  },
+  "4": {
+    "title": "O encoro de Eiras",
+    "category": "Rios",
+    "place": "Fornelos de Montes e Ponte Caldelas",
+    "alt": "Umha língua de água entre montes, com umha faixa de terra descoberta nas margens.",
+    "heading": "A água de Vigo começa longe da cidade",
+    "text": "O rio Oitavém ficou represado em Eiras em 1977. A barragem, entre os concelhos de Fornelos de Montes e Ponte Caldelas, abastece Vigo e boa parte das povoaçons da sua contorna.",
+    "detail": "Na imagem, a risca de terra clara entre as árvores e a água permite ver até onde chegou o encoro quando estava mais cheio.",
+    "reading": {
+      "title": "O vale e a barragem de Eiras",
+      "publisher": "Defende o Monte Pituco",
+      "url": "https://montepituco.com/2018/01/15/embalse-de-eiras/"
+    }
+  },
+  "5": {
+    "title": "Ponte Caldelas",
+    "category": "Lugares",
+    "place": "Terra de Montes",
+    "alt": "Casas e pequenas hortas repartidas pola encosta, com umha igreja na parte alta.",
+    "heading": "O passeio das truitas",
+    "text": "Em Ponte Caldelas, o caminho que sai da vila à beira do Verdugo passa pola praia fluvial da Calçada. Mais adiante aparecem os passos da Fraga, pedras colocadas no leito para atravessar o rio a pé.",
+    "detail": "A truita destas águas deu nome a umha das festas da vila. A pesca à cana e a cozinha encontram-se nela cada primavera.",
+    "reading": {
+      "title": "A praia fluvial da Calçada",
+      "publisher": "Concello de Ponte Caldelas",
+      "url": "https://pontecaldelas.gal/playa-fluvial-de-a-calzada/"
+    }
+  },
+  "6": {
+    "title": "Suso Vaamonde",
+    "category": "Música",
+    "place": "Regodobargo, Ponte Caldelas",
+    "alt": "Suso Vaamonde canta ao microfone e toca a guitarra numha fotografia a preto e branco.",
+    "heading": "Os versos que chegavam em cassete",
+    "text": "Suso Vaamonde nasceu em Regodobargo em 1950. Com umha guitarra e umha voz que se reconhecia às primeiras palavras, levou a poesia galega a escolas, associaçons e campos da festa.",
+    "detail": "Em 1974 gravou às escondidas em Barcelona a cassete «Loitando». Era umha maneira de fazer circular, de mao em mao, cançons que dificilmente se ouviam na rádio.",
+    "reading": {
+      "title": "A voz e as cançons de Suso Vaamonde",
+      "publisher": "Álbum de Galicia",
+      "url": "https://consellodacultura.gal/album-de-galicia/detalle.php?persoa=26425"
+    }
+  }
+}

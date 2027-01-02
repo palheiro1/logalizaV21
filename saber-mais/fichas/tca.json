@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O canhom do Sil",
+    "category": "Paisagem",
+    "place": "Parada de Sil",
+    "alt": "Umha estreita faixa de água escura ao fundo de umha parede de rocha quase vertical.",
+    "heading": "Dous passos no mapa",
+    "text": "Entre os miradouros de Parada de Sil e os da outra margem, em Sóber, a distância em linha reta é pequena. Para ir de carro de um aos outros, porém, há que dar umha boa volta.",
+    "detail": "O Sil encaixou-se profundamente na rocha. Em muitos trechos, antes de haver estradas, a maneira mais direta de visitar os vizinhos da frente era descer ao rio e chamar pola barca.",
+    "reading": {
+      "title": "Río Sil",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Sil"
+    }
+  },
+  "3": {
+    "title": "A vaca caldelá",
+    "category": "Raças do país",
+    "place": "Terras de Caldelas",
+    "alt": "Vaca negra de focinho claro e cornos abertos com um chocalho ao pescoço.",
+    "heading": "A cor do gado de Caldelas",
+    "text": "Na pelagem escura da caldelá sobressai um aro claro à volta do focinho. De perfil vê-se bem como os cornos saem para os lados e se curvam em gancho.",
+    "detail": "Deu-lhe nome a terra de Castro Caldelas. As juntas desta raça tinham fama de boas trabalhadoras e iam às feiras da montanha, onde se comprava gado para lavrar e puxar dos carros.",
+    "reading": {
+      "title": "Caldelá",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Caldel%C3%A1"
+    }
+  },
+  "4": {
+    "title": "O castelo de Castro Caldelas",
+    "category": "Património",
+    "place": "Castro Caldelas",
+    "alt": "Várias torres quadradas e panos de muralha por cima dos telhados da vila.",
+    "heading": "A torre que dá as horas",
+    "text": "Umha das torres do castelo tem um relógio virado para a vila. Durante muito tempo, as badaladas vindas de cima da muralha marcavam o dia de trabalho de quem vivia cá em baixo.",
+    "detail": "Pola porta da fortaleza entra-se no pátio de armas. A partir dali é possível subir ao passeio de ronda e ver a vila do lado contrário ao da fotografia.",
+    "credit": {
+      "author": "HombreDHojalata",
+      "page": "https://commons.wikimedia.org/wiki/File:Castelo_de_Castro_Caldelas.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "Castelo de Castro Caldelas",
+      "publisher": "Wikipédia em português",
+      "url": "https://pt.wikipedia.org/wiki/Castelo_de_Castro_Caldelas"
+    }
+  },
+  "5": {
+    "title": "Monte de Ramo",
+    "category": "Lugares",
+    "place": "Vale do Mao",
+    "alt": "Um grande conjunto de telhados destaca-se entre as casas e os prados do vale.",
+    "heading": "Umha praça à porta do mosteiro",
+    "text": "Na praça de Monte de Ramo quase todo um lado pertence à fachada de Santa Maria. As casas da vila fôrom-se juntando à porta do mosteiro cisterciense, nas terras banhadas polo Mao.",
+    "detail": "Mais arriba, o caminho da serra entra num bosque pouco comum por estas latitudes. É o Bidueiral de Monte de Ramo, umha grande extensom de bidos na aba da serra de Sam Mamede.",
+    "reading": {
+      "title": "Montederramo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Montederramo"
+    }
+  },
+  "6": {
+    "title": "O castelo que os irmandinhos derrubárom",
+    "category": "História",
+    "place": "Castro Caldelas",
+    "alt": "Vista aérea da vila e do castelo, rodeados por um mar de nuvens.",
+    "heading": "A quem tocou levantar outra vez os muros?",
+    "text": "Em 1467, os irmandinhos derrubárom parte da fortaleza de Castro Caldelas. Estavam a fazer o mesmo em muitas outras vilas da Galiza, onde os castelos eram o centro do poder dos senhores.",
+    "detail": "Passada a revolta, Pedro Álvarez de Osorio, conde de Lemos, recuperou o domínio da vila. Obrigou a trabalhar na reconstruçom os próprios vizinhos que tinham participado na derruba.",
+    "reading": {
+      "title": "As defesas da vila de Caldelas",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/6912/2011/10/castelo-de-castro-caldelas/"
+    }
+  }
+}

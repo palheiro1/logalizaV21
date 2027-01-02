@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O Tambre em terras de Ordes",
+    "category": "Rios",
+    "place": "Oroso",
+    "alt": "Umha represa baixa atravessa o rio de margem a margem debaixo de umha copa de folhas.",
+    "heading": "A última ponte antes de Compostela",
+    "text": "Para quem vem polo Caminho Inglês, atravessar o Tambre em Sigüeiro é deixar atrás o concelho de Oroso e entrar no de Santiago. Do outro lado da ponte começa já o último trecho da viagem.",
+    "detail": "A montante, o rio passa também por Frades. Em vários pontos os velhos açudes atravessam a corrente de umha beira à outra.",
+    "reading": {
+      "title": "A passagem do Tambre em Sigüeiro",
+      "publisher": "Mancomunidade de Ordes",
+      "url": "https://mancomunidadeordes.gal/oroso/turismo/lugares-de-interese/ponte-sigueiro/"
+    }
+  },
+  "3": {
+    "title": "A centáurea do monte Castelo",
+    "category": "Flora",
+    "place": "Tordoia",
+    "alt": "Flor amarela com muitas flores tubulares pequenas e folhas recortadas.",
+    "heading": "Umha flor com pouquíssimo mundo",
+    "text": "O monte Castelo reparte-se entre Tordoia, Santa Comba, Coristanco e Carvalho. É ali, nos terrenos pedregosos entre o mato baixo, que vive a Centaurea ultreiae. Fora desse pequeno território nom se conhecem populaçons naturais.",
+    "detail": "Se ampliares a imagem, verás que cada um dos fios amarelos termina numha pequena boca aberta. O que parece umha flor é um conjunto de muitas.",
+    "credit": {
+      "author": "Flora de Galicia"
+    },
+    "reading": {
+      "title": "As espécies ameaçadas do monte Castelo",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/parques-eolicos-ameazan-flora-endemica-galega-unica-mundo/20180711113833070553.html"
+    }
+  },
+  "4": {
+    "title": "A anta de Cavaleiros",
+    "category": "Arqueologia",
+    "place": "Tordoia",
+    "alt": "Grandes lajes de pé sustentam umha pedra de cobertura larga e quase plana.",
+    "heading": "A casa que a moura levou à cabeça",
+    "text": "Há quem lhe chame a Casa da Moura. Conta-se que foi umha moura quem trouxe a enorme tampa de pedra à cabeça enquanto, com as maos livres, tecia um vestido.",
+    "detail": "Em Cavaleiros conservam-se as lajes verticais e a pedra que as cobre. Formavam a cámara de umha sepultura coletiva que em tempos esteve tapada por um monte de terra.",
+    "reading": {
+      "title": "A anta e a lenda da moura",
+      "publisher": "Deputación da Coruña",
+      "url": "https://www.dacoruna.gal/patrimonio/dolmen-cabaleiros"
+    }
+  },
+  "5": {
+    "title": "Messia",
+    "category": "Lugares",
+    "place": "Ordes",
+    "alt": "Casas baixas junto de um cruzamento com um pequeno edifício de pedra e árvores podadas.",
+    "heading": "O que havia por baixo dos prados",
+    "text": "Em Messia, parte da terra que se tirava do chao acabava nos telhados. A argila dava trabalho a telheiros e depois às fábricas de tijolos.",
+    "detail": "Nas Branhas de Valga, a água foi enchendo os buracos deixados pola extraçom. Hoje há ali lagoas, aves aquáticas e umha aula da natureza que conta como se trabalhava o barro.",
+    "reading": {
+      "title": "As Branhas de Valga",
+      "publisher": "Mancomunidade de Ordes",
+      "url": "https://mancomunidadeordes.gal/mesia/turismo/lugares-de-interese/branas-de-valga/"
+    }
+  },
+  "6": {
+    "title": "A luita das Encrobas",
+    "category": "Memória social",
+    "place": "As Encrobas, Cerzeda",
+    "alt": "Umha mulher ergue um guarda-chuva diante dos agentes da Guarda Civil, entre a gente concentrada nas Encrobas.",
+    "heading": "Que defendiam as vizinhas das Encrobas?",
+    "text": "No centro da fotografia, umha mulher ergue um guarda-chuva. A 15 de fevereiro de 1977, a vizinhança enfrentou-se à Guarda Civil para impedir a ocupaçom das suas terras. A empresa Lignitos de Meirama queria abrir ali umha mina a céu aberto.",
+    "detail": "Depois daquela jornada, a empresa começou a negociar com as famílias. A mina acabou por abrir e, ao longo dos anos, aldeias inteiras desaparecêrom.",
+    "credit": {
+      "author": "Fotografia de Xosé Castro, 1977"
+    },
+    "reading": {
+      "title": "A memória de quem lá estava",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/movementos-sociais/as-encrobas-40-anos-dunha-loita-iconica"
+    }
+  }
+}

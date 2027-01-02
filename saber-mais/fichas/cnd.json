@@ -1,0 +1,81 @@
+{
+  "2": {
+    "title": "A Pena do Equilíbrio",
+    "category": "Geologia",
+    "place": "Arcos, Ponte Areias",
+    "alt": "Um enorme bloco arredondado de granito pousa sobre outra rocha por umha base muito estreita.",
+    "heading": "Como é que nom cai?",
+    "text": "Visto de frente, parece que bastaria um empurrom para o penedo rolar monte abaixo. Mas a vertical que passa polo seu centro de gravidade ainda cai dentro da pequena superfície de apoio.",
+    "detail": "Nos montes de Ponte Areias há outras pedras com nome próprio. Umha delas, a Pena dos Namorados, tem umha fenda que a gente tenta acertar com um seixo.",
+    "reading": {
+      "title": "Os penedos de Arcos",
+      "publisher": "Historia de Galicia",
+      "url": "https://historiadegalicia.gal/2020/05/a-pena-do-equilibrio-a-dos-namorados-e-os-segredos-dos-apenedados-cumios-do-monte-da-picarana/"
+    }
+  },
+  "3": {
+    "title": "O carvalho da Armada",
+    "category": "Árvores",
+    "place": "Mondariz",
+    "alt": "Um carvalho de copa larga, cercado por umha varanda baixa de madeira, dá sombra a várias mesas.",
+    "heading": "A sombra de umha só árvore",
+    "text": "Segue o ramo grosso que sai do tronco para a esquerda. Vai quase deitado, por cima das mesas, e ainda se divide em braços menores. Debaixo da copa do carvalho da Armada cabe boa parte da merenda.",
+    "detail": "A árvore fica na área recreativa de Queimadelos, em Mondariz. Muito perto conservam-se também duas mámoas, antigas sepulturas cobertas de terra.",
+    "credit": {
+      "author": "Teto de Dios"
+    },
+    "reading": {
+      "title": "À sombra do carvalho da Armada",
+      "publisher": "Galicia Máxica",
+      "url": "https://www.galiciamaxica.eu/galicia/carballo-da-armada/"
+    }
+  },
+  "4": {
+    "title": "A fortaleza de Salvaterra",
+    "category": "Património",
+    "place": "Salvaterra de Minho",
+    "alt": "Caminho sobre um muro de pedra que avança em ângulo por cima do Minho.",
+    "heading": "De muralha a muralha",
+    "text": "O passeio de ronda de Salvaterra dá para o Minho. Na margem fronteira vê-se Monçom, que também conserva as suas muralhas. De cada lado do rio vigiava-se o que se passava no outro.",
+    "detail": "Durante a guerra da Restauraçom portuguesa, no século XVII, Salvaterra chegou a ficar quase dezasseis anos em maos portuguesas.",
+    "reading": {
+      "title": "Castelo de Salvaterra",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_de_Salvaterra"
+    }
+  },
+  "5": {
+    "title": "As Pedrinhas de Ribarteme",
+    "category": "Lugares",
+    "place": "As Neves",
+    "alt": "Espaldeiras e parras em primeiro plano, com as casas dispersas pola encosta.",
+    "heading": "As vinhas no inverno",
+    "text": "Quando cai a folha, fica à vista o trabalho que sustém a vinha. Na frente da foto distinguem-se os postes e as varas da parra. Mais acima aparecem as casas do Coto de Lobos.",
+    "detail": "Estamos nas Pedrinhas, na paróquia de Sam José de Ribarteme. Nesta banda do Condado as encostas descem pouco a pouco para o vale do Minho.",
+    "credit": {
+      "author": "Paradanta",
+      "page": "https://commons.wikimedia.org/wiki/File:As_Pedri%C3%B1as_e_Coto_de_Lobos,_San_Xos%C3%A9_de_Ribarteme,_As_Neves.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "As Neves",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/As_Neves"
+    }
+  },
+  "6": {
+    "title": "O Festival da Poesia no Condado",
+    "category": "Poesia",
+    "place": "Salvaterra de Minho",
+    "alt": "Banca ao ar livre com camisolas estampadas, livros e outros materiais pendurados.",
+    "heading": "Versos dentro da fortaleza",
+    "text": "A começos de setembro, o recinto amuralhado de Salvaterra enche-se de gente que vem ouvir poesia. Entre um recital e outro há tempo para remexer nas bancas de livros e publicaçons como a da fotografia.",
+    "detail": "A Sociedade Cultural e Desportiva do Condado organiza o encontro desde os anos oitenta. Ao palco sobem poetas das duas beiras do Minho.",
+    "reading": {
+      "title": "Festival da Poesía no Condado",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Festival_da_Poes%C3%ADa_no_Condado"
+    }
+  }
+}

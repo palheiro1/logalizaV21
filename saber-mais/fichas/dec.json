@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "Umha ponte sobre o Deça",
+    "category": "Rios",
+    "place": "Silheda",
+    "alt": "Ponte estreita de pedra com um único arco sobre um rio de águas rápidas.",
+    "heading": "A ponte do Demo",
+    "text": "Perto do mosteiro de Carvoeiro, um arco de pedra permite passar o Deça de umha beira à outra. A tradiçom chamou-lhe ponte do Demo e meteu o diabo na história da construçom do próprio mosteiro.",
+    "detail": "O rio que passa por baixo deu nome à comarca. Mais adiante desagua no Ulha, já perto das terras de Gres.",
+    "reading": {
+      "title": "Pontes e lendas da Galiza",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/pontes-de-lenda-para-viaxar-por-un-pasado-de-historia-fabulas-e-ritos/"
+    }
+  },
+  "3": {
+    "title": "A toupeira-de-água",
+    "category": "Mamíferos",
+    "place": "Rios do Deça",
+    "alt": "Pequeno mamífero de pelo molhado e focinho muito comprido sobre umha pedra.",
+    "heading": "Um focinho para procurar debaixo da água",
+    "text": "A tromba da toupeira-de-água é flexível. Com ela vai apalpando o fundo do rio, à procura de larvas de insetos escondidas entre as pedras. As patas de trás, largas e com membranas entre os dedos, ajudam-na a nadar.",
+    "detail": "Um dos seus refúgios na comarca é o rio Asneiro, afluente do Deça.",
+    "reading": {
+      "title": "A reserva fluvial do Asneiro",
+      "publisher": "MITECO",
+      "url": "https://www.miteco.gob.es/es/agua/temas/delimitacion-y-restauracion-del-dominio-publico-hidraulico/catalogo-nacional-de-reservas-hidrologicas/informacion/galicia-costa/rio-ulla-deza-rio-asneiro.html"
+    }
+  },
+  "4": {
+    "title": "A casa do concelho de Lalim",
+    "category": "Arquitetura",
+    "place": "Lalim",
+    "alt": "Volumes cilíndricos de vidro esverdeado, de várias alturas, junto de um prado.",
+    "heading": "Um concelho sem esquinas?",
+    "text": "Em Lalim também se chama Castro Tecnológico à casa do concelho. Os arquitetos Luis Mansilla e Emilio Tuñón juntárom corpos redondos de vários tamanhos, como se fossem as construçons de um castro vistas de cima.",
+    "detail": "De fora vê-se sobretudo o vidro. Por dentro, entre os espaços de trabalho, os círculos deixam lugar a pátios e passagens.",
+    "reading": {
+      "title": "O projeto da casa do concelho",
+      "publisher": "Colexio Oficial de Arquitectos de Galicia",
+      "url": "https://www.arquitectura.gal/obra/concellos-de-lalin"
+    }
+  },
+  "5": {
+    "title": "Silheda",
+    "category": "Lugares",
+    "place": "A Trasdeça",
+    "alt": "Vista aérea de umha vila entre campos com um grande espaço verde na frente.",
+    "heading": "Os dias em que se enche a vila",
+    "text": "Em Silheda, umha parte importante da semana começa à terça-feira. É o dia em que no recinto da feira se compram e vendem vitelos, vacas e bois na Central Agropecuária da Galiza.",
+    "detail": "No mesmo recinto celebra-se a Semana Verde. Junto do gado há maquinaria, alimentos e muitas das novidades que depois se verám nas granjas da comarca.",
+    "reading": {
+      "title": "Silleda",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Silleda"
+    }
+  },
+  "6": {
+    "title": "Xosé Neira Vilas",
+    "category": "Pessoas e livros",
+    "place": "Gres, Vila de Cruzes",
+    "alt": "Retrato em sépia de Xosé Neira Vilas a falar diante de um microfone.",
+    "heading": "Quem ouviu primeiro a história de Balbino?",
+    "text": "O homem ao microfone é Xosé Neira Vilas. Nascido em Gres, emigrou para a Argentina. Ali escreveu <em>Memorias dun neno labrego</em>, a história da vida na aldeia contada por um rapaz chamado Balbino.",
+    "detail": "Neira Vilas contava que escrevia num café de Buenos Aires. O camareiro queria saber o que ia anotando no caderno. Antes de marchar, o escritor lia-lhe as páginas do dia.",
+    "reading": {
+      "title": "Como nasceu a história de Balbino",
+      "publisher": "Real Academia Galega",
+      "url": "https://academia.gal/-/memorias-dun-neno-labrego-1961"
+    }
+  }
+}

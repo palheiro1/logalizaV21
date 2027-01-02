@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O Arenteiro",
+    "category": "Rios",
+    "place": "O Carvalhinho",
+    "alt": "A água cai em cortina de um açude entre árvores de ribeira.",
+    "heading": "Um degrau no rio",
+    "text": "A linha direita por onde cai a água denuncia a mao de quem fijo o açude. Ao represar o rio, podia-se desviar parte do caudal por umha levada até à roda de um moinho.",
+    "detail": "No Carvalhinho, vários destes moinhos acompanham o passeio à beira do Arenteiro. Mais abaixo, nas terras de Boborás, o rio junta-se ao Ávia.",
+    "reading": {
+      "title": "Río Arenteiro",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Arenteiro"
+    }
+  },
+  "3": {
+    "title": "O tambor das cantadoras",
+    "category": "Música",
+    "place": "Pinhor, Irijo e Carvalhinho",
+    "alt": "Dous pequenos tambores de madeira com as peles tensadas por cordas.",
+    "heading": "Cantar ao som do tambor",
+    "text": "Nas aldeias destas montanhas, as mulheres também tocavam o tambor. Podia soar junto das pandeiretas e de umha lata, acompanhando o canto e marcando o andamento do baile.",
+    "detail": "Os exemplares da fotografia deixam ver como se estica a pele. Umha corda passa de um aro ao outro, cruzando de lado a lado a caixa de madeira.",
+    "reading": {
+      "title": "As tocadoras de tambor",
+      "publisher": "Consello da Cultura Galega",
+      "url": "https://consellodacultura.gal/asg/instrumentos/os-membranofonos/tambor-feminino/"
+    }
+  },
+  "4": {
+    "title": "Santa Maria de Oseira",
+    "category": "Património",
+    "place": "Sam Cristovo de Ceia",
+    "alt": "Longas alas de pedra do mosteiro de Oseira entre montes, vistas de um prado.",
+    "heading": "Quantos pátios cabem aqui dentro?",
+    "text": "O mosteiro de Oseira tem três claustros. Era à volta deles que se repartiam os espaços para comer, dormir, receber visitantes e tratar dos assuntos da comunidade.",
+    "detail": "Os monges do Cister instalárom-se neste vale no século XII. A igreja conserva muito daquela primeira época. As longas fachadas da fotografia fôrom ganhando forma ao longo de séculos de obras.",
+    "reading": {
+      "title": "Mosteiro de Santa María de Oseira",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Mosteiro_de_Santa_Mar%C3%ADa_de_Oseira"
+    }
+  },
+  "5": {
+    "title": "Paços de Arenteiro",
+    "category": "Lugares",
+    "place": "Boborás",
+    "alt": "Rua estreita de lajes com casas de granito, portas largas e umha varanda de madeira.",
+    "heading": "Umha aldeia cheia de paços",
+    "text": "Junto da desembocadura do Arenteiro no Ávia, há ruas onde quase se pode tocar com os braços nas casas dos dous lados. Algumas guardam brasons de armas por cima do portal.",
+    "detail": "A riqueza que permitiu levantar tantos paços em Boborás tinha muito que ver com o vinho. No andar de baixo, as portas grandes davam passagem aos carros e às pipas.",
+    "reading": {
+      "title": "Boborás",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Bobor%C3%A1s"
+    }
+  },
+  "6": {
+    "title": "As mortes de Oseira",
+    "category": "Memória social",
+    "place": "Sam Cristovo de Ceia",
+    "alt": "O altar maior da igreja de Oseira diante de umha fileira curva de colunas.",
+    "heading": "Por um baldaquino",
+    "text": "Por cima deste altar da igreja de Oseira havia umha cobertura de madeira talhada. Quando o bispo de Ourense mandou desmontar o baldaquino, a vizinhança juntou-se diante da igreja para o impedir.",
+    "detail": "A 22 de abril de 1909, os operários chegárom com umha escolta da Guarda Civil. Os guardas disparárom contra a vizinhança. Sete pessoas morrêrom ali e outras duas nos dias seguintes.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Oseira_8.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "Os documentos de abril de 1909",
+      "publisher": "Arquivo Histórico Provincial de Ourense · PDF",
+      "url": "https://arquivosdegalicia.xunta.gal/sites/default/files/publicacion/documentos/fronda-21-mortes_oseira.pdf#page=1"
+    }
+  }
+}

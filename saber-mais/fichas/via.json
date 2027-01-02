@@ -1,0 +1,79 @@
+{
+  "2": {
+    "title": "O Penedo dos Três Reinos",
+    "category": "Fronteiras",
+    "place": "A Mesquita",
+    "alt": "Marco de pedra num alto coberto de mato baixo, com penedos no horizonte.",
+    "heading": "Três concelhos para um só marco",
+    "text": "De um lado fica a Mesquita, do outro Ermisende e, passando para Portugal, a freguesia de Moimenta, no concelho de Vinhais. Os três termos encontram-se aqui, na serra de Marabom.",
+    "detail": "As linhas dos mapas coincidem com os velhos limites que dérom nome ao penedo. No monte, os caminhos para apascentar o gado e visitar as aldeias vizinhas atravessam-nas em todas as direçons.",
+    "reading": {
+      "title": "As três terras que se encontram no penedo",
+      "publisher": "Concello da Mezquita",
+      "url": "https://amezquita.gal/o-penedo-dos-tres-reinos/"
+    }
+  },
+  "3": {
+    "title": "O Boteiro",
+    "category": "Entrudo",
+    "place": "Viana do Bolo",
+    "alt": "Boteiro com umha estrela na parte alta da máscara, camisa de cores e pau comprido na mao.",
+    "heading": "Para que leva esse pau?",
+    "text": "O Boteiro apoia-se na monca para dar os saltos com que abre caminho ao foliom. Atrás dele venhem os bombos e as ferramentas de lavrança a marcar o toque de cada aldeia.",
+    "detail": "Na camisa, as cores que se veem de longe som fitas dobradas e cosidas em fileiras, um trabalho de muitas horas para uns poucos dias de Entrudo.",
+    "reading": {
+      "title": "As máscaras do Entrudo galego",
+      "publisher": "IES Castelao · PDF",
+      "url": "https://www.edu.xunta.gal/centros/iescastelaovigo/system/files/entroidoengalicia.pdf#page=4"
+    }
+  },
+  "4": {
+    "title": "A torre de Viana",
+    "category": "Património",
+    "place": "Viana do Bolo",
+    "alt": "Torre quadrada iluminada polo sol, com cantaria clara nas esquinas e ameias no alto.",
+    "heading": "O que ficou do castelo",
+    "text": "No alto da vila de Viana do Bolo, a torre de menagem ficou em pé depois de desaparecer grande parte da antiga fortaleza. Na parede, as fileiras de pedra deixam ver as diferentes maos que a fôrom reparando.",
+    "detail": "Hoje guarda umha coleçom etnográfica. Dentro do edifício que em tempos protegia a vila recolhêrom-se ferramentas e objetos das casas e dos ofícios da comarca.",
+    "reading": {
+      "title": "A torre e o museu de Viana",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/34429/2013/02/torre-de-viana-do-bolo/"
+    }
+  },
+  "5": {
+    "title": "A Mesquita",
+    "category": "Lugares",
+    "place": "Viana",
+    "alt": "Telhados de lousa no fundo de um vale, com campos cercados de muros e árvores sem folha.",
+    "heading": "A entrada pola Canda",
+    "text": "Quem vem a pé desde a Póvoa de Seabra passa por Luviám e sobe à portela da Canda. Na descida encontra as primeiras aldeias do concelho da Mesquita.",
+    "detail": "Por aqui entra na Galiza o Caminho Sanabrês. Antes de seguir para a Godinha, atravessa lugares como a Vila Velha e o Pereiro. Para sul, alguns caminhos levam já às aldeias portuguesas de Vinhais.",
+    "reading": {
+      "title": "O Caminho de Santiago pola Mesquita",
+      "publisher": "Concello da Mezquita",
+      "url": "https://amezquita.gal/o-camino-de-santiago/"
+    }
+  },
+  "6": {
+    "title": "Anunciación Casado Atanes",
+    "category": "Memória social",
+    "place": "A Godinha e Viana do Bolo",
+    "alt": "Casas de pedra de dous andares à beira da estrada na Godinha.",
+    "heading": "A Pasionária da comarca do Bolo",
+    "text": "Anunciación Casado Atanes era conhecida pola facilidade com que falava nos comícios. Durante a República organizou o campesinhado e trabalhou com os operários que abriam a linha do caminho de ferro entre a Godinha e Vilar de Bairro.",
+    "detail": "Em agosto de 1936, os golpistas assassinárom-na nas Reverdeitas, no caminho da Godinha a Viana do Bolo.",
+    "caption": "Casas da Godinha.",
+    "credit": {
+      "author": "Simon Burchell",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Gudi%C3%B1a,_Galicia_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "A memória da Pasionária do Bolo",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/movementos-sociais/a-pasionaria-galega-torturada-asasinada-e-exhibida-nun-carro-de-bois"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "2": {
+    "title": "O Sárria",
+    "category": "Rios",
+    "place": "Sárria",
+    "alt": "Um pequeno açude entre árvores e o reflexo do céu na água.",
+    "heading": "Dous nomes para o mesmo rio",
+    "text": "Quem passa por Samos pode ouvir falar do Oríbio. Em Sárria, ao pé da ponte, o nome mais corrente já é o da própria vila. É o mesmo rio que chega desde as montanhas de Triacastela.",
+    "detail": "A água segue para a Póvoa de Sam Juliao, onde encontra o Neira. Juntos vam desaguar no Minho.",
+    "credit": {
+      "author": "MPereiro",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Sarria.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "reading": {
+      "title": "Río Sarria",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Sarria"
+    }
+  },
+  "3": {
+    "title": "A Cova Eirós",
+    "category": "Arqueologia",
+    "place": "Triacastela",
+    "alt": "Linhas de umha figura animal sobre a superfície irregular da rocha da cova.",
+    "heading": "Um animal escondido nos traços",
+    "text": "Procura a linha do lombo e segue-a devagar até à cabeça. Ler as figuras das paredes da Cova Eirós custa trabalho. Há incisons muito finas e traços que passam por cima de outros.",
+    "detail": "Foi nesta cova da serra do Oríbio que se identificárom as primeiras pinturas e gravuras rupestres do Paleolítico conhecidas na Galiza.",
+    "reading": {
+      "title": "As pinturas e os achados da cova",
+      "publisher": "Historia de Galicia",
+      "url": "https://historiadegalicia.gal/2019/03/cova-eiros-a-catedral-da-arte-rupestre-galega-xa-e-bic/"
+    }
+  },
+  "4": {
+    "title": "O claustro grande de Samos",
+    "category": "Património",
+    "place": "Samos",
+    "alt": "Jardim dividido em quatro partes e umha estátua no meio de um claustro de três alturas.",
+    "heading": "Quem está no meio do jardim?",
+    "text": "A figura de pedra é o padre Feijó, escritor e ensaísta que tomou o hábito beneditino em Samos. O escultor Francisco Asorei representou-no sentado, com os livros ao alcance da mao.",
+    "detail": "O mosteiro tem dous claustros. Este, o maior, ficou conhecido também polo nome de Feijó. O outro leva o nome de umha fonte, a das Nereidas.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_San_Xuli%C3%A1n_de_Samos.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "Mosteiro de San Xulián de Samos",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Mosteiro_de_San_Xuli%C3%A1n_de_Samos"
+    }
+  },
+  "5": {
+    "title": "A vila de Samos",
+    "category": "Lugares",
+    "place": "Vale do Oríbio",
+    "alt": "Casas com galerias entre um campo verde e a encosta do vale.",
+    "heading": "Umha volta no Caminho Francês",
+    "text": "Saindo de Triacastela, os peregrinos podem ir direitos a Sárria por Sam Gil ou dar umha volta polo vale do Oríbio. Quem escolhe o segundo itinerário entra em Samos.",
+    "detail": "A vila cresceu no pouco espaço que deixam o rio, a encosta e os muros do mosteiro. Depois de passar a ponte, o caminho volta a procurar a margem entre prados e castinheiros.",
+    "reading": {
+      "title": "Samos",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Samos"
+    }
+  },
+  "6": {
+    "title": "Fiz Vergara Vilarinho",
+    "category": "Literatura",
+    "place": "Santalha, Samos",
+    "alt": "Retrato em sépia do poeta Fiz Vergara Vilarinho de gola escura.",
+    "heading": "Um poeta do vale de Lóuçara",
+    "text": "Fiz Vergara Vilarinho nasceu em Santalha em 1953. A doença obrigou-no a passar boa parte da vida na casa familiar. Desde ali escreveu sobre o rio, as árvores e a gente do vale de Lóuçara.",
+    "detail": "Umha maneira de o ler é levar os versos ao vale. No roteiro de Fiz Vergara, vários artistas deixárom obras à beira dos caminhos que passam polos lugares dos poemas.",
+    "reading": {
+      "title": "Fiz Vergara Vilariño",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Fiz_Vergara_Vilari%C3%B1o"
+    }
+  }
+}

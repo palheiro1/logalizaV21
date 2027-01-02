@@ -1,0 +1,79 @@
+{
+  "2": {
+    "title": "A lagoa de Sobrado",
+    "category": "Paisagem",
+    "place": "Sobrado dos Monges",
+    "alt": "Vista aérea de umha lagoa escura e de margens recortadas entre campos e aldeias.",
+    "heading": "Umha lagoa feita à mao",
+    "text": "A lagoa de Sobrado dava peixe para a mesa do mosteiro e água para os seus moinhos. Fôrom os próprios monges que mandárom fazer a represa.",
+    "detail": "Com os séculos instalárom-se nas margens juncos, salgueiros e muitas aves aquáticas. Entre elas há mergulhons que fazem o ninho sobre a água.",
+    "reading": {
+      "title": "As origens da lagoa",
+      "publisher": "Reserva da Biosfera Mariñas Coruñesas e Terras do Mandeo",
+      "url": "https://turismo.marinasbetanzos.gal/rutas/lagoa-de-sobrado/?lang=gl"
+    }
+  },
+  "3": {
+    "title": "Os melindres",
+    "category": "Doçaria",
+    "place": "Melide",
+    "alt": "Pequenas roscas douradas cobertas de umha camada irregular de açúcar branco.",
+    "heading": "Para que fiquem brancos",
+    "text": "Depois de saírem do forno, os melindres ainda dam umhas voltas no banho de açúcar. Ao arrefecer, a cobertura seca e deixa sobre cada rosca umha película branca que estala ao primeiro dente.",
+    "detail": "Em Melide, as doceiras costumam apresentá-los com outras duas especialidades da vila. Os ricos têm forma alongada e os amendoados levam a amêndoa moída.",
+    "reading": {
+      "title": "A festa dos doces de Melide",
+      "publisher": "Turismo de Galicia",
+      "url": "https://www.turismo.gal/recurso/-/detalle/fi-co-000028/festa-do-melindre-e-da-repostaria-tradicional-da-terra?langId=gl_ES"
+    }
+  },
+  "4": {
+    "title": "Santa Maria de Sobrado",
+    "category": "Património",
+    "place": "Sobrado dos Monges",
+    "alt": "Luz que entra pola cúpula e pola janela do fundo da grande nave da igreja.",
+    "heading": "Onde se perdeu o telhado cresceu um bosque",
+    "text": "Depois da saída dos monges no século XIX, boa parte do mosteiro de Sobrado ficou abandonada. Nas fotografias anteriores à restauraçom veem-se árvores a crescer entre as pedras.",
+    "detail": "A comunidade cisterciense voltou no século XX. Desde o fundo da igreja percebe-se a altura a que os canteiros levantárom a cúpula para deixar entrar a luz.",
+    "reading": {
+      "title": "Mosteiro de Santa María de Sobrado dos Monxes",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Mosteiro_de_Santa_Mar%C3%ADa_de_Sobrado_dos_Monxes"
+    }
+  },
+  "5": {
+    "title": "Sobrado dos Monges",
+    "category": "Lugares",
+    "place": "Terra de Melide",
+    "alt": "Rua com árvores podadas, casas com varandas, carros estacionados e edifícios de pedra.",
+    "heading": "Umha noite antes de Arçua",
+    "text": "O Caminho do Norte entra em Sobrado depois de atravessar as terras altas entre as províncias de Lugo e da Corunha. Muitos caminhantes ficam aqui a dormir, no albergue do mosteiro ou nas casas da vila.",
+    "detail": "Na jornada seguinte, o caminho baixa para Arçua. Ali, à gente que vem da costa cantábrica junta-se a que chegou polo Caminho Francês.",
+    "reading": {
+      "title": "Sobrado",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Sobrado"
+    }
+  },
+  "6": {
+    "title": "A junta irmandinha de Melide",
+    "category": "História",
+    "place": "Melide",
+    "alt": "Casa de pedra com portas e janelas verdes e um banco junto da entrada, na Praça do Convento.",
+    "heading": "Em que lugar se juntaria o país inteiro?",
+    "text": "Na primavera de 1467, os representantes das irmandades galegas escolhêrom Melide para se reunirem. Um dos motivos que recolhem os documentos é muito prático. A vila ficava a meio caminho para quem vinha de tantas partes diferentes.",
+    "detail": "Naquela junta organizárom a defesa comum e escolhêrom os seus responsáveis. Pouco depois começárom a cair as fortalezas dos senhores.",
+    "caption": "Praça do Convento, Melide.",
+    "credit": {
+      "author": "L. Miguel Bugallo Sánchez",
+      "page": "https://commons.wikimedia.org/wiki/File:Melide_Praza_do_convento._Galiza_2008-02-07_37.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Os documentos da junta de Melide",
+      "publisher": "Museo da Terra de Melide",
+      "url": "https://museodaterrademelide.blogspot.com/2024/09/a-xunta-irmandina-de-melide.html?m=1#more"
+    }
+  }
+}

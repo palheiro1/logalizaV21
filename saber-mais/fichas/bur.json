@@ -1,0 +1,81 @@
+{
+  "2": {
+    "title": "O Eu na Cortevelha",
+    "category": "Rios",
+    "place": "Valeira",
+    "alt": "Passarela de madeira sobre o rio, à sombra das árvores da Cortevelha.",
+    "heading": "Antes de fazer de raia",
+    "text": "Na Cortevelha ainda se pode atravessar o Eu por umha pequena ponte de madeira. O rio nasce uns quilómetros mais acima, em Fonte Eu, no mesmo concelho de Valeira.",
+    "detail": "Depois de passar pola Ribeira de Piquim, o Eu vai virando para o norte. Quando chega à ponte dos Santos, entre Ribadeu e as Figueiras, já se misturou com o mar.",
+    "credit": {
+      "author": "Baleira90",
+      "page": "https://commons.wikimedia.org/wiki/File:Rio_Eo.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "Río Eo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Eo"
+    }
+  },
+  "3": {
+    "title": "A trompa da Fonsagrada",
+    "category": "Música",
+    "place": "A Fonsagrada",
+    "alt": "Um homem segura um pequeno instrumento metálico contra a boca e aproxima-lhe o indicador.",
+    "heading": "Para que serve o dedo que fica livre?",
+    "text": "Com umha mao segura-se o ferrinho junto aos dentes. Com um dedo da outra puxa-se da pequena língua de aço e deixa-se vibrar. O som muda conforme o tocador move a língua e abre ou fecha a boca.",
+    "detail": "Na Fonsagrada, onde se conservou a arte de fazer e tocar este instrumento, chama-se trompa. Noutros lugares ouve-se dizer berimbau.",
+    "reading": {
+      "title": "Como se toca a trompa",
+      "publisher": "Consello da Cultura Galega",
+      "url": "https://consellodacultura.gal/asg/instrumentos/os-idiofonos/trompa-ou-birimbau/"
+    }
+  },
+  "4": {
+    "title": "O hospital de Montouto",
+    "category": "Caminhos",
+    "place": "A Fonsagrada",
+    "alt": "Passagem lajeada entre os muros sem telhado de várias construçons de pedra.",
+    "heading": "Um albergue no alto da serra",
+    "text": "Em Montouto, os peregrinos que vinham das Astúrias polo Caminho Primitivo encontravam onde se abrigar. No século XIV já havia um hospital na serra. O conjunto de que vemos os restos é posterior.",
+    "detail": "O caminho passa ainda polo meio dos edifícios. A poucos passos, as pedras de umha anta levam a história deste passo de montanha muito mais atrás.",
+    "reading": {
+      "title": "A anta e o hospital de peregrinos",
+      "publisher": "Terras de Burón",
+      "url": "https://terrasdeburon.es/gl/dolmen-e-hospital-de-montouto/"
+    }
+  },
+  "5": {
+    "title": "Negueira de Moniz",
+    "category": "Lugares",
+    "place": "Burom",
+    "alt": "Casas agrupadas entre prados numha ladeira rodeada de bosque.",
+    "heading": "Duas margens do Návia",
+    "text": "Para ir de umha aldeia a outra de Negueira pode fazer falta sair do concelho. Quando a barragem de Salime encheu, a água do Návia alagou caminhos e deixou separadas as duas margens.",
+    "detail": "A leste do encoro ficárom, entre outras, a aldeia de Foxo e a de Vilar. Houvo tempos em que para muitas viagens do dia a dia se recorria à barca.",
+    "reading": {
+      "title": "Negueira de Muñiz",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Negueira_de_Mu%C3%B1iz"
+    }
+  },
+  "6": {
+    "title": "A torre da Póvoa de Burom",
+    "category": "Património",
+    "place": "A Fonsagrada",
+    "alt": "Torre alta de pedra com pequenas janelas por cima da folhagem.",
+    "heading": "A vila que deu nome à comarca",
+    "text": "A Póvoa de Burom foi a cabeça de um extenso território de montanha. A torre que assoma por cima das árvores é parte do que ficou do seu castelo.",
+    "detail": "Durante séculos, quem vinha polo Caminho Primitivo podia passar pola Póvoa. No século XIX a capital municipal mudou para a Fonsagrada, mas o nome do Burom ficou no mapa.",
+    "credit": {
+      "author": "Xoán Arco da Vella"
+    },
+    "reading": {
+      "title": "Da Póvoa de Burom à Fonsagrada",
+      "publisher": "Concello da Fonsagrada",
+      "url": "https://www.afonsagrada.org/info/historia-e-xeografia"
+    }
+  }
+}

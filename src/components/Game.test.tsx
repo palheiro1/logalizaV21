@@ -5,8 +5,7 @@ import { expect, vi } from "vitest";
 import { Game } from "./Game";
 import { useAuth } from "../contexts/AuthContext";
 import { getDayString, getGlobalContentForDay } from "../hooks/useTodays";
-import { getCountryName, sanitizeCountryName } from "../domain/countries";
-import listagemLigazons from "../domain/listagemLigazons";
+import { getCountryName } from "../domain/countries";
 import { GAME_LANGUAGE } from "../i18n";
 import { gameStorageKey } from "../domain/gameStorage";
 import { loadAllGuesses, saveGuesses } from "../domain/guess";
@@ -84,7 +83,7 @@ test("keeps the result and resource links on the page even when confetti finishe
   setAccount(null);
   const today = getGlobalContentForDay(getDayString());
   const comarca = getCountryName(GAME_LANGUAGE, today.country);
-  const photoUrl = listagemLigazons[sanitizeCountryName(comarca)][today.imageNumber];
+  const photoUrl = `/saber-mais/${today.country.code.toLowerCase()}${today.imageNumber}.html`;
   const view = renderDailyGame();
   const dailyPhoto = screen.getByRole("img", { name: "country to guess" }).getAttribute("src");
   expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
@@ -113,8 +112,8 @@ test("keeps the result and resource links on the page even when confetti finishe
 });
 
 test.each([
-  ["2026-12-26", "Lugo", "lug/lugo2.jpg", "muralla-romana-de-lugo"],
-  ["2026-04-15", "Terra Chá", "tch/terracha6.jpg", "museo-do-castro-viladonga"],
+  ["2026-12-26", "Lugo", "lug/lugo2.jpg", "/saber-mais/lug2.html"],
+  ["2026-04-15", "Terra Chá", "tch/terracha6.jpg", "/saber-mais/tch6.html"],
 ])("pairs the %s photograph with the correct comarca and landmark", (date, comarca, file, landmark) => {
   useGameClock(`${date}T12:00:00Z`);
   setAccount(null);
@@ -125,7 +124,7 @@ test.each([
   submitGuess(comarca);
   expect(screen.getByRole("heading", { name: `Acertaste à 1.ª tentativa! ${comarca}` })).toBeVisible();
   const link = screen.getByRole("link", { name: "Saber mais sobre a imagem" });
-  expect(link).toHaveAttribute("href", expect.stringContaining(landmark));
+  expect(link).toHaveAttribute("href", landmark);
   expect(within(link).getByAltText("")).toHaveAttribute("src", photo);
 });
 

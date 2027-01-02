@@ -89,7 +89,7 @@ function Clue({ day, userId, outcome, settings }: Props & { day: string }) {
         src={
           broken
             ? "/images/comarcas/" + country.code.toLowerCase() + "/mapa.png"
-            : dailyImagePath(country, imageNumber)
+            : dailyImagePath(country, imageNumber, audioSample ? "audio" : "photo")
         }
         alt="Pista visual da comarca de hoje"
         onError={() => setBroken(true)}

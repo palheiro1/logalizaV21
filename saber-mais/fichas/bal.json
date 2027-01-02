@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "A serra do Xurés",
+    "category": "Montanha",
+    "place": "Padrendo, Lóvios",
+    "alt": "Caminho entre mato verde que se dirige a umha crista de granito.",
+    "heading": "A serra muda de nome na raia",
+    "text": "Nos mapas galegos lemos Xurés. Nos portugueses, Gerês. A linha que os separa atravessa estas alturas de granito por onde, muito antes dos parques naturais, passavam pastores, comerciantes e contrabandistas.",
+    "detail": "No lado galego, o parque natural estende-se por seis concelhos. Um dos caminhos mais antigos para atravessar a serra é a estrada romana que sobe à Portela do Homem.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruta_de_Padrendo,_Lobios.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "Baixa Limia - Serra do Xurés",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Baixa_Limia_-_Serra_do_Xur%C3%A9s"
+    }
+  },
+  "3": {
+    "title": "A vaca cachena",
+    "category": "Raças do país",
+    "place": "Olelas, Entrimo",
+    "alt": "Vaca castanha de frente, com dous longos cornos curvados para cima e umha mancha clara à volta do focinho.",
+    "heading": "Os cornos enganam.",
+    "text": "Abrem-se em forma de lira, bem para lá das orelhas. Por baixo destes cornos enormes há umha vaca de pouca altura. A cachena move-se bem polos terrenos íngremes da serra do Xurés.",
+    "detail": "A raça chegou a estar em perigo de desaparecer. Em Olelas, no concelho de Entrimo, conservárom-se alguns dos animais que permitírom a sua recuperaçom.",
+    "reading": {
+      "title": "Como se recuperou a cachena",
+      "publisher": "Orgullo Galego",
+      "url": "https://orgullogalego.gal/vaca-cachena/"
+    }
+  },
+  "4": {
+    "title": "Aquis Querquennis",
+    "category": "Arqueologia",
+    "place": "Porto Quintela, Bande",
+    "alt": "Vista aérea de recintos retangulares alinhados junto da água.",
+    "heading": "As ruas de um acampamento romano",
+    "text": "As fileiras de quartos que se repetem à esquerda pertenciam aos barracons dos soldados. Havia também celeiros, um hospital e um edifício onde se reunia o comando.",
+    "detail": "O acampamento de Porto Quintela ficava à beira da Via Nova, a estrada romana que unia Braga e Astorga. Hoje é o nível da água da barragem das Conchas que decide quanto dele fica à vista.",
+    "reading": {
+      "title": "Aquis Querquennis",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Aquis_Querquennis"
+    }
+  },
+  "5": {
+    "title": "Entrimo",
+    "category": "Lugares",
+    "place": "Entrimo",
+    "alt": "Por cima dos telhados e dos carvalhos sem folha sobressaem os montes cobertos de neve.",
+    "heading": "Caminhos para Castro Laboreiro",
+    "text": "Em Entrimo, para ir a Portugal há caminhos que sobem a serra. Do outro lado dos penedos fica o território de Castro Laboreiro, no concelho de Melgaço.",
+    "detail": "A capital municipal chama-se A Terrachá. No meio da povoaçom ergue-se Santa Maria a Real, com umha fachada barroca onde os canteiros trabalhárom o granito quase como se fosse madeira.",
+    "reading": {
+      "title": "Entrimo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Entrimo"
+    }
+  },
+  "6": {
+    "title": "As aldeias do Lindoso",
+    "category": "Memória social",
+    "place": "Aceredo e Buscalque, Lóvios",
+    "alt": "Umha mulher diante de umha fileira de agentes com capacetes e escudos.",
+    "heading": "Antes de a água chegar",
+    "text": "Quando soubérom que as casas iam ficar debaixo da água, vários vizinhos começárom a filmar. Guardárom nas fitas as ruas, o trabalho de cada dia e os protestos contra a barragem.",
+    "detail": "Em 1992, o enchimento do encoro do Lindoso cobriu Aceredo e Buscalque. Anos depois, aquelas gravaçons domésticas dérom origem ao documentário «Os días afogados».",
+    "reading": {
+      "title": "O documentário «Os días afogados»",
+      "publisher": "AGAPI",
+      "url": "https://www.agapi.gal/proyectos/os-dias-afogados/"
+    }
+  }
+}

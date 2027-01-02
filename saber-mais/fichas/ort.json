@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Porto do Barqueiro",
+    "category": "Portos",
+    "place": "Manhom",
+    "alt": "Casas de cores sobem pola encosta acima de um pequeno cais com barcos amarrados.",
+    "heading": "Antes das pontes havia que chamar o barqueiro",
+    "text": "O Sor chega aqui ao mar e separa o concelho de Manhom do do Vicedo. Quando ainda nom havia ponte para atravessar a ria, um barqueiro encarregava-se de passar pessoas e mercadorias.",
+    "detail": "O ofício acabou por dar nome ao porto e à própria ria. Da banda de Manhom, as casas fôrom subindo em escada pola aba do monte.",
+    "reading": {
+      "title": "O Porto do Barqueiro, Mogor, Mañón",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/O_Porto_do_Barqueiro%2C_Mogor%2C_Ma%C3%B1%C3%B3n"
+    }
+  },
+  "3": {
+    "title": "Os sanandresinhos",
+    "category": "Artesanato",
+    "place": "Santo André de Teixido, Cedeira",
+    "alt": "Figurinhas pintadas de muitas cores, entre elas um peixe, umha mao e umha flor.",
+    "heading": "Que se fai com o miolo do pam?",
+    "text": "Em Teixido amassa-se o miolo, dá-se-lhe forma com os dedos e deixa-se endurecer antes de pintar. Assim nascem os sanandresinhos que os romeiros levam para a casa.",
+    "detail": "Há barcas, peixes, escadas e maos. Cada figura tem a sua encomenda. A barca, por exemplo, leva consigo o desejo de umha boa viagem e de um regresso seguro.",
+    "reading": {
+      "title": "Os sanandresinhos de Jorge Bellón",
+      "publisher": "Arquivo DIDAC Galicia",
+      "url": "https://arquivodidac.gal/peza-catalogo/jorge-bellon-sanandresinos-2020/"
+    }
+  },
+  "4": {
+    "title": "O convento dos dominicanos",
+    "category": "Património",
+    "place": "Ortigueira",
+    "alt": "Pátio de pedra com um relógio por cima do telhado e umha ala de arcadas.",
+    "heading": "De armazém a teatro",
+    "text": "Os frades de Ortigueira guardavam vinho e lenha numha das alas do convento. A meados do século XIX, um grupo de vizinhos achou que o espaço dava para montar um teatro.",
+    "detail": "Ainda hoje se pode entrar no Teatro da Beneficência e ver o pequeno palco debaixo da pintura do teto. Outras dependências do convento acolhem a casa do concelho.",
+    "reading": {
+      "title": "Do convento ao Teatro da Beneficência",
+      "publisher": "Concello de Ortigueira · PDF",
+      "url": "https://concellodeortigueira.gal/wp-content/uploads/2019/01/Info-Teatro-de-Beneficencia.-Ingles-e-Galego.pdf#page=2"
+    }
+  },
+  "5": {
+    "title": "Santo André de Teixido",
+    "category": "Lugares",
+    "place": "Cedeira",
+    "alt": "Casas brancas no meio da serra da Capelada, com altos cantis e ilhotes ao fundo.",
+    "heading": "O caminho que se fai em vida",
+    "text": "«A Santo André de Teixido vai de morto quem nom foi de vivo.» Daí o cuidado que manda a tradiçom com os animais pequenos que atravessam o caminho. Pode ir neles a alma de quem deixou a viagem por fazer.",
+    "detail": "A aldeia do santuário assenta numha das poucas abertas que deixa a serra da Capelada na descida para o mar.",
+    "reading": {
+      "title": "Santuario de Santo André de Teixido",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Santuario_de_Santo_Andr%C3%A9_de_Teixido"
+    }
+  },
+  "6": {
+    "title": "Federico Macinheira",
+    "category": "Pessoas",
+    "place": "O Barqueiro, Manhom",
+    "alt": "Retrato antigo de um homem de barba e bigode com papéis sobre a mesa.",
+    "heading": "O homem que seguiu a pista das mámoas",
+    "text": "Federico Macinheira nasceu no Porto do Barqueiro em 1870. Percorreu as serras da Faladoira e da Coriscada anotando onde encontrava mámoas, os montículos de terra que cobrem sepulturas pré-históricas.",
+    "detail": "Chegou a registar mais de duascentas. Ao situá-las no mapa reparou em que muitas se alinhavam ao longo de um velho caminho polos altos da serra.",
+    "reading": {
+      "title": "Federico Maciñeira",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Federico_Maci%C3%B1eira"
+    }
+  }
+}

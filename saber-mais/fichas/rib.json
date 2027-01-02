@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "O Ávia",
+    "category": "Rios",
+    "place": "O Ribeiro",
+    "alt": "Um passeio arborizado acompanha a curva de um rio largo diante das casas.",
+    "heading": "A resposta está no nome de Ribadávia",
+    "text": "Para saber onde acaba o Ávia, basta desmanchar o nome da capital do Ribeiro. A vila assenta à beira deste rio e perto das suas últimas curvas, antes de entregar a água ao Minho.",
+    "detail": "Desde a serra do Suído, o Ávia passa por terras de Aviom e de Leiro. Nas encostas mais abrigadas do vale estendem-se as vinhas.",
+    "reading": {
+      "title": "Río Avia",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Avia"
+    }
+  },
+  "3": {
+    "title": "A Festa da Istoria",
+    "category": "Festas",
+    "place": "Ribadávia",
+    "alt": "Um cortejo com roupas de época passa por umha praça enfeitada com bandeirolas.",
+    "heading": "Quanto custa um jantar em maravedis?",
+    "text": "Nos dias da Festa da Istoria, quem chega a Ribadávia pode trocar euros por maravedis e fazer as compras com a moeda da festa. Também há quem alugue roupa para andar pola vila vestido à moda medieval.",
+    "detail": "Um dos atos mais concorridos é a representaçom de um casamento judeu, lembrança da comunidade que viveu nas ruas da velha judaria.",
+    "reading": {
+      "title": "O programa da Festa da Istoria",
+      "publisher": "Festa da Istoria",
+      "url": "https://festadaistoria.com/"
+    }
+  },
+  "4": {
+    "title": "A eira de Barroso",
+    "category": "Arquitetura",
+    "place": "Aviom",
+    "alt": "Umha fileira de canastros sobre pés de pedra à volta de um espaço lajeado.",
+    "heading": "Umha eira, muitos donos",
+    "text": "Cada família podia ter o seu canastro, mas o espaço para trabalhar o cereal era comum. Em Barroso, os celeiros dispõem-se arredor de umha grande eira de lajes de granito.",
+    "detail": "No centro havia sítio para estender a colheita ao sol e fazer a malha. Aos lados, o milho ficava ao abrigo da chuva e bem ventilado entre as ripas dos canastros.",
+    "reading": {
+      "title": "Os canastros de Barroso",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/87582/2016/07/eirado-e-campo-de-horreos-de-barroso/"
+    }
+  },
+  "5": {
+    "title": "A ponte pendurada de Leiro",
+    "category": "Lugares",
+    "place": "Leiro",
+    "alt": "Umha passarela clara sobre o Ávia liga as casas da vila aos campos da outra margem.",
+    "heading": "Passar o Ávia a pé",
+    "text": "O traço branco que cruza o rio na foto é a ponte pendurada de Leiro. Ao passar a pé por ela sente-se debaixo dos pés um pequeno balanço que as pontes de pedra nom têm.",
+    "detail": "Um pouco mais abaixo, em Sam Clódio, o Ávia passa por baixo dos arcos de umha ponte muito mais antiga. As duas passagens ficam a distância de passeio.",
+    "reading": {
+      "title": "A passagem sobre o Ávia",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/119075/2025/03/ponte-colgante-de-leiro/"
+    }
+  },
+  "6": {
+    "title": "As veigas de Castrelo",
+    "category": "Memória social",
+    "place": "Castrelo de Minho",
+    "alt": "O encoro visto desde Ribadávia, com fileiras de vinha à frente e névoa nas encostas.",
+    "heading": "Que havia debaixo da água?",
+    "text": "Nas veigas que hoje cobre o encoro de Castrelo de Minho cultivavam-se vinhas, milho e produtos da horta. As famílias que dali tiravam o sustento resistírom durante anos à construçom da barragem de Fenosa.",
+    "detail": "Em 1966, a defesa de Castrelo chegou às ruas de outras vilas galegas. Desde a margem onde se tomou a fotografia, as terras por que luitárom ficam debaixo de água.",
+    "credit": {
+      "author": "Elisardojm",
+      "page": "https://commons.wikimedia.org/wiki/File:Encoro_de_Castrelo_de_Mi%C3%B1o_dende_Ribadavia_2.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "As revoltas de Castrelo de Minho",
+      "publisher": "Asociación Socio-Pedagóxica Galega",
+      "url": "https://literaturagalega.as-pg.gal/eventos/as-revoltas-de-castrelo-de-mino.html"
+    }
+  }
+}

@@ -9,7 +9,7 @@ import { CountryInput } from "./CountryInput";
 import { Guesses } from "./Guesses";
 import { Share } from "./Share";
 import NewPhase from "./NewPhase";
-import listagemLigazons from "../domain/listagemLigazons";
+import { articlePath } from "../domain/photoClues";
 import { usePostGameGuide } from "../hooks/usePostGameGuide";
 import { Twemoji } from "react-emoji-render";
 import { toast } from "react-toastify";
@@ -113,9 +113,10 @@ function AccountGame({
     () => (country ? getCountryName(i18n.resolvedLanguage, country) : ""),
     [country, i18n.resolvedLanguage]
   );
-  const normalizedCountryName = sanitizeCountryName(countryName);
 
-  const srcImage = country ? dailyImagePath(country, randomImageNumber) : null;
+  const srcImage = country
+    ? dailyImagePath(country, randomImageNumber, isAudioDay ? "audio" : "photo")
+    : null;
   const mapImage = country ? `/images/${srcImageFolder}/${country.code.toLowerCase()}/mapa.png` : null;
 
   const [currentGuess, setCurrentGuess] = useState("");
@@ -594,7 +595,9 @@ function AccountGame({
       clueUrl={
         audioSample
           ? audioSample.recordUrl
-          : listagemLigazons[normalizedCountryName]?.[randomImageNumber]
+          : country
+            ? articlePath(country.code, randomImageNumber)
+            : undefined
       }
       isAudioDay={isAudioDay}
     />

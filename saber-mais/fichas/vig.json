@@ -1,0 +1,85 @@
+{
+  "2": {
+    "title": "O Galinheiro",
+    "category": "Serra",
+    "place": "Vigo e Gondomar",
+    "alt": "Umha crista de grandes penedos eleva-se por cima de um pinhal.",
+    "heading": "A montanha atrás da cidade",
+    "text": "Desde a ria, os cumes do Galinheiro aparecem atrás de Vigo. De perto, o perfil serrado resolve-se numha sucessom de penedos e paredes de rocha onde se pratica a escalada.",
+    "detail": "A serra continua para sul, polas terras de Gondomar, Mós, o Porrinho e Tui. Na outra ponta fica o monte Aloia, por cima do vale do Minho.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Monte_Gali%C3%B1eiro_(3355188581).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "Serra do Galiñeiro",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Serra_do_Gali%C3%B1eiro"
+    }
+  },
+  "3": {
+    "title": "O Merdeiro",
+    "category": "Entrudo",
+    "place": "Bairro velho de Vigo",
+    "alt": "Máscaras de cara vermelha, roupa branca, coletes de cores e paus numha rua empedrada.",
+    "heading": "De quem se riam os marinheiros?",
+    "text": "Os camponeses que vinham recolher à cidade os resíduos com que adubavam as leiras eram conhecidos como escabicheiros. No Entrudo, os marinheiros de Vigo imitavam-nos com roupa de lavoura, máscara e pau na mao.",
+    "detail": "A figura do Merdeiro deixou de sair durante décadas. Recuperada a festa, voltou a correr atrás de quem se cruza com ele nas ruas do bairro velho.",
+    "reading": {
+      "title": "Como se recuperou o Merdeiro",
+      "publisher": "Asociación Etnográfica A Merdeira",
+      "url": "https://www.omerdeiro.org/"
+    }
+  },
+  "4": {
+    "title": "O farol do cabo Silleiro",
+    "category": "Costa",
+    "place": "Baredo, Baiona",
+    "alt": "Farol de faixas horizontais vermelhas e brancas sobre umha costa de rocha batida polo mar.",
+    "heading": "Dous faróis para um cabo",
+    "text": "O primeiro farol de Silleiro ficava mais abaixo, perto das pedras da beira do mar. Em 1924 acendeu-se o da fotografia, construído encosta acima para que a sua luz se visse de mais longe.",
+    "detail": "O cabo marca a mudança de rumo para quem navega desde a Guarda. Passado Silleiro, a costa volta para dentro, a caminho da baía de Baiona.",
+    "reading": {
+      "title": "Faro de cabo Silleiro",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Faro_de_cabo_Silleiro"
+    }
+  },
+  "5": {
+    "title": "Mós",
+    "category": "Lugares",
+    "place": "Vale da Lourinha",
+    "alt": "Casas de telha e campos entre lombas arborizadas, com serras no horizonte.",
+    "heading": "No caminho de Tui a Compostela",
+    "text": "O Caminho Português atravessa o concelho de Mós antes de baixar para Redondela. Na paróquia de Santa Eulália, a rua por onde passam os peregrinos leva até ao paço dos marqueses de Mós.",
+    "detail": "A proximidade de Vigo mudou a paisagem do vale. Entre as casas e as vinhas abrem-se hoje estradas e grandes áreas industriais.",
+    "reading": {
+      "title": "O Caminho Português ao passar por Mós",
+      "publisher": "Concello de Mos",
+      "url": "https://mos.gal/ruta-xacobea/"
+    }
+  },
+  "6": {
+    "title": "O Diretório Antiforal de Teis",
+    "category": "História",
+    "place": "Vigo",
+    "alt": "Figura de pedra de umha labrega junto a umha placa de homenagem ao sindicato de Teis.",
+    "heading": "Quanto milho ficava em casa?",
+    "text": "Quem trabalhava umha leira podia ter de entregar cada ano milho, centeio ou dinheiro ao titular do foro. A obrigaçom continuava mesmo que a família levasse geraçons a fazer produtiva aquela terra.",
+    "detail": "A 5 de janeiro de 1908 constituiu-se em Teis um diretório para acabar com essas rendas. Na avenida da Galiza, a figura de pedra da foto lembra as mulheres e os homens do sindicato agrário da paróquia.",
+    "caption": "Homenagem ao Sindicato de Agricultores de Teis.",
+    "credit": {
+      "author": "farrangallo",
+      "page": "https://commons.wikimedia.org/wiki/File:Al_Sindicato_de_labradores_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "A luita contra os foros",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/opinion/manuel-mera/sangue-bagoas-dignidade-rebeldia-loita-foros/20180108205408064905.html"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Támega",
+    "category": "Rios",
+    "place": "Veiga de Verim",
+    "alt": "Um curso de água tranquilo entre árvores, erva e ilhotas de vegetaçom.",
+    "heading": "Por aqui vai-se ao Douro",
+    "text": "A água que passa por Verim tem um destino pouco habitual nos rios galegos. Em vez de seguir para umha ria, vai para sul, entra em Portugal por terras de Chaves e atravessa a cidade de Amarante.",
+    "detail": "Só depois de receber vários afluentes, já perto de Entre-os-Rios, o Támega se junta ao Douro. Por essa via chega finalmente ao Atlântico.",
+    "reading": {
+      "title": "Río Támega",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_T%C3%A1mega"
+    }
+  },
+  "3": {
+    "title": "Os Peliqueiros de Laça",
+    "category": "Entrudo",
+    "place": "Laça",
+    "alt": "De costas, um Peliqueiro deixa ver a pele da máscara e os chocalhos presos à cintura.",
+    "heading": "Reconhecê-los de costas",
+    "text": "A pele que cobre a parte traseira da máscara, a pelica, dá nome ao Peliqueiro. À cintura leva um cinto com seis chocalhos. Bem antes de dobrar a esquina já se ouve vir o grupo.",
+    "detail": "No domingo de Entrudo, em Laça, os Peliqueiros estreiam os trajes e saem a correr em fila. Os chocalhos têm de soar a compasso.",
+    "reading": {
+      "title": "Entroido de Laza",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Entroido_de_Laza"
+    }
+  },
+  "4": {
+    "title": "O castelo de Monte Rei",
+    "category": "Património",
+    "place": "Monte Rei",
+    "alt": "Caminho entre campos que sobe até a um conjunto de torres e muralhas.",
+    "heading": "Há umha vila dentro das muralhas",
+    "text": "Desde Verim distinguem-se as torres no alto. Quando se sobe a Monte Rei aparecem também as ruas, a igreja de Santa Maria de Graça, o paço dos condes e o antigo hospital de peregrinos.",
+    "detail": "A fortaleza dominava o vale do Támega e os caminhos para Ourense, Seabra e Portugal. A própria vila fortificada acabou por dar nome à comarca.",
+    "reading": {
+      "title": "Castelo de Monterrei",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Castelo_de_Monterrei"
+    }
+  },
+  "5": {
+    "title": "Vilar de Avós",
+    "category": "Lugares",
+    "place": "Monte Rei",
+    "alt": "Um núcleo de casas no fundo de um vale, visto de um alto entre penedos.",
+    "heading": "Pelos caminhos do contrabando",
+    "text": "No concelho de Vilar de Avós, várias aldeias estám a pouca distância de Portugal. Durante muito tempo, passar umha carga de café ou de outro produto de um lado para o outro da raia ajudou a sustentar muitas casas.",
+    "detail": "Parte desses trilhos percorre-se hoje a pé na rota do contrabando. Pelo caminho encontram-se moinhos, regatos e marcos de fronteira.",
+    "reading": {
+      "title": "Vilardevós",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Vilardev%C3%B3s"
+    }
+  },
+  "6": {
+    "title": "O missal de Monte Rei",
+    "category": "Livros",
+    "place": "Monte Rei",
+    "alt": "Reproduçom de páginas de um missal com letras pretas e vermelhas dispostas em duas colunas.",
+    "heading": "Um livro com dia e lugar de nascimento",
+    "text": "A 3 de fevereiro de 1494, Gonzalo Rodríguez de la Passera e Xoán de Porras acabárom em Monte Rei a impressom do «Missale Auriense». Conhecemos a data porque a deixárom registada no fim do livro.",
+    "detail": "O bispado de Ourense encomendara o missal para as suas igrejas. É um dos primeiros livros que saírom de um prelo na Galiza.",
+    "reading": {
+      "title": "A impressom do «Missale Auriense»",
+      "publisher": "Real Academia Galega",
+      "url": "https://academia.gal/-/o-misale-auriense-530-anos-do-primeiro-libro-impreso-en-galicia"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "2": {
+    "title": "O rio Cabreira",
+    "category": "Rios",
+    "place": "A Banha, Enzinedo",
+    "alt": "Um regato serpenteia por um prado no fundo de um vale com neve nas cabeceiras.",
+    "heading": "Um rio que dá a volta",
+    "text": "O Cabreira nasce no maciço de Trevinca e passa polo lago da Banha. Se o seguirmos no mapa, primeiro leva-nos para leste. Depois descreve umha curva larga e volta em direçom ao Sil.",
+    "detail": "Ao longo desse percurso o vale estreita-se e apenas deixa lugar para pequenas veigas. Na Ponte de Domingos Flórez juntam-se finalmente os dous rios.",
+    "credit": {
+      "author": "Roberto Toral",
+      "page": "https://commons.wikimedia.org/wiki/File:Nacimiento_del_r%C3%ADo_Cabrera.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "Río Cabreira",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Cabreira"
+    }
+  },
+  "3": {
+    "title": "A águia-real",
+    "category": "Aves",
+    "place": "Serras da Cabreira",
+    "alt": "Águia pousada de perfil, com bico curvo e penas douradas na nuca.",
+    "heading": "A nuca dourada",
+    "text": "Com as asas fechadas dá para ver bem a diferença entre as penas castanhas do dorso e as mais claras que cobrem a nuca. A essa cor deve a águia-real o nome de águia-dourada noutras línguas.",
+    "detail": "As paredes de rocha dos vales da Cabreira oferecem-lhe lugares abrigados para o ninho. Para caçar aproveita os espaços abertos de mato e pasto.",
+    "reading": {
+      "title": "As águias das serras galegas",
+      "publisher": "Galiza Livre",
+      "url": "https://www.galizalivre.com/2020/03/17/aguia-a-rainha-das-serras/"
+    }
+  },
+  "4": {
+    "title": "Os canais do ouro",
+    "category": "Engenharia",
+    "place": "Cabreira",
+    "alt": "Um corredor estreito talhado na rocha acompanha o flanco abrupto de um vale.",
+    "heading": "Parece um caminho. Por aqui corria água.",
+    "text": "Para lavar as terras das Médulas, os romanos precisavam de água em grandes quantidades. Fôrom buscá-la, entre outros sítios, à bacia do rio Cabreira.",
+    "detail": "O canal tinha de perder altura muito devagar. Por isso dá tantas voltas à montanha e, onde o penedo nom deixava espaço, os trabalhadores abrírom umha caixa na própria rocha.",
+    "credit": {
+      "author": "Karkeixa",
+      "page": "https://commons.wikimedia.org/wiki/File:Canal_romano_de_Llamas.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "reading": {
+      "title": "Canales romanos de Las Médulas",
+      "publisher": "Wikipedia em castelhano",
+      "url": "https://es.wikipedia.org/wiki/Canales_romanos_de_Las_M%C3%A9dulas"
+    }
+  },
+  "5": {
+    "title": "A Ponte de Domingos Flórez",
+    "category": "Lugares",
+    "place": "Cabreira",
+    "alt": "Ponte de vários arcos junto às casas da vila, entre montes baixos.",
+    "heading": "Umha ponte deu nome à vila",
+    "text": "Na contorna basta dizer a Ponte. A povoaçom cresceu junto à passagem do rio Cabreira, muito perto do lugar onde este entrega as águas ao Sil.",
+    "detail": "Polo vale do Sil chega-se em poucos quilómetros a Valdeorras. Seguindo o Cabreira águas acima, o caminho entra na parte mais encaixada da comarca que leva o nome do rio.",
+    "credit": {
+      "author": "Estevoaei",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Ponte_de_Domingos_Fl%C3%B3rez.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "A Ponte de Domingos Flórez",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/A_Ponte_de_Domingos_Fl%C3%B3rez"
+    }
+  },
+  "6": {
+    "title": "Mulheres na resistência",
+    "category": "Memória social",
+    "place": "Montes da Cabreira",
+    "alt": "Vertentes de mato baixo e um caminho em ziguezague na encosta dos montes da Cabreira.",
+    "heading": "Quem andava no monte?",
+    "text": "Desde as Médulas, no Berzo, veem-se do outro lado do vale os montes da Cabreira. Anos depois de acabada a Guerra Civil, a guerrilha contra a ditadura de Franco continuava ativa nestas serras.",
+    "detail": "Havia mulheres que levavam correio, procuravam comida e davam abrigo nas casas. Outras viviam no monte. Entre as pessoas do grupo de Manuel Girón na Cabreira estava Alida González.",
+    "caption": "Os montes da Cabreira vistos desde as Médulas, no Berzo.",
+    "credit": {
+      "author": "Cernnunos",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Cabrera_desde_LasMedulas.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "A memória da guerrilha em Leom",
+      "publisher": "elDiario.es",
+      "url": "https://www.eldiario.es/comunitat-valenciana/guerrilla-provincia-leon_1_3846995.html"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "2": {
+    "title": "A muralha romana de Lugo",
+    "category": "Património",
+    "place": "Lugo",
+    "alt": "Passeio largo na parte superior da muralha, com as torres da catedral ao fundo.",
+    "heading": "Dar a volta sem descer",
+    "text": "O caminho por onde vai a gente na foto chama-se adarve. Podes subir por umha das escadas, caminhar mais de dous quilómetros por cima da muralha romana e voltar ao mesmo sítio.",
+    "detail": "No percurso há casas quase à altura dos olhos, quintais, torres e ruas que desaparecem debaixo dos pés. Por ali passam as dez portas que ligam a cidade velha com o resto de Lugo.",
+    "reading": {
+      "title": "O traçado da muralha no mapa",
+      "publisher": "Concello de Lugo",
+      "url": "https://mapas.lugo.gal/gl/lugo-romano/resource/muralla-romana-de-lugo"
+    }
+  },
+  "3": {
+    "title": "Fuxan os Ventos",
+    "category": "Música",
+    "place": "Lugo",
+    "alt": "Retrato do grupo ao ar livre, com guitarras e outros instrumentos no chao.",
+    "heading": "Quando umha cançom batiza o grupo",
+    "text": "Em 1972, uns estudantes de Lugo apresentárom-se ao festival das Sam Lucas de Mondonhedo com o nome de Folk 72. Ganhárom com umha peça chamada «Fuxan os ventos». Ao regresso já tinham como se chamar.",
+    "detail": "No repertório de Fuxan os Ventos, ao lado dos romances que aprendêrom de ouvido, há poemas de Manuel Maria e de Marica Campo a que o grupo puxo música.",
+    "reading": {
+      "title": "Fuxan os Ventos",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Fuxan_os_Ventos"
+    }
+  },
+  "4": {
+    "title": "Sam Paio de Narla",
+    "category": "Património",
+    "place": "Friol",
+    "alt": "Vista desde o pé de umha torre alta de pedra escura, com pequenas aberturas e ameias.",
+    "heading": "Que se guarda dentro de umha fortaleza?",
+    "text": "Na torre de Sam Paio de Narla e nas salas da casa forte de Friol há armas e armaduras. Mas também há um tear, instrumentos de cozinha e ferramentas para trabalhar a terra.",
+    "detail": "A Deputaçom comprou o edifício em 1939. Décadas depois abriu aqui um museu etnográfico. A cozinha, com a sua grande lareira, ficou entre as salas que se podem visitar.",
+    "reading": {
+      "title": "As coleçons do museu de Sam Paio",
+      "publisher": "Museos de Galicia",
+      "url": "https://museos.xunta.gal/gl/museos/museo-etnografico-e-da-historia-san-paio-narla"
+    }
+  },
+  "5": {
+    "title": "Ferreira de Palhares",
+    "category": "Lugares",
+    "place": "Gontim",
+    "alt": "Claustro com arcadas de pedra e umha palmeira que assoma por cima da parede.",
+    "heading": "A aldeia do mosteiro",
+    "text": "Em Gontim, o caminho de Ferreira de Palhares leva-nos a umha paróquia que cresceu à volta de um mosteiro. Os documentos conservados permitem seguir a sua história desde os primeiros séculos da Idade Média.",
+    "detail": "Os arcos de meio ponto da fotografia pertencem ao claustro renascentista. Muito antes de se levantar esta galeria já se entrava pola porta románica da igreja.",
+    "credit": {
+      "author": "José Antonio Gil Martínez",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Santa_Mar%C3%ADa_de_Ferreira_de_Pallares,_Gunt%C3%ADn.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "reading": {
+      "title": "A igreja e o claustro de Ferreira",
+      "publisher": "De cabo a rabo",
+      "url": "https://decaboarabo.org/igrexa-e-mosteiro-de-ferreira-de-pallares-concello-de-guntin/"
+    }
+  },
+  "6": {
+    "title": "A tratorada de 1977",
+    "category": "Memória social",
+    "place": "Lugo",
+    "alt": "Umha fileira de tratores estacionados na rua, com grupos de gente entre os veículos.",
+    "heading": "Por que saírom os tratores à estrada?",
+    "text": "Em dezembro de 1977, milhares de tratores ocupárom as estradas galegas. Nas comarcas de Lugo, como no resto do país, muitas famílias trabalhavam as suas próprias terras sem terem ninguém assalariado.",
+    "detail": "Um dos motivos da mobilizaçom foi a chamada quota empresarial agrária. As famílias labregas perguntavam por que tinham de pagar como empresárias se o trabalho o faziam elas.",
+    "caption": "Tratorada na Galiza.",
+    "credit": {
+      "author": "Xesús Méndez"
+    },
+    "reading": {
+      "title": "A tratorada contada polos protagonistas",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/galiza-cota-empresarial/20171129182716063777.html"
+    }
+  }
+}

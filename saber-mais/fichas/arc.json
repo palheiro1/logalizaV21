@@ -1,0 +1,84 @@
+{
+  "2": {
+    "title": "O Ulha em Remesquide",
+    "category": "Rios",
+    "place": "Touro",
+    "alt": "Umha passagem estreita de madeira sobre as águas do Ulha, entre dous apoios de pedra.",
+    "heading": "De Touro a Vila de Cruzes",
+    "text": "A ponte velha de Remesquide cruza o Ulha à altura da paróquia de Ribeira. De um lado fica Touro, na comarca de Arçua. Do outro, Vila de Cruzes, na do Deça.",
+    "detail": "O rio fai de raia em boa parte do seu curso. Quem passava estas tábuas mudava de concelho, de comarca e também de província.",
+    "credit": {
+      "author": "Xosé Antonio",
+      "page": "https://commons.wikimedia.org/wiki/File:Ponte_vella_de_Remesquide.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "reading": {
+      "title": "Río Ulla",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Ulla"
+    }
+  },
+  "3": {
+    "title": "A feira do queijo de Arçua",
+    "category": "Queijos",
+    "place": "Arçua",
+    "alt": "Postos de queijeiras com peças redondas de vários tamanhos sobre toalhas brancas.",
+    "heading": "A forma também conta",
+    "text": "Olha para as primeiras peças da bancada. Os queijos de Arçua-Ulhoa som baixos, de faces largas e bordos arredondados. Com o leite de vaca também se fai o queijo de tetilha, que acaba em ponta.",
+    "detail": "Na festa de Arçua, as queijeiras trazem as peças inteiras. Ao abrir umha das mais novas vê-se a pasta branda que há debaixo da côdea fina.",
+    "credit": {
+      "author": "Adrián Estévez (Estevoaei)",
+      "page": "https://commons.wikimedia.org/wiki/File:Festa_do_queixo_de_Arz%C3%BAa.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "Como reconhecer um Arçua-Ulhoa",
+      "publisher": "Axencia Galega da Calidade Alimentaria",
+      "url": "https://experienciasdecalidade.gal/gl/de-onde-ves-sendo/dop-arzua-ulloa"
+    }
+  },
+  "4": {
+    "title": "A capela da Madalena",
+    "category": "Património",
+    "place": "Arçua",
+    "alt": "Porta de madeira enquadrada por vários arcos de pedra num muro de alvenaria.",
+    "heading": "Um hospital para quem vinha a pé",
+    "text": "A porta da capela é o que mais chama a atençom no muro. Ao lado dela, o antigo convento dos agostinhos dava pousada a quem fazia o Caminho de Santiago.",
+    "detail": "A palavra «hospital» tinha aqui um sentido amplo. Também recebia quem precisava de um teto para passar a noite. Séculos depois, o edifício voltou a acolher peregrinos como albergue.",
+    "reading": {
+      "title": "A capela dos peregrinos",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/32663/2013/01/capela-da-madalena-3/"
+    }
+  },
+  "5": {
+    "title": "Boimorto",
+    "category": "Lugares",
+    "place": "Boimorto",
+    "alt": "Um edifício de paredes ocre e umha grande galeria envidraçada junto à estrada.",
+    "heading": "A terra de Luz Casal",
+    "text": "Boimorto fica entre Arçua e Vila Santar, numha zona de pequenas aldeias e exploraçons de leite. Aqui nasceu a cantora Luz Casal.",
+    "detail": "Em 2012, a artista e o concelho botárom a andar o Festival da Luz. Por uns dias, os prados de Orros, em Andabao enchem-se de palcos, músicos e público que chega de bem longe.",
+    "reading": {
+      "title": "O Festival da Luz",
+      "publisher": "Concello de Boimorto",
+      "url": "https://concellodeboimorto.es/es/festival-de-la-luz"
+    }
+  },
+  "6": {
+    "title": "A mina de Touro",
+    "category": "Território",
+    "place": "Touro e Pinho",
+    "alt": "Vista aérea de umha corta com água no fundo e taludes despidos de vegetaçom.",
+    "heading": "O cobre e a água",
+    "text": "A céu aberto, a extraçom de cobre deixou estas grandes cavidades em Touro. A chuva que entra na mina acaba por chegar aos regatos da bacia do Ulha.",
+    "detail": "Quando se propuxo retomar a exploraçom, à vizinhança de Touro e do Pinho juntou-se gente da ria de Arouça, onde desagua o rio. Em 2020 aquele projeto recebeu um parecer ambiental desfavorável.",
+    "reading": {
+      "title": "A oposiçom à mina de cobre",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/loita-vecinal-consigue-enterrar-proxecto-da-mina-touro-pino/20200128205902090352.html"
+    }
+  }
+}

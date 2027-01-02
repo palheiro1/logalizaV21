@@ -1,0 +1,77 @@
+{
+  "2": {
+    "title": "Castromao",
+    "category": "Arqueologia",
+    "place": "Celanova",
+    "alt": "Vista aérea de um outeiro com restos de casas redondas ao longo da encosta.",
+    "heading": "Um acordo escrito em bronze",
+    "text": "Nas escavaçons de Castromao apareceu umha placa que permite dar nome às gentes que viviam por estas terras. No ano 132, os coelernos assinárom um pacto de hospitalidade com um oficial romano.",
+    "detail": "O documento coubo numha pequena peça de bronze. O povoado que a guardou estende-se pola encosta, com as casas dispostas em socalcos para aproveitar o desnível.",
+    "reading": {
+      "title": "O povoado dos coelernos",
+      "publisher": "Terra de Celanova e Serra do Xurés",
+      "url": "https://terracelanovaserraxures.com/castromao-territorio-da-tribo-coelerni/"
+    }
+  },
+  "3": {
+    "title": "Celso Emilio Ferreiro",
+    "category": "Literatura",
+    "place": "Celanova",
+    "alt": "Cabeça de bronze com grandes óculos diante de umha praça de Celanova.",
+    "heading": "Um poeta à porta do mosteiro",
+    "text": "Celso Emilio Ferreiro nasceu em Celanova em 1912. Nesta mesma vila, durante a Guerra Civil, passou uns dias preso numha cela do mosteiro. A lembrança da pedra que o rodeava voltaria muitos anos depois num poema.",
+    "detail": "«Longa noite de pedra» deu título ao livro que publicou em 1962 e acabou por dar nome a umha época inteira.",
+    "reading": {
+      "title": "A Celanova dos poetas",
+      "publisher": "Turismo de Celanova",
+      "url": "https://turismo.celanova.gal/gl/cultura"
+    }
+  },
+  "4": {
+    "title": "Sam Salvador de Celanova",
+    "category": "Património",
+    "place": "Celanova",
+    "alt": "Pátio ajardinado com arcadas no piso de baixo e varandas de ferro no superior.",
+    "heading": "O mosteiro no meio da vila",
+    "text": "Celanova cresceu à volta do mosteiro que Rosendo fundou no século X. Do claustro da foto podia-se passar a coberto de umha dependência para outra.",
+    "detail": "Para ver um edifício do tempo da fundaçom há que sair ao jardim. Ali, ao lado da enorme igreja barroca, está a capela de Sam Miguel. Quase caberia debaixo de umha das suas naves.",
+    "reading": {
+      "title": "A luz do equinócio na capela de Sam Miguel",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/equinoccio-na-capela-de-san-miguel-en-celanova/"
+    }
+  },
+  "5": {
+    "title": "Vila Nova dos Infantes",
+    "category": "Lugares",
+    "place": "Celanova",
+    "alt": "Umha torre quadrada sobressai entre os telhados vermelhos da povoaçom.",
+    "heading": "A torre no meio das casas",
+    "text": "De longe vê-se primeiro a torre. Ao chegar a Vila Nova dos Infantes o que se descobre é um emaranhado de ruas pequenas, escadas exteriores e passagens por baixo das casas.",
+    "detail": "A vila tivo umha longa tradiçom de sapateiros. No dia das Letras Galegas, a romaria etnográfica Raigame volta a encher as ruas de artesans e músicos.",
+    "reading": {
+      "title": "Vilanova dos Infantes, Celanova",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Vilanova_dos_Infantes,_Celanova"
+    }
+  },
+  "6": {
+    "title": "Áurea Rodríguez",
+    "category": "Música",
+    "place": "Muntiám, Cartelhe",
+    "alt": "Retrato antigo de Áurea Rodríguez com a gaita debaixo do braço.",
+    "heading": "A gaiteira dos Maravilhas",
+    "text": "Áurea começou a tocar a gaita por volta dos dez anos. Era a mais velha de seis irmaos. Quando ficárom órfãos, montou com Castor, Felisindo, Manuel e Eliseo o grupo dos Maravilhas.",
+    "detail": "O nome vinha da paróquia das Maravilhas, em Cartelhe. Nas fotografias do grupo é ela quem leva a gaita, num tempo em que poucas gaiteiras chegavam aos jornais.",
+    "credit": {
+      "author": "Vida Gallega, núm. 350, agosto de 1927",
+      "page": "https://commons.wikimedia.org/wiki/File:Aurea_Rodr%C3%ADguez_1927.png",
+      "license": "Domínio público"
+    },
+    "reading": {
+      "title": "Áurea Rodríguez",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/%C3%81urea_Rodr%C3%ADguez"
+    }
+  }
+}

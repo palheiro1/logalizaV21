@@ -1,0 +1,73 @@
+{
+  "2": {
+    "title": "As Furnas",
+    "category": "Costa",
+    "place": "Junho, Porto do Som",
+    "alt": "Praia comprida entre o oceano, as dunas e um extremo rochoso.",
+    "heading": "O que o mar escavou",
+    "text": "Na areia lisa da fotografia nom se adivinha a origem do nome. Há que procurar as rochas. A água entra polas fendas, arranca pedaços e vai abrindo cavidades a que chamamos furnas.",
+    "detail": "Nas costas da praia, a pouca distância da água salgada, ficam as lagoas de Junho e de Muro. Entre elas e o mar há um cordom de dunas.",
+    "reading": {
+      "title": "Praia das Furnas",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Praia_das_Furnas"
+    }
+  },
+  "3": {
+    "title": "A xouba de Rianjo",
+    "category": "Pesca",
+    "place": "Ria de Arouça",
+    "alt": "Dous marinheiros recolhem umha rede à luz dos focos, com a ria já às escuras.",
+    "heading": "A sardinha, de pequena",
+    "text": "Na praça de Rianjo pode-se pedir um quilo de xoubas. Noutras vilas do país há quem lhes chame parrochinhas. Som sardinhas novas, da medida que permite pô-las inteiras, umha a par da outra, dentro de umha empada.",
+    "detail": "Umha das artes de pesca da vila é o jeito. A rede vai à deriva e as sardinhas ficam presas polas galhas.",
+    "reading": {
+      "title": "A pesca da xouba em Rianjo",
+      "publisher": "GCiencia",
+      "url": "https://www.gciencia.com/gastro/a-xouba-de-rianxo-delicatessen-de-antiga-tradicion/"
+    }
+  },
+  "4": {
+    "title": "O castelo da Lua",
+    "category": "Arqueologia",
+    "place": "Rianjo",
+    "alt": "Ruínas de um recinto de pedra numha ponta de terra ao pé da ponte sobre o Te.",
+    "heading": "Um castelo à altura das marés",
+    "text": "Ao fundo da foto, a ponte cruza o rio Te. À frente, numha língua de terra que entra na ria, os muros desenham a planta do castelo da Lua.",
+    "detail": "Daqui vigiava-se o movimento dos barcos e também o de quem vinha por terra. Depois de abandonada a fortaleza, aproveitárom-se as pedras para outras obras de Rianjo.",
+    "reading": {
+      "title": "A fortaleza à beira da ria",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/castelo-da-lua-fortaleza-marineira-erguida-rianxo/20231028132602180939.html"
+    }
+  },
+  "5": {
+    "title": "A Póvoa do Caraminhal",
+    "category": "Lugares",
+    "place": "Barbança",
+    "alt": "Vista do casario junto do arco de umha praia, com as ilhas e a outra margem da ria ao fundo.",
+    "heading": "Duas vilas no mesmo nome",
+    "text": "A Póvoa do Deám e o Caraminhal fôrom durante séculos duas povoaçons vizinhas, cada umha com a sua paróquia. Acabárom por formar um único concelho no século XIX.",
+    "detail": "Desde a altura vê-se o espaço de mar que as ligava ao resto da ria de Arouça. Às costas da vila começa logo a subida para a serra do Barbança.",
+    "reading": {
+      "title": "A Pobra do Caramiñal",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/A_Pobra_do_Carami%C3%B1al"
+    }
+  },
+  "6": {
+    "title": "As mortes de Nebra",
+    "category": "Memória social",
+    "place": "Ponte de Cans, Porto do Som",
+    "alt": "Estampa de Castelao com umha mulher de negro e duas crianças.",
+    "heading": "Quem iria pagar a dívida do concelho?",
+    "text": "Em 1916, o concelho do Porto do Som quis repartir entre a vizinhança umha dívida municipal. Em Nebra, muitas famílias recusárom pagar a nova quota.",
+    "detail": "A 12 de outubro, quando iam começar os embargos, as labregas saírom ao caminho na ponte de Cans. A Guarda Civil abriu fogo. Castelao levou a memória daquelas mortes às estampas do álbum «Nós».",
+    "caption": "Castelao, «Nós».",
+    "reading": {
+      "title": "O que aconteceu na Ponte de Cans",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/nebra-labregas-abusos-do-estado/20211011211247130421.html"
+    }
+  }
+}

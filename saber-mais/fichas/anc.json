@@ -1,0 +1,72 @@
+{
+  "2": {
+    "title": "O Mustalhar",
+    "category": "Serra",
+    "place": "Cervantes",
+    "alt": "O cume rochoso visto de perfil, com umha encosta em sombra e a outra ao sol.",
+    "heading": "Um pé em cada vertente",
+    "text": "Desde o Piornedo, o caminho vai ganhando altura por cima dos últimos telhados de palha. Lá no alto, a crista que se recorta contra o céu marca o limite entre Lugo e Leom.",
+    "detail": "Com 1.935 metros, o Mustalhar é o ponto mais alto dos Ancares lucenses. Na outra beira do cume, as águas já correm para o Berzo.",
+    "reading": {
+      "title": "O Mustallar",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/O_Mustallar"
+    }
+  },
+  "3": {
+    "title": "A pita do monte",
+    "category": "Aves",
+    "place": "Serra dos Ancares",
+    "alt": "Um macho de pita do monte abre a cauda em leque entre os troncos.",
+    "heading": "O que se ouvia na fraga",
+    "text": "O da fotografia é um macho. Abre a cauda, estica o pescoço e deixa ver um brilho verde no peito. Na primavera, os machos voltavam aos mesmos lugares da fraga para cantar de madrugada.",
+    "detail": "Durante anos, a pita do monte apareceu em cartazes dos Ancares. A imagem sobreviveu às aves que ali se juntavam. A espécie desapareceu como reprodutora na Galiza.",
+    "reading": {
+      "title": "Os últimos cantadeiros dos Ancares",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/movementos-sociais/cando-habia-pitas-do-monte-nos-ancares-e-fraga-as-cazaba"
+    }
+  },
+  "4": {
+    "title": "As palhoças dos Ancares",
+    "category": "Arquitetura",
+    "place": "Serra dos Ancares",
+    "alt": "Várias cobertas de palha arredondadas diante das montanhas nevadas.",
+    "heading": "Quanto telhado para tam pouca parede!",
+    "text": "Debaixo da palha de centeio cabiam a gente, a corte e a palha que se guardava para o gado. Um tabique separava a vivenda dos animais. No inverno aproveitava-se também o calor que eles davam.",
+    "detail": "O colmo leva muito trabalho. Há que segar o centeio sem quebrar os talos, fazer os molhos e ir cobrindo o telhado de baixo para cima.",
+    "reading": {
+      "title": "Palloza",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Palloza"
+    }
+  },
+  "5": {
+    "title": "Sam Romám de Cervantes",
+    "category": "Lugares",
+    "place": "Cervantes",
+    "alt": "Umha rua entre casas de duas alturas abre-se para os montes.",
+    "heading": "Onde fica a vila de Cervantes?",
+    "text": "Se fores fazer umha gestom à casa do concelho de Cervantes, o nome que deves procurar na estrada é Sam Romám. É aqui que está a capital municipal.",
+    "detail": "O concelho estende-se desde os vales do Návia até à raia com o Berzo. Entre esta rua e as palhoças do Piornedo há ainda um bom trecho de curvas.",
+    "reading": {
+      "title": "San Román de Cervantes, Cervantes",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/San_Rom%C3%A1n_de_Cervantes,_Cervantes"
+    }
+  },
+  "6": {
+    "title": "A ponte de Cruzul",
+    "category": "História",
+    "place": "Bezerreá",
+    "alt": "Gravura com figuras num caminho de montanha e umha ponte alta ao fundo.",
+    "heading": "O caminho dos exércitos",
+    "text": "Na gravura, o caminho mal encontra por onde passar entre os penedos. A ponte de Cruzul salvava o vale na estrada real que comunicava a Galiza com a Meseta.",
+    "detail": "Em 1809, durante a guerra contra as tropas de Napoleom, controlar aquela passagem valia muito. Em Bezerreá ainda se representa a emboscada em que participárom vizinhos dos Ancares.",
+    "reading": {
+      "title": "A batalha de Cruzul na memória de Bezerreá",
+      "publisher": "Concello de Becerreá",
+      "url": "https://www.becerrea.net/portal/becerrea-rememorou-este-fin-de-semana-heroica-resistencia-na-ponte-de-cruzul"
+    }
+  }
+}

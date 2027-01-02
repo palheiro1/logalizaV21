@@ -1,0 +1,75 @@
+{
+  "2": {
+    "title": "O Límia",
+    "category": "Rios",
+    "place": "Chaira da Límia",
+    "alt": "Leito largo de água calma entre prados e árvores baixas.",
+    "heading": "O rio que acabou por levar a lagoa",
+    "text": "Na chaira da Límia havia umha lagoa tam extensa que vários concelhos tinham ribeira nela. Na segunda metade do século XX, as obras de drenagem da Antela encaminhárom a água para o Límia e deixárom terras de cultivo no antigo fundo.",
+    "detail": "O rio segue depois para Portugal. Ali chama-se Lima e chega ao mar em Viana do Castelo.",
+    "reading": {
+      "title": "Río Limia",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Limia"
+    }
+  },
+  "3": {
+    "title": "A vaca limiá",
+    "category": "Raças do país",
+    "place": "Chaira da Límia",
+    "alt": "Vaca de pelagem castanha escura com focinho claro e cornos virados para fora.",
+    "heading": "Umha junta para as terras pesadas",
+    "text": "Um boi limiao podia passar dos novecentos quilos. Na chaira da Límia, onde os solos húmidos custavam a lavrar, a força de umha boa junta era muito apreciada.",
+    "detail": "Com a chegada dos tratores deixárom de fazer falta tantos animais de trabalho. A raça limiá estivo perto de desaparecer e conserva-se hoje sobretudo em exploraçons de carne.",
+    "reading": {
+      "title": "Limiá",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Limi%C3%A1"
+    }
+  },
+  "4": {
+    "title": "A torre da Pena",
+    "category": "Património",
+    "place": "Ginzo de Límia",
+    "alt": "Umha torre quadrada ergue-se isolada sobre um outeiro coberto de árvores.",
+    "heading": "Ver sem ser visto era difícil",
+    "text": "A torre da Pena vê-se de muito longe na chaira. Do alto, quem guardava a fortaleza podia seguir os caminhos de entrada na Límia e avistar outras torres da contorna.",
+    "detail": "Nos documentos medievais aparece também com o nome de Portela. O que hoje sobresai entre as árvores é a torre de menagem de um castelo que ocupava o outeiro.",
+    "reading": {
+      "title": "A história da torre da Pena",
+      "publisher": "Historia de Xinzo de Limia",
+      "url": "https://historiadexinzo.wordpress.com/2018/10/12/a-torre-de-pena-xinzo-de-limia/"
+    }
+  },
+  "5": {
+    "title": "Rairiz de Vega",
+    "category": "Lugares",
+    "place": "A Límia",
+    "alt": "Vista sobre um mosaico de leiras e bosquetes, com um miradouro em primeiro plano.",
+    "heading": "O que ficou da veiga",
+    "text": "No fundo da paisagem, as sebes separam as leiras e desenham umha quadrícula irregular. Umha parte destas terras de Rairiz ficava antigamente dentro da lagoa da Antela. Nas veigas ainda há lugares onde a água se demora no inverno.",
+    "detail": "Na Sainça conserva-se umha árvore que já conheceu a lagoa, a enorme carvalha da Rocha.",
+    "reading": {
+      "title": "A carvalha da Rocha",
+      "publisher": "Turismo de Galicia",
+      "url": "https://blog.turismo.gal/carballa-da-rocha-2/"
+    }
+  },
+  "6": {
+    "title": "As mártires de Ginzo",
+    "category": "Memória social",
+    "place": "A Lomba de Lamas, Ginzo",
+    "alt": "María del Valle Lozano posa ao ar livre com umha sombrinha clara na mao.",
+    "heading": "O nome da mulher da fotografia",
+    "text": "Chama-se María del Valle Lozano. Estava presa no mosteiro de Celanova, convertido em cárcere polos franquistas. De lá a tirárom junto com outra mulher, Salud Torres.",
+    "detail": "Na noite de 29 de outubro de 1937 assassinárom as duas na Lomba de Lamas. Em Ginzo de Límia ficou para elas um nome comum, as mártires de Ginzo.",
+    "credit": {
+      "author": "Nomes e Voces"
+    },
+    "reading": {
+      "title": "A procura das mulheres assassinadas",
+      "publisher": "Praza Pública",
+      "url": "https://praza.gal/acontece/na-procura-dos-restos-das-martires-de-xinzo-de-limia-asasinadas-en-1937"
+    }
+  }
+}

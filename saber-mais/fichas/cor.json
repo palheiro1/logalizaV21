@@ -1,0 +1,75 @@
+{
+  "2": {
+    "title": "O Mero",
+    "category": "Rios",
+    "place": "Cambre",
+    "alt": "O rio desce entre pedras cobertas de musgo à sombra de árvores de ribeira.",
+    "heading": "A água que bebe a Corunha",
+    "text": "Grande parte da água que chega às torneiras da Corunha passa polo Mero. Antes de alcançar Cambre, o rio fica represado em Cecebre, onde recebe também as águas do Barcés.",
+    "detail": "Da barragem para baixo ainda lhe restam vários quilómetros por entre prados e bosques de ribeira. No Burgo começa a misturar-se com a água salgada da ria.",
+    "reading": {
+      "title": "Río Mero",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/R%C3%ADo_Mero"
+    }
+  },
+  "3": {
+    "title": "A noite de Sam Joám",
+    "category": "Festas",
+    "place": "A Corunha",
+    "alt": "As silhuetas da gente diante de umha fogueira e muitas outras luzes sobre a areia.",
+    "heading": "O lume que se vê de umha praia à outra",
+    "text": "Na noite de 23 de junho começam a acender-se fogueiras no Orçám e em Riazor. Vistas desde o passeio, as duas praias desenham um só arco e pode-se seguir o lume de ponta a ponta.",
+    "detail": "Nos bairros, a noite começa muitas horas antes. Há que juntar a lenha, guardar o sítio e preparar as brasas para as sardinhas.",
+    "reading": {
+      "title": "Os costumes da noite de Sam Joám",
+      "publisher": "Terra e Tempo",
+      "url": "https://www.terraetempo.gal/articulo/cultura/un-san-xoan-corunes-cada-vez-menos-galego/20120709000000021926.html"
+    }
+  },
+  "4": {
+    "title": "O aqueduto da Corunha",
+    "category": "Engenharia",
+    "place": "Passeio das Pontes",
+    "alt": "Um canal de pedra corre por cima de um muro entre edifícios da cidade.",
+    "heading": "O que passava por cima das pontes?",
+    "text": "Era água de beber. No século XVIII, o engenheiro Francisco Montaigu projetou umha conduçom que levava a água do manancial de Vionho até à Peixaria, na parte baixa da Corunha.",
+    "detail": "Onde o terreno descia, havia que manter a altura do canal. Para isso se levantárom os arcos que acabárom por dar nome ao Passeio das Pontes.",
+    "reading": {
+      "title": "A água do Passeio das Pontes",
+      "publisher": "Patrimonio Galego",
+      "url": "https://patrimoniogalego.net/index.php/2883/2011/07/acueduto-do-paseo-das-pontes/"
+    }
+  },
+  "5": {
+    "title": "Carral",
+    "category": "Lugares",
+    "place": "Vale de Barcia",
+    "alt": "Casas e leiras espalhadas por um vale entre lombas arborizadas.",
+    "heading": "Onde se moía o trigo do pam de Carral?",
+    "text": "Antes de entrar nos fornos da vila, muito do cereal passava polos moinhos da Costa da Égua. Ali aproveitava-se a descida da água de um moinho para o seguinte.",
+    "detail": "No vale de Barcia ainda se pode seguir a pé o percurso das levadas. As grandes peças de pam que saíam de Carral viajavam caminho das praças da Corunha.",
+    "reading": {
+      "title": "Carral",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Carral"
+    }
+  },
+  "6": {
+    "title": "Os piquetes de Guísamo",
+    "category": "Memória social",
+    "place": "Bergondo",
+    "alt": "Fotografia a preto e branco de um grupo de pessoas com ferramentas junto de um muro em obras.",
+    "heading": "Por onde ia passar a autoestrada?",
+    "text": "Em 1977, a fotógrafa Anna Turbau acompanhou os piquetes de Guísamo durante as obras da autoestrada do Atlântico. A estrada cortava fincas e caminhos de uso diário.",
+    "detail": "Guísamo ficou como um dos nós da AP-9. Aqui se separam os ramais que vam para a Corunha e para Ferrol.",
+    "credit": {
+      "author": "Anna Turbau, 1977"
+    },
+    "reading": {
+      "title": "Guísamo na câmara de Anna Turbau",
+      "publisher": "Museo Reina Sofía",
+      "url": "https://www.museoreinasofia.es/colecciones/obra/obras-en-autopista-ap-9-piquetes-de-guisamo-coruna/"
+    }
+  }
+}

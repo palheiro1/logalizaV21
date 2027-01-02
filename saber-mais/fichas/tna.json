@@ -1,0 +1,78 @@
+{
+  "2": {
+    "title": "A foz do Eu",
+    "category": "Paisagem",
+    "place": "Castro Pol",
+    "alt": "Bancos de areia e canais de água na ria, com o casario da margem oriental ao fundo.",
+    "heading": "O que se vê da outra margem",
+    "text": "A fotografia tomou-se desde Ribadeu, na Marinha. A terra que fica em frente, na margem oriental da ria, pertence a Castro Pol. É essa a banda da Terra de Návia-Eu que procurávamos.",
+    "detail": "Na maré baixa aparecem os bancos de areia e de lama. O traço de água que se mantém entre eles ainda deixa adivinhar o caminho do rio até ao Cantábrico.",
+    "reading": {
+      "title": "Na desembocadura do Eu",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/o-rio-eo-faise-mar/20211015135436130672.html"
+    }
+  },
+  "3": {
+    "title": "As navalhas de Taramúndi",
+    "category": "Ofícios",
+    "place": "Taramúndi",
+    "alt": "Um artesám segura umha peça de metal contra umha grande roda de afiar.",
+    "heading": "Antes de fechar a navalha",
+    "text": "A folha passa pola forja, recebe a têmpera e vai à mó, onde se lhe tira o gume. Na fotografia, o navalheiro controla com as duas maos o ángulo a que o aço toca na pedra.",
+    "detail": "Nos obradoiros de Taramúndi também se prepara o cabo. O de buxo, claro e duro, presta-se bem aos desenhos que distinguem o trabalho de cada casa.",
+    "reading": {
+      "title": "O museu das navalhas de Taramúndi",
+      "publisher": "Turismo Asturias",
+      "url": "https://www.turismoasturias.es/descubre/cultura/museos-y-espacios-culturales/otros-espacios/museo-de-la-cuchilleria"
+    }
+  },
+  "4": {
+    "title": "O paço de Campos",
+    "category": "Arquitetura",
+    "place": "Outeiro, Tápia de Casarego",
+    "alt": "Casa de pedra com várias alas, telhados de lousa e duas palmeiras altas à entrada.",
+    "heading": "Umha casa com o tamanho de umha aldeia",
+    "text": "Em Campos, os telhados sucedem-se a alturas diferentes. Umha parte cobre a residência da família. A ela juntavam-se a capela e as dependências para guardar as colheitas, os carros e os animais.",
+    "detail": "Estes paços eram também o centro de grandes exploraçons agrárias. Na vila de Tápia há um espaço dedicado às casas senhoriais da comarca e a quem vivia nelas.",
+    "credit": {
+      "author": "Xuliu Pombar",
+      "page": "https://commons.wikimedia.org/wiki/File:Palaciu_de_Campos_-_Tapia_(11).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "reading": {
+      "title": "As casas senhoriais de Tápia",
+      "publisher": "Concello de Tapia de Casariego",
+      "url": "https://www.tapiadecasariego.es/index.php?M1=3&M2=72"
+    }
+  },
+  "5": {
+    "title": "O porto de Tápia",
+    "category": "Portos",
+    "place": "Tápia de Casarego",
+    "alt": "Pequeno porto entre penedos com um dique, casas de cores e um farol à esquerda.",
+    "heading": "Umha ilha a que se chega a pé",
+    "text": "O farol de Tápia está numha ilha. Para chegar a ela, porém, basta seguir o muro que sai do porto até ao penedo da esquerda.",
+    "detail": "As obras de abrigo unírom a ilha a terra e deixárom dentro umha pequena enseada onde se amarram os barcos. As casas da vila acompanham a curva do cais, de costas para o mar aberto.",
+    "reading": {
+      "title": "Tapia de Casarego",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Tapia_de_Casarego"
+    }
+  },
+  "6": {
+    "title": "Fermín Penzol",
+    "category": "Livros",
+    "place": "Castro Pol",
+    "alt": "Caricatura de Fermín Penzol entre livros e papéis com o nome da sua fundaçom.",
+    "heading": "Que cabe na biblioteca de um homem?",
+    "text": "Fermín Penzol foi juntando livros, jornais, cartas e folhetos galegos durante décadas. Entre o que guardou havia papéis de vida tam curta como um convite ou umha folha de propaganda.",
+    "detail": "A família da nai era de Castro Pol. A coleçom encontrou casa na outra ponta do país, em Vigo. Ali se abriu em 1963 a biblioteca da Fundaçom Penzol.",
+    "reading": {
+      "title": "Fermín Penzol",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Ferm%C3%ADn_Penzol"
+    }
+  }
+}

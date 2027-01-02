@@ -1,0 +1,75 @@
+{
+  "2": {
+    "title": "A cova do Rei Cintolo",
+    "category": "Geologia",
+    "place": "Argomoso, Mondonhedo",
+    "alt": "Umha pessoa com capacete e luz frontal contempla as formaçons calcárias da cova.",
+    "heading": "Para onde cresce cada ponta?",
+    "text": "Do teto penduram as estalactites. No chao, ali onde cai a pinga, vam crescendo as estalagmites. Quando as duas chegam a tocar-se formam umha coluna.",
+    "detail": "Na cova do Rei Cintolo a água abriu vários pisos de galerias na pedra calcária. Por baixo das salas onde se veem estas formas ainda corre um rio subterrâneo.",
+    "reading": {
+      "title": "Cova do Rei Cintolo",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Cova_do_Rei_Cintolo"
+    }
+  },
+  "3": {
+    "title": "A Maruxaina",
+    "category": "Lendas",
+    "place": "Sam Cibrao, Cervo",
+    "alt": "Escultura de umha sereia sentada num penedo diante do porto.",
+    "heading": "Avisava ou enganava os marinheiros?",
+    "text": "Uns contam que a Maruxaina subia aos Faralhons e fazia soar um corno para avisar os barcos de que vinha temporal. Outros juram que os atraía contra as pedras.",
+    "detail": "Em Sam Cibrao a disputa chega a julgamento cada agosto. A gente da vila vai buscar a sereia ao mar, leva-a a terra e decide se merece castigo ou festa.",
+    "reading": {
+      "title": "Maruxaina",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Maruxaina"
+    }
+  },
+  "4": {
+    "title": "A fábrica de Sargadelos",
+    "category": "Artes",
+    "place": "Cervo",
+    "alt": "Passadiço metálico vermelho e envidraçado entre edifícios industriais.",
+    "heading": "Antes da louça foi o ferro",
+    "text": "Em Sargadelos, António Raimundo Ibáñez instalou primeiro umha fundiçom. A começos do século XIX saírom dali também as primeiras peças de louça. Por perto havia argila, madeira para os fornos e água para mover as máquinas.",
+    "detail": "O passadiço da foto pertence à fábrica moderna. No século XX, Isaac Díaz Pardo e Luís Seoane recuperárom o nome de Sargadelos para um novo projeto de cerámica.",
+    "reading": {
+      "title": "As fábricas de Sargadelos",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/social/sargadelos-mais-ceramica/20200812205156103118.html"
+    }
+  },
+  "5": {
+    "title": "Ourol",
+    "category": "Lugares",
+    "place": "A Marinha",
+    "alt": "Casas de pedra alinhadas de um lado da estrada e árvores altas do outro.",
+    "heading": "A Marinha por dentro",
+    "text": "Em Ourol, para ver o mar, há que sair do concelho. Os caminhos seguem aqui os vales de rios como o Landro e o Sor ou sobem aos altos da serra do Buio.",
+    "detail": "Entre as casas das aldeias chamam a atençom as que mandárom fazer os emigrantes retornados da América. Algumas conservam galerias pintadas, jardins e até palmeiras.",
+    "reading": {
+      "title": "Ourol",
+      "publisher": "Galipedia",
+      "url": "https://gl.wikipedia.org/wiki/Ourol"
+    }
+  },
+  "6": {
+    "title": "A marcha de Jove",
+    "category": "Memória social",
+    "place": "A Regodela, Jove",
+    "alt": "Fotografia a preto e branco de umha longa fila de manifestantes que atravessa os campos.",
+    "heading": "A central que nom se construiu",
+    "text": "A 10 de abril de 1977, milhares de pessoas figérom a pé o caminho de Viveiro a Jove. Levavam anos ouvindo falar do projeto de instalar umha central nuclear na Regodela.",
+    "detail": "A oposiçom começara nas aldeias afetadas. As associaçons da Marinha levárom o debate a outras vilas galegas e a marcha reuniu gente de todo o país. O projeto acabou por ser abandonado.",
+    "credit": {
+      "author": "Pablo Viz"
+    },
+    "reading": {
+      "title": "A marcha contra a central nuclear",
+      "publisher": "Nós Diario",
+      "url": "https://www.nosdiario.gal/memoria/45-anos/20220410182946140711.html"
+    }
+  }
+}
